@@ -230,3 +230,8 @@ If the liturgical text is not available, show the placeholder and say so (user's
 | Proper collects of Hungarian blesseds not in the 1991 missal | parish / Magyar Kurír copies; note both and the differences |
 | Latin missal | ordo.pallotyni.pl (Missale Romanum 2008: Ordo, EPs, prefaces, temporal); clerus.org (MR 2002 scans, file names hard to find — the Commune sanctorum not located yet) |
 | Latin readings, psalm, alleluia; Latin commons | **Missale Romanum cum lectionibus 1977** (4 vols., archive.org item `MissaleRomanumCumLectionibus1977Vol34`, `*_djvu.txt` OCR: fix OCR errors by hand). Vol. IV: weeks 22-34 + commons. |
+
+**TOML pitfall (hit twice):** in a day's `.toml`, write the one-line slots (`offertory = "@…"`, `communion = …`,
+`postcommunion = …`, `entrance = …`) **before** any `[[entrance]]`/`[[collect]]`/`[table]` header; written after
+one, they become keys of that table and the slot silently shows "Textus proprius diei e Missali." Check the built
+page for that placeholder.

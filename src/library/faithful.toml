@@ -520,3 +520,20 @@ petitions = [
   "Add, Urunk, hogy lelki válsággal küzdő híveid a Szűzanya közbenjárására megtalálják a hozzád vezető utat!",
 ]
 conclusion = "Gondviselő Atyánk! A Boldogságos Istenanya személyében hatalmas pártfogót adtál gyermekeidnek. Add, kérünk, hogy akik Fiadnak hűséges hívei akarunk maradni, mindhalálig érezzük szűzi Anyjának hathatós segítségét. Krisztus, a mi Urunk által."
+
+[szuz-maria]
+# The Saturday of Mary / Mass of the Virgin Mary (igenaptár, 2026-11-28 "szombat"; not a numbered set).
+title = "Szűz Máriáról (Szűz Mária szombatja)"
+seen = "2026-11-28"
+intro = "Bizalommal forduljunk Istenhez, aki Máriát, Krisztus anyját fölébe helyezte minden égi és földi teremtménynek!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Irgalmasság Atyja, köszönjük, hogy a Boldogságos Szűz Máriában égi édesanyát adtál nekünk; add, hogy mindig gyermeki szeretettel ragaszkodjunk hozzá!",
+  "Szűz Mária tanulékony lélekkel figyelt Jézus szavára; add, hogy példája szerint mi is szívünkbe fogadjuk szent Fiad igéit!",
+  "A kereszt alatt álló Máriát megerősítetted a fájdalmak elviselésére; az ő közbenjárására adj erőt nekünk is a kereszt hordozására!",
+  "Szent Fiad feltámadása által örömmel töltötted el Szűz Mária szívét; tölts el minket is a feltámadás reménységével!",
+  "Szűz Máriát testével-lelkével felvetted a mennyei dicsőségbe; földi életünk után add meg nekünk is az örök életet!",
+  { note = "Ha a szentmisét elhunytért mutatják be:", text = "A Boldogságos Szűz Mária a mennyország királynője; az ő közbenjárására fogadd be elhunyt testvéreinket is az örök élet boldogságába!" },
+]
+conclusion = "Add meg, kérünk, mindenható Istenünk, hogy mi, a te híveid, akik a Boldogságos Szűz Mária oltalmában bízunk, anyai közbenjárására minden rossztól megszabaduljunk itt a földön, és az örök élet örömére eljussunk a mennyben. Krisztus, a mi Urunk által."
+

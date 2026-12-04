@@ -125,3 +125,119 @@ redemptiónis nostræ mystério
 digne valeámus famulári.
 Per Christum Dóminum nostrum.
 '''
+
+[adventi]
+# II. Adventi időben (new missal pp. 784-785, checked 2026-12-04); Latin: Missale Romanum, editio typica tertia
+# (2002), Commune beatae Mariae Virginis, II. Tempore Adventus. entrance_b / collect_b = the book's "Vagy".
+# Preface: I. prefáció a Boldogságos Szűz Máriáról (votív misékben: és amikor tiszteljük a Boldogságos,
+# mindenkor Szűz Máriát), vagy II.; MR 2002 also allows the II. adventi prefáció.
+entrance_cite = "Vö. Iz 45,8"
+entrance = '''
+Harmatozzatok, egek, felülről,
+és ti, felhők hullassátok közénk az Igazat!
+Nyíljék meg a föld, és teremje az Üdvözítőt!
+'''
+entrance_la = '''
+Roráte, cæli, désuper, et nubes pluant iustum;
+aperiátur terra, et gérminet Salvatórem.
+'''
+entrance_b_cite = "Vö. Lk 1,30-32"
+entrance_b = '''
+Az angyal így szólt Máriához:
+Kegyelmet találtál Istennél.
+Íme, gyermeket fogansz, fiút szülsz,
+és a Magasságbéli Fiának fogják hívni.
+'''
+entrance_b_la = '''
+Angelus ad Maríam ait: Invenísti grátiam apud Deum;
+ecce concípies et páries fílium,
+et vocábitur Altíssimi Fílius.
+'''
+collect = '''
+Istenünk, te úgy akartad,
+hogy örök Igéd az angyali üdvözletkor
+a Boldogságos Szűz Mária méhében testet öltsön.
+Könyörögve kérünk, hogy mi,
+akik őt Isten Anyjának valljuk,
+közbenjárására mindig segítséget nyerjünk.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+collect_la = '''
+Deus, qui de beátæ Maríæ Vírginis útero
+Verbum tuum, Angelo nuntiánte, carnem suscípere voluísti,
+prǽsta supplícibus tuis,
+ut, qui vere eam Dei Genetrícem crédimus,
+eius apud te intercessiónibus adiuvémur.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+collect_b = '''
+Istenünk,
+te az ősatyáknak tett ígéreteket teljesítve
+kiválasztottad a Boldogságos Szűz Máriát,
+hogy Üdvözítőnk Anyja legyen.
+Add, hogy kövessük annak példáját,
+akinek alázatossága kedves volt neked,
+engedelmessége pedig nekünk javunkra szolgált.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+collect_b_la = '''
+Deus, qui promíssa Pátribus adímplens
+beátam Vírginem Maríam elegísti,
+ut Mater fíeret Salvatóris,
+concéde nobis illíus exémpla sectári,
+cuius humílitas tibi plácuit,
+et obœdiéntia nobis prófuit.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+offertory = '''
+Urunk és Istenünk,
+fogadd el ezeket az adományainkat,
+és hatalmaddal változtasd át azokat üdvösségünk szentségévé.
+Miután az ősatyák áldozati előképei megszűntek,
+ebben az áldozatban ajánljuk fel azt az igazi Bárányt,
+aki kimondhatatlan csodával született az érintetlen Szűztől:
+a te Fiadat, Jézus Krisztust.
+Aki él és uralkodik mindörökkön örökké.
+'''
+offertory_la = '''
+Accipe, Dómine, hæc múnera,
+et tua virtúte in sacraméntum salútis convérte,
+in quo, cessántibus figurálibus Patrum hóstiis,
+verus Agnus offértur, Iesus Christus Fílius tuus,
+ex intácta Vírgine ineffabíliter natus.
+Qui vivit et regnat in sǽcula sæculórum.
+'''
+communion_cite = "Vö. Iz 7,14"
+communion = '''
+Íme, a Szűz méhében fogan, és fiút szül,
+s Emmánuelnek fogják hívni.
+'''
+communion_la = '''
+Ecce Virgo concípiet, et páriet fílium,
+et vocábitur nomen eius Emmánuel.
+'''
+postcommunion = '''
+Urunk, Istenünk,
+a magunkhoz vett misztériumok
+megmutatják számunkra irgalmasságodat.
+Add, hogy mi, akik a Boldogságos Szűz Mária
+emlékét hívő lélekkel ünnepeljük,
+eljussunk az örök üdvösségre
+Fiad megtestesülése által.
+Aki él és uralkodik mindörökkön örökké.
+'''
+postcommunion_la = '''
+Mystéria quæ súmpsimus, Dómine Deus noster,
+misericórdiam tuam in nobis semper osténdant,
+ut Fílii tui incarnatióne salvémur,
+qui Genetrícis eius commemoratiónem fidéli mente celebrámus.
+Per Christum Dóminum nostrum.
+'''

@@ -1,0 +1,147 @@
+# Recipe: src/masses/2026-12-05.md
+date = "2026-12-05"
+title = "Votív mise a Boldogságos Szűz Máriáról"
+day = "1. adventi hét szombatja · votív mise"
+rank = "lila színben"
+gloria = false
+creed = false
+eucharistic_prayer = 3
+# I. adventi prefáció (default: Advent, until 16 December), then the Marian prefaces of the common (I, votive form;
+# II).
+prefaces = ["advent-1", "maria-1", "maria-2"]
+mass_type = "Szűz Mária miséi (II. Adventi időben)"
+# Marian preface I, votive form (new missal p. 785: "votív misékben: és amikor tiszteljük a Boldogságos,
+# mindenkor Szűz Máriát"; MR 2002: "in Missis votivis: Et te in veneratióne").
+names = [["s a Boldogságos, mindenkor szűz Mária N. ünnepén", "és amikor tiszteljük a Boldogságos, mindenkor Szűz Máriát,"]]
+la_names = [["Et te in N. beátæ", "Et te in veneratióne beátæ"]]
+
+offertory = "@szuz-maria/adventi"
+communion = "@szuz-maria/adventi"
+postcommunion = "@szuz-maria/adventi"
+
+# Szűz Mária miséi, II. Adventi időben (new missal pp. 784-785; Latin MR 2002, Commune BMV, II. Tempore Adventus).
+# The book's "Vagy"s are offered as dots (entrance, collect), the first selected.
+[[entrance]]
+ref = "@szuz-maria/adventi"
+[[entrance]]
+ref = "@szuz-maria/adventi:entrance_b"
+
+[[collect]]
+ref = "@szuz-maria/adventi"
+[[collect]]
+ref = "@szuz-maria/adventi:collect_b"
+
+# Readings: of the day (1. adventi hét szombat), igenaptár = src/cycle/advent-1-6.json (2026-12-05 page: same
+# cites). Latin: Missale Romanum cum lectionibus 1977, vol. I, Sabbato (hebdomada I Adventus), pp. 195-197
+# (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Az Úr megkönyörül népén; meggyógyítja sebeit, megáldja termőföldjeit, legyőzi ellenségeit."
+cite = "Iz 30,19-21.23-26"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+Prófétája által így vigasztal az Úr:
+
+Sion népe, te Jeruzsálemben élsz majd és nem kell többé sírnod. (Az Úr) irgalmas lesz irántad, amikor meghallja hozzá kiáltó szavadat; mihelyt meghallja, meg is hallgat. Bár a szenvedés kenyerét és a nyomorúság vizét adta neked az Úr, de ő, a te tanítód, nem rejtőzik el többé előled, és szemed látni fogja tanítódat. Ha meg akár jobbra, akár balra letérnél, füled hallani fogja a mögötted álló figyelmeztetőnek szavát: „Ez a helyes út, ezen járjatok!”
+
+Bárhol vetsz a földön, vetésednek esőben lesz része, és a föld termette kenyér ízes lesz és tápláló. Nyájaid tágas mezőkön legelnek majd azon a napon. Ökreid és szamárcsikóid, amelyek a földet megmunkálják, sóval vegyített, szórólapáttal megtisztított eleséget esznek. Minden magas hegyen és minden dombtetőn folyóvizek és patakok folynak majd a nagy öldöklés napján, azon a napon, amikor a bástyák leomlanak. A hold fénye olyan lesz, mint a nap ragyogása, a nap fénye pedig hétszer ragyogóbb lesz, olyan mint hét napnak a fénye; azon a napon az Úr bekötözi népe sebeit, és meggyógyítja a sebhelyeket, amelyeket verésével okozott neki.
+'''
+la = '''
+Haec dicit Dominus Deus, Sanctus Israel:
+
+«Populus Sion habitabit in Ierusalem; plorans nequaquam plorabis, miserans miserebitur tui, ad vocem clamoris tui, statim ut audierit, respondebit tibi. Et dabit vobis Dominus panem arctum et aquam brevem, et non faciet avolare a te ultra doctorem tuum, et erunt oculi tui videntes praeceptorem tuum, et aures tuae audient verbum post tergum monentis: "Haec est via: ambulate in ea"; et non declinetis neque ad dexteram neque ad sinistram.
+
+Et dabitur pluvia semini tuo, ubicumque seminaveris in terra; et panis frugum terrae erit uberrimus et pinguis; pascetur in possessione tua in die illo agnus spatiose, et tauri tui et pulli asinorum, qui operantur terram, commixtum migma comedent sicut in area ventilatum est. Et erunt super omnem montem excelsum et super omnem collem elevatum rivi currentium aquarum in die interfectionis multorum, cum ceciderint turres. Et erit lux lunae sicut lux solis, et lux solis erit septempliciter sicut lux septem dierum, in die qua alligaverit Dominus vulnus populi sui et percussuram plagae eius sanaverit».
+'''
+
+[psalm]
+cite = "Zsolt 146,1-2.3-4.5-6"
+response = "Boldogok mindazok, akik az Urat várják."
+la_response = "Beati omnes qui exspectant Dominum."
+verses = [
+'''
+Dicsérjétek az Urat, mert jó dolog őt áldani,
+Istenünknek kedves a dicséret.
+Jeruzsálemet az Úr újjáépíti,
+Izrael szétszórt fiait egybegyűjti.
+''',
+'''
+Ő a megtört szívűeket meggyógyítja,
+és sebeiket bekötözi.
+A csillagokat számon tartja,
+és nevén szólítja valamennyit.
+''',
+'''
+Nagy a mi Urunk, nagy az ő hatalma,
+bölcsességének nincs határa.
+A szelídeket magához emeli,
+de porig alázza a bűnösöket.
+''']
+la_verses = [
+'''
+Laudate Dominum, quoniam bonum est psallere Deo nostro,
+quoniam iucundum est celebrare laudem.
+Aedificans Ierusalem Dominus,
+dispersos Israelis congregabit.
+''',
+'''
+Qui sanat contritos corde,
+et alligat plagas eorum;
+qui numerat multitudinem stellarum,
+et omnibus eis nomina vocat.
+''',
+'''
+Magnus Dominus noster, et magnus virtute,
+sapientiae eius non est numerus.
+Sustentat mansuetos Dominus,
+humilians autem peccatores usque ad terram.
+''']
+
+[alleluia]
+cite = "Iz 33,22"
+text = "Isten a mi bíránk, a mi törvényhozónk és a mi királyunk, ő üdvözít minket."
+la = "Dominus iudex noster, legifer noster, rex noster; ipse salvabit nos."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "Jézus irgalmas, és segít a nép nyomorán."
+cite = "Mt 9,35–10,1.6-8"
+text = '''
+Nyilvános működése idején Jézus bejárt minden várost és falut. Tanított a zsinagógákban, hirdette országának örömhírét, meggyógyított minden betegséget és minden bajt. Ahogy végignézett az embereken, megesett a szíve rajtuk, mert olyanok voltak, mint a pásztor nélküli juhok: elcsigázottak és kimerültek. Akkor így szólt tanítványaihoz:
+
+„Az aratnivaló sok, de a munkás kevés. Kérjétek az aratás Urát, küldjön munkásokat aratásába!”
+
+Akkor összehívta tizenkét tanítványát, és hatalmat adott nekik, hogy kiűzzék a tisztátalan lelkeket, és meggyógyítsanak minden betegséget és minden bajt. Majd elküldte őket, és megparancsolta nekik:
+
+„Menjetek Izrael házának elveszett juhaihoz! Menjetek és hirdessétek: Közel van a mennyek országa. Gyógyítsatok betegeket, támasszatok fel halottakat, tisztítsatok meg leprásokat, űzzetek ki ördögöket! Ingyen kaptátok, ingyen is adjátok!”
+'''
+la = '''
+In illo tempore: Circumibat Iesus civitates omnes et castella, docens in synagogis eorum et praedicans Evangelium Regni et curans omnem languorem et omnem infirmitatem. Videns autem turbas, misertus est eis, quia erant vexati et iacentes sicut oves non habentes pastorem. Tunc dicit discipulis suis:
+
+«Messis quidem multa, operarii autem pauci: rogate ergo Dominum messis, ut mittat operarios in messem suam».
+
+Et, convocatis duodecim discipulis suis, dedit illis potestatem spirituum immundorum, ut eicerent eos et curarent omnem languorem et omnem infirmitatem. Hos Duodecim misit Iesus, praecipiens eis et dicens:
+
+«Ite ad oves quae perierunt domus Israel. Euntes autem praedicate dicentes: "Appropinquavit Regnum caelorum". Infirmos curate, mortuos suscitate, leprosos mundate, daemones eicite; gratis accepistis, gratis date».
+'''
+
+# Prayer of the faithful: the day's set (igenaptár 2026-12-05) first, then the Marian set (saved in
+# src/library/faithful.toml from igenaptár's Saturday-of-Mary set), as dots.
+[[faithful]]
+label = "Napi"
+intro = "Magasztaljuk Krisztust, aki mindenütt hirdette Isten országának örömhírét, és terjesszük elé kéréseinket."
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Urunk, aki minden ember üdvösségét akarod, tedd Egyházad tagjait mind hűségesebb munkatársaiddá!",
+  "Add, hogy a keresztények mindenkor igazságod hatékony szószólói és megvalósítói legyenek a világban!",
+  "Ébressz, Urunk, vágyakozást minél több fiatal szívében, hogy egészen a te országodnak szenteljék életüket!",
+  "Erősítsd és újítsd meg mindazokat, akiket pásztori szolgálatra hívtál, hogy osztatlan szívvel kövessenek téged!",
+  "Jutalmazd meg, Urunk, elhunyt lelkipásztorainkat az örök élet teljességével a te országodban!",
+]
+conclusion = "Határtalan bölcsességedért és jóságodért tied a dicséret most és mindörökké."
+
+[[faithful]]
+label = "Szűz Máriáról"
+ref = "@faithful/szuz-maria"
