@@ -537,3 +537,61 @@ petitions = [
 ]
 conclusion = "Add meg, kérünk, mindenható Istenünk, hogy mi, a te híveid, akik a Boldogságos Szűz Mária oltalmában bízunk, anyai közbenjárására minden rossztól megszabaduljunk itt a földön, és az örök élet örömére eljussunk a mennyben. Krisztus, a mi Urunk által."
 
+# Advent Sundays (igenaptár, the 2026 pages of 2026-11-29, 12-06, 12-13, 12-20; saved 2026-12-05 for reuse in
+# the following years — the Advent Sunday sets are the same every year, A, B and C). "N." left in (Advent 3: pope).
+
+[advent-1-vas]
+title = "Advent 1. vasárnapja"
+seen = "2026-11-29"
+intro = "Testvéreim, a várakozás fogékonnyá teszi a lelket. Kérjük Urunkat, hogy az adventi várakozás készítsen elő a kegyelem befogadására és a lelki megújulásra!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Add, Urunk, hogy második eljöveteledet várva, mindig készek legyünk megújulni igazságban és szeretetben!",
+  "Add, Urunk, hogy Egyházad tiszta és feddhetetlen legyen, amikor újra eljössz!",
+  "Add, hogy azok, akikre a földi hatalmat bíztad, békében és igazságban vezessék a népeket!",
+  "Add, hogy az adventi szent időben bűneinktől megtisztuljunk, és a szeretetben tökéletesedjünk!",
+  "Add, hogy amikor a rászorulóknak segítséget nyújtunk, megérezzék a te jóságodat!",
+]
+conclusion = "Mindenható Istenünk! Segíts, hogy az advent folyamán egyre jobban megismerjünk téged, és tetteinkben feddhetetlenek legyünk! Krisztus, a mi Urunk által."
+
+[advent-2-vas]
+title = "Advent 2. vasárnapja"
+seen = "2026-12-06"
+intro = "Kérjük, testvéreim, mennyei Atyánktól, hogy Izajás próféta és Keresztelő Szent János szavára utat készítsünk lelkünkben Megváltónknak!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Segíts, Urunk, hogy mindnyájan jóakarattal munkálkodjunk a bűn görbe útjainak egyenessé tételén!",
+  "Add, hogy híveid életükkel mutassák mindenkinek az üdvösségre vezető utat!",
+  "Add, hogy nyitott szívvel utat találjunk Istentől eltávolodott testvéreinkhez!",
+  "Add, hogy családjaink minden tagja az igaz szeretet útján járjon!",
+  "A földi életből távozó testvéreinknek pedig nyisd meg az üdvösségre vezető utat!",
+]
+conclusion = "Mindenható Istenünk! Add kegyelmedet, hogy jól előkészítsük lelkünket szent Fiad érkezésére, és életünk adventje után eljussunk hozzád. Krisztus, a mi Urunk által."
+
+[advent-3-vas]
+title = "Advent 3. vasárnapja"
+seen = "2026-12-13"
+intro = "Imádkozzunk, testvéreim, hogy a tiszta lélek derűjével készülhessünk Megváltónk eljövetelének ünnepére!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Világosítsd meg, Urunk, Szentatyánkat, N. pápát és püspökeinket, hogy mindig a helyes úton vezessék népedet!",
+  "Irányítsd az államférfiakat, hogy jóléthez és boldogsághoz segítsék a nemzeteket!",
+  "Áraszd el tanításod fényével az oltár körül egybegyűlt híveket!",
+  "Töltsd el a keresztény szeretet melegével otthonainkat!",
+  "Tedd boldoggá elhunyt testvéreinket örök világosságod által!",
+]
+conclusion = "Urunk! Keresztelő János tanúságot tett szent Fiad eljöveteléről. Add, hogy örömmel fogadjuk őt a földön, és boldogító látását élvezhessük a mennyben! Aki él és uralkodik mindörökkön örökké."
+
+[advent-4-vas]
+title = "Advent 4. vasárnapja"
+seen = "2026-12-20"
+intro = "Kérjük, testvéreim, a mennyei Atyát, hogy a megváltás titkának felismerése erősítse hitünket, és irányítsa cselekedeteinket!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Adj erőt, Urunk, Egyházadnak a hit megvallására, hogy a világ felismerje általunk a megváltás örömhírét!",
+  "Adj, Urunk, papjaidnak apostoli buzgóságot, és erősítsd meg őket, hogy fáradhatatlanul hirdessék tanításodat!",
+  "Fékezd meg a háború pusztító erőit, hogy békesség szálljon az egész világra!",
+  "Erősítsd meg a Szűzanya közbenjárására minden nő lelkében az anyai hivatás megbecsülését és szeretetét!",
+  "Add meg a szenvedőknek, hogy az üdvösség reményéből erőt merítve viseljék keresztjüket!",
+]
+conclusion = "Mindenható Istenünk! Erősíts meg minket Szentlelked által, hogy a szent Szűz példájára mi is készségesen teljesítsük akaratodat. Krisztus, a mi Urunk által."

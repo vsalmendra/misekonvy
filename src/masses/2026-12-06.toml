@@ -1,0 +1,202 @@
+# Recipe: src/masses/2026-12-06.md
+date = "2026-12-06"
+title = "Advent 2. vasárnapja"
+day = "Advent 2. vasárnapja · B év"
+rank = "lila színben"
+gloria = false
+creed = true
+eucharistic_prayer = 3
+prefaces = ["advent-1"]
+mass_type = "A vasárnap saját miséje"
+
+# Propers: the new missal (Római Misekönyv, 3rd ed. 2021, Advent II. vasárnapja). Latin: Missale
+# Romanum, editio typica tertia (2002), Dominica II Adventus (two-column page, read by column).
+[entrance]
+cite = "Vö. Iz 30,19.30"
+text = '''
+Sion népe! Íme, jön az Úr,
+hogy megmentse a nemzeteket;
+és hallani fogjátok dicsőséges hangját,
+szívetek örömére.
+'''
+la = '''
+Pópulus Sion, ecce Dóminus véniet ad salvándas gentes;
+et audítam fáciet Dóminus glóriam vocis suæ
+in lætítia cordis vestri.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), Advent II. vasárnapja; latin: Missale Romanum, editio typica tertia (2002), Dominica II Adventus"
+text = '''
+Mindenható, irgalmas Istenünk, segíts,
+hogy szent vágyakozással siessünk Fiad elé.
+Mennyei bölcsességeddel nevelj minket,
+hogy evilági elfoglaltságaink
+ne akadályozzanak találkozásunkban szent Fiaddal.
+Aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Omnípotens et miséricors Deus,
+in tui occúrsum Fílii festinántes
+nulla ópera terréni actus impédiant,
+sed sapiéntiæ cæléstis erudítio
+nos fáciat eius esse consórtes.
+Qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Kérünk, Urunk, engeszteljenek ki
+alázatos imádságaink és felajánlott adományaink,
+és bár érdemeink elégtelenek,
+megbocsátó jóságoddal siess segítségünkre.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Placáre, Dómine, quǽsumus,
+nostræ précibus humilitátis et hóstiis,
+et, ubi nulla súppetunt suffrágia meritórum,
+tuæ nobis indulgéntiæ succúrre præsídiis.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Bár 5,5; 4,36"
+text = '''
+Jeruzsálem, kelj fel, állj a magaslatra,
+és lásd azt a gyönyörűséget, amely Istentől jön.
+'''
+la = '''
+Ierúsalem, surge et sta in excélso,
+et vide iucunditátem, quæ véniet tibi a Deo tuo.
+'''
+
+[postcommunion]
+text = '''
+Lelki eledellel tápláltál minket.
+Esedezve kérünk téged, Urunk, Istenünk,
+taníts meg minket ebben a misztériumban való részesedés által,
+hogy a földi dolgokról okosan gondolkodjunk,
+és az égiekhez ragaszkodjunk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Repléti cibo spiritális alimóniæ,
+súpplices te, Dómine, deprecámur,
+ut, huius participatióne mystérii,
+dóceas nos terréna sapiénter perpéndere,
+et cæléstibus inhærére.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: Advent 2. vasárnapja, B év (src/cycle/advent-2-vas-B.json = igenaptár 2023-12-10; year B does not
+# change). Latin: Missale Romanum cum lectionibus 1977, vol. I, Dominica II Adventus, anno B, pp. 202-204
+# (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Készítsük az Úr útját a magunk és embertársaink szívében!"
+cite = "Iz 40,1-5.9-11"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+„Vigasztaljátok meg népemet, vigasztaljátok meg” – ezt mondja Istenetek. „Szóljatok Jeruzsálem szívéhez és kiáltsátok oda neki: Véget ért szolgaságának ideje, bocsánatot nyert gonoszsága, hiszen kétszeresen sújtotta az Úr keze minden bűnéért.”
+
+Egy hang kiált: „Készítsetek utat az Úrnak a pusztában, egyengessétek Istenünk ösvényét a sivatagon át. Minden völgy emelkedjék föl, minden hegy és halom süllyedjen alá. Ami egyenetlen, váljék egyenessé, és sima úttá, ami göröngyös. Akkor megnyilvánul az Úr dicsősége, és meglátják azt mindenek. Igen, az Úr szája mondta ezt így.”
+
+Menj föl egy magas hegyre, te, ki jó hírt viszel Sionnak, emeld föl erősen hangodat, te, aki jó hírt viszel Jeruzsálemnek. Emeld föl hangodat! Ne félj! Hirdesd Júda városainak: „Íme, a ti Istenetek! Isten, az Úr, íme, eljön hatalommal, karjával mindent uralma alá vet. Vele van győzelmének jutalma, és színe előtt a bőséges zsákmány. Úgy legelteti nyáját, mint a pásztor. Karjaiba veszi bárányait, ölében hordozza őket, az anyajuhokat pedig nagy gonddal vezeti.”
+'''
+la = '''
+«Consolamini, consolamini, popule meus, dicit Deus vester. Loquimini ad cor Ierusalem et advocate eam, quoniam completa est malitia eius, dimissa est iniquitas illius, suscepit de manu Domini duplicia pro omnibus peccatis suis».
+
+Vox clamantis in deserto: «Parate viam Domini, rectas facite in solitudine semitas Dei nostri. Omnis vallis exaltabitur, et omnis mons et collis humiliabitur, et erunt prava in directa, et aspera in vias planas, et revelabitur gloria Domini, et videbit omnis caro pariter quod os Domini locutum est».
+
+Super montem excelsum ascende, tu qui evangelizas Sion; exalta in fortitudine vocem tuam, qui evangelizas Ierusalem; exalta, noli timere, dic civitatibus Iuda: «Ecce Deus vester, ecce Dominus Deus in fortitudine veniet, et bracchium eius dominabitur: ecce merces eius cum eo, et opus illius coram illo. Sicut pastor gregem suum pascet, in bracchio suo congregabit agnos et in sinu suo levabit, fetas ipse portabit».
+'''
+
+[psalm]
+cite = "Zsolt 84,9ab-10.11-12.13-14"
+response = "Urunk, mutasd meg nékünk irgalmas szívedet, és üdvösségedet add meg nékünk!"
+la_response = "Ostende nobis, Domine, misericordiam tuam, et salutare tuum da nobis."
+verses = [
+'''
+Hadd halljam, mit mond az én Uram, Istenem,
+mert népének és szentjeinek békét ígér.
+Az istenfélőkhöz valóban közel az üdvösség,
+hogy országunkba dicsőség költözzék.
+''',
+'''
+Irgalom és hűség egymásra lelnek,
+csókot vált az igazság és a béke.
+A földből a hűség kisarjad,
+és az igazságosság tekint le az égből.
+''',
+'''
+Az Úr jóságát megmutatja,
+földünk is meghozza termését.
+Igazság jár az Úr előtt,
+és béke a lába nyomában.
+''']
+la_verses = [
+'''
+Audiam quid loquatur Dominus Deus,
+quoniam loquetur pacem ad plebem suam et sanctos suos.
+Verumtamen prope timentes eum salutare ipsius,
+ut inhabitet gloria in terra nostra.
+''',
+'''
+Misericordia et veritas obviaverunt sibi,
+iustitia et pax osculatae sunt.
+Veritas de terra orta est,
+et iustitia de caelo prospexit.
+''',
+'''
+Etenim Dominus dabit benignitatem,
+et terra nostra dabit fructum suum.
+Iustitia ante eum ambulabit,
+et ponet in via gressus suos.
+''']
+
+[reading2]
+label = "Szentlecke"
+sub = "Szent Péter apostol második leveléből"
+summary = "Mi új eget és új földet várunk."
+cite = "2Pét 3,8-14"
+la_sub = "Lectio Epistolae secundae beati Petri apostoli"
+text = '''
+Szeretteim!
+
+Főképp egy dolog ne kerülje el figyelmeteket: az, hogy egy nap az Úr előtt annyi, mint ezer év, ezer év pedig annyi, mint egy nap. Az Úr nem késik ígéretével, mint ahogy némelyek késedelmesnek tartják, hanem türelemmel viseltetik irántatok, mert nem akarja, hogy valaki is elvesszen, hanem azt, hogy mindenki bűnbánatot tartson. Mint a tolvaj, úgy jön el az Úr napja. Ezen a napon az egek nagy robajjal elpusztulnak, az elemek a tűz hevétől felbomlanak, a föld és ami rajta van, elenyészik.
+
+Mivel így minden elpusztul, minden tekintetben szentül és vallásosan kell élnetek. Hiszen várjátok és siettetitek az Isten napjának eljövetelét, amikor is az egek lángba borulnak és felbomlanak, az elemek a tűz hevétől megolvadnak. Mi az ő ígérete alapján új eget és új földet várunk, az igazságosság hazáját. Szeretteim, minthogy ezt várjuk, azon legyetek, hogy békességben, tisztán és feddhetetlenül találjon benneteket.
+'''
+la = '''
+Carissimi:
+
+Unum hoc non lateat vos, carissimi, quia unus dies apud Dominum sicut mille anni, et mille anni sicut dies unus. Non tardat Dominus promissionem, sicut quidam tarditatem existimant, sed patienter agit in vos, nolens aliquos perire, sed omnes ad paenitentiam reverti. Adveniet autem dies Domini ut fur, in qua caeli magno impetu transient, elementa vero calore solventur, et terra et opera quae in ea invenientur.
+
+Cum haec omnia ita dissolvenda sint, quales oportet esse vos in sanctis conversationibus et pietatibus, exspectantes et properantes adventum diei Dei, propter quam caeli ardentes solventur et elementa ignis ardore tabescent. Novos vero caelos et terram novam secundum promissum ipsius exspectamus, in quibus iustitia habitat. Propter quod, carissimi, haec exspectantes satagite immaculati et inviolati ei inveniri in pace.
+'''
+
+[alleluia]
+cite = "Lk 3,4.6"
+text = "Készítsétek elő az Úr útját! Egyengessétek ösvényét, és minden ember meglátja az Üdvözítőt, akit elküld az Isten."
+la = "Parate viam Domini, rectas facite semitas eius; videbit omnis caro salutare Dei."
+
+[gospel]
+book = "Szent Márk"
+la_book = "Marcum"
+summary = "Keresztelő János hirdeti: Tegyétek egyenessé az Úr ösvényeit!"
+cite = "Mk 1,1-8"
+text = '''
+Jézus Krisztus, az Isten Fia evangéliumának kezdete. Izajás próféta megírta: Íme, elküldöm követemet színed előtt, hogy előkészítse utadat. A pusztában kiáltónak szava: Készítsétek el az Úr útját, tegyétek egyenessé ösvényeit. János ezért a pusztában hirdette a bűnbánat keresztségét a bűnök bocsánatára. Kivonult hozzá Júdea egész vidéke és Jeruzsálem minden lakója. Megvallották bűneiket, ő pedig megkeresztelte őket a Jordán folyóban. János teveszőrből készült ruhát viselt, csípőjét bőröv vette körül; sáskát és vadmézet evett. Ezt hirdette: „Aki utánam jön, hatalmasabb nálam. Arra sem vagyok méltó, hogy lehajoljak és megoldjam a saruszíját. Én vízzel keresztellek titeket, ő pedig Szentlélekkel keresztel majd meg benneteket!”
+'''
+la = '''
+Initium Evangelii Iesu Christi Filii Dei. Sicut scriptum est in Isaia propheta: «Ecce mitto angelum meum ante faciem tuam, qui praeparabit viam tuam: Vox clamantis in deserto: "Parate viam Domini, rectas facite semitas eius"». Fuit Ioannes in deserto baptizans et praedicans baptismum paenitentiae in remissionem peccatorum. Et egrediebatur ad illum omnis Iudaeae regio et Hierosolymitae universi et baptizabantur ab illo in Iordane flumine confitentes peccata sua. Et erat Ioannes vestitus pilis cameli et zona pellicea circa lumbos eius, et locustas et mel silvestre edebat. Et praedicabat dicens: «Venit fortior me post me, cuius non sum dignus procumbens solvere corrigiam calceamentorum eius; ego baptizavi vos aqua, ille vero baptizabit vos in Spiritu Sancto».
+'''
+
+# Prayer of the faithful: igenaptár 2026-12-06 (Advent 2. vasárnapja), saved in src/library/faithful.toml
+# (the Advent Sunday sets, which repeat every year).
+[faithful]
+ref = "@faithful/advent-2-vas"
