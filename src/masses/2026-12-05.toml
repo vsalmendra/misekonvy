@@ -5,10 +5,10 @@ day = "1. adventi hét szombatja · votív mise"
 rank = "lila színben"
 gloria = false
 creed = false
-eucharistic_prayer = 3
+eucharistic_prayer = 4
 # I. adventi prefáció (default: Advent, until 16 December), then the Marian prefaces of the common (I, votive form;
 # II).
-prefaces = ["advent-1", "maria-1", "maria-2"]
+prefaces = ["ep4", "advent-1", "maria-1", "maria-2"]
 mass_type = "Szűz Mária miséi (II. Adventi időben)"
 # Marian preface I, votive form (new missal p. 785: "votív misékben: és amikor tiszteljük a Boldogságos,
 # mindenkor Szűz Máriát"; MR 2002: "in Missis votivis: Et te in veneratióne").
