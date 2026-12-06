@@ -408,7 +408,7 @@ petitions = [
   "Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!",
   "Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!",
   "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
-  { note = "Szükség szerint:", text = "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!" },
+  { note = "Ha a szentmisét elhunytért mutatják be:", text = "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!" },
 ]
 conclusion = "Urunk, te kedveled a szüzességet, de megszenteled a hitvesek szeretetét is. Teljesítsd kéréseinket, és adj Egyházadnak hívásodat követő szüzeket és törvényed szerint élő házastársakat! Aki élsz és uralkodol mindörökkön örökké."
 

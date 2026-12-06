@@ -1,0 +1,229 @@
+# Recipe: src/masses/2026-12-07.md
+date = "2026-12-07"
+title = "Szent Ambrus püspök és egyháztanító"
+day = "2. adventi hét hétfője · emléknap"
+rank = "fehér színben"
+gloria = false
+creed = false
+eucharistic_prayer = 2
+prefaces = ["lelkipasztorok"]
+mass_type = "Saját mise (Római Misekönyv, december 7.)"
+names = [["Szent N.", "Szent Ambrus"]]
+la_names = [["sancti N.", "sancti Ambrósii"]]
+
+# New missal (Római Misekönyv, 3rd ed. 2021), p. 756, 7 December: all five propers are the saint's own. Latin:
+# Missale Romanum, editio typica tertia (2002), Die 7 decembris, S. Ambrosii (two-column page, read by column).
+[entrance]
+cite = "Vö. Sir 15,5"
+text = '''
+Szólásra nyitotta ajkát az Egyházban,
+és az Úr betöltötte őt a bölcsesség és az értelem lelkével,
+a dicsőség ruháját adta rá.
+'''
+la = '''
+In médio Ecclésiæ apéruit os eius,
+et implévit eum Dóminus spíritu sapiéntiæ et intelléctus;
+stolam glóriæ índuit eum.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 7., 756. o.; latin: Missale Romanum, editio typica tertia (2002), Die 7 decembris"
+text = '''
+Istenünk, te példaképül adtad
+Szent Ambrus püspököt, hogy katolikus hitet
+és apostoli bátorságot tanuljunk tőle.
+Támassz Egyházadban szíved szerinti férfiakat,
+akik népedet erős lélekkel
+és nagy bölcsességgel kormányozzák.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Deus, qui beátum Ambrósium epíscopum
+cathólicæ fídei doctórem
+et apostólicæ fortitúdinis exémplum effecísti,
+éxcita in Ecclésia tua viros secúndum cor tuum,
+qui eam fórtiter et sapiénter gubérnent.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Urunk, Istenünk, az áldozat bemutatásánál
+áradjon reánk Szentlelked kegyelméből
+a hit világossága, mely Szent Ambrus püspök
+állandó belső fényessége volt,
+miközben dicsőségedet hirdette.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Illa nos, quǽsumus, Dómine, divína tractántes,
+Spíritus Sanctus fídei luce perfúndat,
+qua beátum Ambrósium
+ad glóriæ tuæ propagatiónem iúgiter collustrávit.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Vö. Zsolt 1,2.3"
+text = '''
+Aki az Úr törvényéről elmélkedik éjjel-nappal,
+megadja gyümölcsét a maga idejében.
+'''
+la = '''
+Qui meditábitur in lege Dómini die ac nocte,
+dabit fructum suum in témpore suo.
+'''
+
+[postcommunion]
+text = '''
+Urunk, Istenünk,
+erősítsen meg minket e szentség ereje,
+hogy Szent Ambrus püspök tanítása nyomán
+előre jussunk a lelki életben,
+bátor szívvel járva utaidon hozzád igyekezzünk,
+és méltóképpen felkészüljünk
+mennyei lakomád édes örömére.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Huius sacraménti, Dómine, virtúte roborátos,
+fac nos beáti Ambrósii documéntis ita profícere,
+ut, viríliter per tuas sémitas festinántes,
+ad ætérni suavitátem convívii præparémur.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: ferial, 2. adventi hét hétfő (src/cycle/advent-2-1.json). Latin: Missale Romanum cum lectionibus 1977,
+# vol. I, Feria secunda (hebdomada II Adventus), pp. 208-210 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Jön az Úr, hogy megszabadítsa népét. A fogságból hazatérőknek ő maga épít jó utat. Boldogok, akik azon járhatnak!"
+cite = "Iz 35,1-10"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+Örüljön a puszta és a kiaszott vidék, ujjongjon a sivatag, és viruljon, mint a liliom. Virulva viruljon és örömében ujjongva daloljon! Mert övé a Libanon dicsősége, a Kármel és a Sáron pompája. Meglátják az Úr dicsőségét, Istenünk fönségét.
+
+Erősítsétek meg az elernyedt kezeket, és a roskadozó térdeket szilárdítsátok meg! Mondjátok a csüggedt szívűeknek: „Bátorság! Ne féljetek! Íme, eljön Istenetek, eljön, hogy bosszút álljon és megfizessen. Maga az Isten jön el, hogy szabadulást hozzon nektek.”
+
+Akkor megnyílik a vakok szeme, és a siketek füle hallani fog. Ugrándozik majd a sánta, mint a szarvas, és a némák nyelve ujjongva ujjong. Mert vizek fakadnak a pusztában, és folyóvizek a sivatagban.
+
+A száraz vidék tóvá változik, a szomjas föld vizek forrásává. A sakálok egykori lakóhelyén zöldellő fű és nád terem. És egy tiszta út vezet majd át rajta, úgy fogják hívni: a szentek útja. Tisztátalan nem léphet rá, sem a balgák nem bolyongnak rajta.
+
+Nem lesz ott oroszlán, és más ragadozó sem jár arra; a megváltottak vándorolnak rajta, akiknek az Úr szabadulást szerzett, azok térnek vissza rajta. Éneket zengve érnek a Sionra, és örök boldogságot tükröz az arcuk. Öröm és ujjongás jár a nyomukban, mert fájdalom és siralom nem lesz többé.
+'''
+la = '''
+Laetabitur deserta et invia, et exsultabit solitudo et florebit quasi lilium. Germinans germinabit, et exsultabit laetabunda et laudans. Gloria Libani data est ei, decor Carmeli et Saron; ipsi videbunt gloriam Domini et decorem Dei nostri.
+
+Confortate manus dissolutas, et genua debilia roborate; dicite pusillanimis: «Confortamini et nolite timere: Ecce Deus vester ultionem adducet retributionis: Deus ipse veniet et salvabit vos».
+
+Tunc aperientur oculi caecorum, et aures surdorum patebunt; tunc saliet sicut cervus claudus, et aperta erit lingua mutorum; quia scissae sunt in deserto aquae, et torrentes in solitudine.
+
+Et quae erat arida erit in stagnum, et sitiens in fontes aquarum. In cubilibus, in quibus prius dracones habitabant, orietur viror calami et iunci. Et erit ibi semita et via, et via sancta vocabitur; non transibit per eam pollutus; et haec erit vobis directa via, ita ut stulti non errent per eam.
+
+Non erit ibi leo, et mala bestia non ascendet per eam nec invenietur ibi; et ambulabunt qui liberati fuerint et redempti a Domino convertentur, et venient in Sion cum laude et laetitia sempiterna super caput eorum; gaudium et laetitiam obtinebunt, et fugiet dolor et gemitus.
+'''
+
+[psalm]
+cite = "Zsolt 84,9ab-10.11-12.13-14"
+response = "Íme, jön a mi Urunk, Istenünk, és üdvözít minket."
+la_response = "Ecce Deus noster veniet et salvabit nos."
+verses = [
+'''
+Hadd halljam, mit mond az én Uram, Istenem,
+mert népének és szentjeinek békét ígér.
+Az istenfélőhöz valóban közel az üdvösség,
+hogy országukba dicsőség költözzék.
+''',
+'''
+Irgalom és hűség majd egymásra lelnek,
+csókot vált az igazság és a béke.
+A földből a hűség kisarjad,
+és az igazságosság tekint le az égből.
+''',
+'''
+Az Úr az ő jóságát megmutatja,
+földünk is meghozza termését.
+Igazság jár az Úr előtt,
+és béke a lába nyomában.
+''']
+la_verses = [
+'''
+Audiam quid loquatur Dominus Deus,
+quoniam loquetur pacem ad plebem suam et sanctos suos.
+Verumtamen prope timentes eum salutare ipsius,
+ut inhabitet gloria in terra nostra.
+''',
+'''
+Misericordia et veritas obviaverunt sibi,
+iustitia et pax osculatae sunt.
+Veritas de terra orta est,
+et iustitia de caelo prospexit.
+''',
+'''
+Etenim Dominus dabit benignitatem,
+et terra nostra dabit fructum suum.
+Iustitia ante eum ambulabit,
+et ponet in via gressus suos.
+''']
+
+[alleluia]
+cite = ""
+text = "Íme, jön a föld Ura s Királya, leoldja rólunk a bűnök láncát."
+la = "Ecce veniet Rex, Dominus terrae, et ipse auferet iugum captivitatis nostrae."
+
+[gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "A béna meggyógyítása mutatja, hogy köztünk van a megjövendölt Gyógyító."
+cite = "Lk 5,17-26"
+text = '''
+Egyik napon, amikor Jézus tanított, farizeusok és törvénytudók is ültek körülötte, akik Galilea és Júdea különböző falvaiból és Jeruzsálemből jöttek. Az Úr ereje akkor arra indította Jézust, hogy gyógyítson.
+
+Ekkor néhány férfi egy béna embert hozott hordágyon. Be akarták vinni a házba, hogy eléje tegyék, de a tömeg miatt nem fértek hozzá. Ezért fölmentek a tetőre, és azon át bocsátották le ágyastul a középre, Jézus elé. Hitük láttára Jézus így szólt: „Ember, bocsánatot nyertek bűneid.” Erre az írástudók és a farizeusok azt gondolták magukban: „Ki ez, hogy így mer káromkodni? Ki bocsáthatja meg a bűnöket? Nemde egyedül Isten?”
+
+Jézus pedig gondolataikba látva megszólalt: „Miért gondolkodtok így magatokban? Mi könnyebb, ha azt mondom: »Bocsánatot nyertek bűneid!« – vagy azt: »Kelj föl és járj!«? Tudjátok meg tehát, hogy az Emberfiának van hatalma a földön a bűnök megbocsátására.” Ezzel a bénához fordult: „Mondom neked, kelj föl, fogd ágyadat, és menj haza!” Erre ő a szemük láttára tüstént fölkelt. Fogta ágyát, amelyen feküdt, és Istent magasztalva hazament. Erre mindnyájukat ámulat fogta el, magasztalták Istent, és félelemmel eltelve mondogatták: „Csodadolgokat láttunk ma.”
+'''
+la = '''
+In una dierum Iesus erat docens, et erant Pharisaei sedentes et Legis doctores qui venerant ex omni castello Galilaeae et Iudaeae et Ierusalem; et virtus Domini erat ei ad sanandum.
+
+Et ecce viri portantes in lecto hominem qui erat paralyticus, et quaerebant eum inferre et ponere ante eum. Et non invenientes qua parte illum inferrent prae turba, ascenderunt supra tectum et per tegulas summiserunt illum cum lectulo in medium ante Iesum. Quorum fidem ut vidit, dixit: «Homo, remittuntur tibi peccata tua». Et coeperunt cogitare scribae et Pharisaei dicentes: «Quis est hic qui loquitur blasphemias? Quis potest dimittere peccata, nisi solus Deus?»
+
+Ut cognovit autem Iesus cogitationes eorum, respondens dixit ad illos: «Quid cogitatis in cordibus vestris? Quid est facilius, dicere: "Dimittuntur tibi peccata tua", an dicere: "Surge et ambula"? Ut autem sciatis quia Filius hominis potestatem habet in terra dimittere peccata», ait paralytico: «Tibi dico, surge, tolle lectulum tuum et vade in domum tuam». Et confestim surgens coram illis, tulit in quo iacebat, et abiit in domum suam magnificans Deum. Et stupor apprehendit omnes, et magnificabant Deum, et repleti sunt timore dicentes: «Vidimus mirabilia hodie».
+'''
+
+# Prayer of the faithful: the Advent week 2 set of the day (igenaptár 2026-12-07) first; then, as the user asked,
+# the pastors' set (library `papak-lelkipasztorok`); and (standing rule 2026-11-27: every set related to the saint)
+# the doctors' set (`egyhaztanitok`) — Ambrose is a bishop and a doctor of the Church.
+[[faithful]]
+label = "Advent"
+intro = "Testvéreim! Kérjük Urunkat, Jézus Krisztust, aki meggyógyítja gyöngeségeinket, hallgassa meg kéréseinket!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Szentlelked kiárasztásával újítsd meg, Urunk, Egyházadat!",
+  "Jusson eléd, Urunk, az árvák, az özvegyek, a kizsákmányoltak és az elnyomottak kiáltása! Szakítsd fel az ég felhőit, és jöjj el szabadító hatalmaddal!",
+  "Segítsd, Urunk, mindazokat, akik elzárták előled lelküket, hogy üdvözítő jelenléted megérinthesse őket!",
+  "Gyógyítsd, Urunk, bűntől sebzett lelkünk sebeit!",
+  "Adj gyógyulást a szenvedőknek: a betegek szentsége által erősítsd meg őket!",
+]
+conclusion = "Mert te meghallgatod a benned bízók kérését, ezért magasztalunk és áldunk. Aki élsz és uralkodol mindörökkön örökké."
+
+[[faithful]]
+label = "Lelkipásztorok"
+ref = "@faithful/papak-lelkipasztorok"
+petitions = [
+  "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+  "Aki nyájadat Péterre és utódaira bíztad, add, hogy Leó pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+  "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+  "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+  "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+  { note = "Ha a szentmisét elhunytért mutatják be:", text = "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!" },
+]
+
+[[faithful]]
+label = "Egyháztanítók"
+ref = "@faithful/egyhaztanitok"
