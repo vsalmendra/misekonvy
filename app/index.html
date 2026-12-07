@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#a3171b">
 <meta name="color-scheme" content="light dark">
-<meta name="build" content="0753d9b16b">
+<meta name="build" content="4ca35f1db6">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -179,17 +179,19 @@ body.empty .next-para { display: none; }
 .vbtns button[aria-pressed="true"]::before { background: var(--rubric); border-color: var(--rubric); opacity: 1; }
 .vbtns button:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
 /* Silent parts (gestures, the priest's quiet prayers): a short one stands in the text, faded; a longer one is
-   hidden behind a small centred grey button (two chevrons, like "<>" turned upright). */
+   hidden behind a small centred button (two chevrons, like "<>" turned upright) with the same discreet framed look as the
+   side buttons (user, 2026-12-07). */
 .sil { margin: .3rem 0; }
 .sil-bar { display: flex; justify-content: center; }
 .sil-btn { display: inline-flex; align-items: center; justify-content: center; width: 3.6rem; height: 1.55rem; padding: 0;
-  border: 0; border-radius: 8px; background: rgba(128, 128, 128, .16); color: var(--muted); opacity: .85; cursor: pointer; }
+  border: 1px solid var(--line); border-radius: 15px; background: var(--bg); color: var(--rubric); opacity: .5; cursor: pointer;
+  box-shadow: 0 1px 5px rgba(0,0,0,.12); }
 .sil-btn svg { width: .6rem; height: .9rem; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 .sil-btn .ic-open { display: none; }
 .sil-btn[aria-expanded="true"] .ic-closed { display: none; }
 .sil-btn[aria-expanded="true"] .ic-open { display: block; }
 .sil-btn:hover, .sil-btn[aria-expanded="true"], .sil-btn:focus-visible { opacity: 1; }
-.sil-btn:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
+.sil-btn:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
 /* a short silent part is not hidden: faded, small, set a little towards the right */
 .sil-sm { margin: .15rem 0 .35rem; }
 .sil-sm .sil-body { margin: 0; opacity: .7; }
