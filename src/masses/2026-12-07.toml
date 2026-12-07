@@ -196,26 +196,31 @@ Et ecce viri portantes in lecto hominem qui erat paralyticus, et quaerebant eum 
 Ut cognovit autem Iesus cogitationes eorum, respondens dixit ad illos: «Quid cogitatis in cordibus vestris? Quid est facilius, dicere: "Dimittuntur tibi peccata tua", an dicere: "Surge et ambula"? Ut autem sciatis quia Filius hominis potestatem habet in terra dimittere peccata», ait paralytico: «Tibi dico, surge, tolle lectulum tuum et vade in domum tuam». Et confestim surgens coram illis, tulit in quo iacebat, et abiit in domum suam magnificans Deum. Et stupor apprehendit omnes, et magnificabant Deum, et repleti sunt timore dicentes: «Vidimus mirabilia hodie».
 '''
 
-# Prayer of the faithful: the Advent week 2 set (library `advent-2-vas`, igenaptár's Advent 2 Sunday set) first, then
-# the Monday's own set (igenaptár 2026-12-07, about healing, matching the gospel); then, as the user asked,
-# the pastors' set (library `papak-lelkipasztorok`); and (standing rule 2026-11-27: every set related to the saint)
-# the doctors' set (`egyhaztanitok`) — Ambrose is a bishop and a doctor of the Church.
+# Prayer of the faithful: the four sets "Advent köznapjaira I-IV" of the missal (user's photos, 2026-12-07; library
+# `advent-koznap-1..4`; "N. pápánk" → "Leó pápánk" in the first), then the pastors' set (the user's request) and,
+# under the standing rule (Ambrose is a bishop and a doctor), the doctors' set. All as dots.
 [[faithful]]
-label = "Advent 2. hete"
-ref = "@faithful/advent-2-vas"
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
 
 [[faithful]]
-label = "Hétfő"
-intro = "Testvéreim! Kérjük Urunkat, Jézus Krisztust, aki meggyógyítja gyöngeségeinket, hallgassa meg kéréseinket!"
-response = "Kérünk téged, hallgass meg minket!"
-petitions = [
-  "Szentlelked kiárasztásával újítsd meg, Urunk, Egyházadat!",
-  "Jusson eléd, Urunk, az árvák, az özvegyek, a kizsákmányoltak és az elnyomottak kiáltása! Szakítsd fel az ég felhőit, és jöjj el szabadító hatalmaddal!",
-  "Segítsd, Urunk, mindazokat, akik elzárták előled lelküket, hogy üdvözítő jelenléted megérinthesse őket!",
-  "Gyógyítsd, Urunk, bűntől sebzett lelkünk sebeit!",
-  "Adj gyógyulást a szenvedőknek: a betegek szentsége által erősítsd meg őket!",
-]
-conclusion = "Mert te meghallgatod a benned bízók kérését, ezért magasztalunk és áldunk. Aki élsz és uralkodol mindörökkön örökké."
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
 
 [[faithful]]
 label = "Lelkipásztorok"

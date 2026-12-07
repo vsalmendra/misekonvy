@@ -595,3 +595,63 @@ petitions = [
   "Add meg a szenvedőknek, hogy az üdvösség reményéből erőt merítve viseljék keresztjüket!",
 ]
 conclusion = "Mindenható Istenünk! Erősíts meg minket Szentlelked által, hogy a szent Szűz példájára mi is készségesen teljesítsük akaratodat. Krisztus, a mi Urunk által."
+
+# Advent köznapjaira I-IV (the Hungarian missal, "Egyetemes könyörgések", pp. 645-648; the user's photos, 2026-12-07).
+# For the weekdays of Advent. "N." = the pope (fill in per Mass). IV: the book prints "adventi hajnalok/szent idő";
+# "szent idő" is used here ("hajnalok" for Rorate Masses).
+
+[advent-koznap-1]
+title = "Advent köznapjaira I."
+seen = "missal pp. 645-648"
+intro = "Testvéreim! Urunk eljövetelét várjuk. Ő az, akire a népek várakoznak, ő a világ Megváltója. Terjesszük eléje bizalommal kéréseinket!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet N. pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+conclusion = "Kérünk, Istenünk, irgalmas jóságod oltalmazza könyörgő népedet. Segítsd földi életének adventi zarándokútján, hogy kegyelmedtől kísérve boldogan elérhesse az örök élet beteljesülését. Krisztus, a mi Urunk által."
+
+[advent-koznap-2]
+title = "Advent köznapjaira II."
+seen = "missal pp. 645-648"
+intro = "Testvéreim! Az ószövetségi választott nép vágyakozó reménységével készüljünk Jézus születésére, és kérjük bizalommal mennyei Atyánkat!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Töltsd el, Urunk, lelkünket hálával és imádással Fiad megtestesülésének titka iránt!",
+  "Erősítsd bennünk a reménységet, hogy mindig elnyerjük szent ígéreteid teljesedését!",
+  "Add, Urunk, hogy alázatosan fogadjuk isteni gondviselésed rendeléseit!",
+  "Add, Urunk, hogy hívő lélekkel várjuk Szent Fiad második eljövetelét is!",
+  "S végül add meg, hogy az utolsó ítélet napján Szent Fiad jobbján állhassunk!",
+]
+conclusion = "Istenünk! Te azt akarod, hogy híveid szívvel-lélekkel törekedjenek az üdvösségre. Add, hogy mindig ragaszkodjunk hozzád, és elnyerjük az örök életet. Krisztus, a mi Urunk által."
+
+[advent-koznap-3]
+title = "Advent köznapjaira III."
+seen = "missal pp. 645-648"
+intro = "Testvéreim! Szűzanyánk közbenjárását kérve forduljunk a mennyei Atyához!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Add, Urunk, hogy mi is a Szűzanya bizalmával hagyatkozzunk a te gondviselésedre!",
+  "Engedd, Urunk, hogy miként a Szűzanya, úgy mi is Krisztus-hordozók legyünk a világban!",
+  "Add, Urunk, hogy krisztusi küldetésünkben álljon mellettünk Szűzanyánk, a jó tanácsnak Anyja!",
+  "Add, Urunk, hogy apostoli fáradozásaink közben töltsön el minket a Szentlélek ereje és vigasztalása!",
+  "Halottainknak pedig minden buzgólkodásukért add bőséges jutalmadat!",
+]
+conclusion = "Urunk és Istenünk! Te bőségesen adod kegyelmedet mindazoknak, akik kitárják előtted szívüket. Add, hogy soha ne zárkózzunk el, hanem kegyelmedet befogadva tegyünk rólad tanúságot az emberek előtt. Krisztus, a mi Urunk által."
+
+[advent-koznap-4]
+title = "Advent köznapjaira IV."
+seen = "missal pp. 645-648"
+intro = "Testvéreim! Isten kinyilatkoztatása fényt hozott a bűn éjszakájában sínylődő világba. Az adventi szent idő folyamán mi is kérjük az ő megvilágosító kegyelmét!"
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Hogy kegyelmed fénye elűzze lelkünkből a bűn sötétségét!",
+  "Hogy tanításod világossága legyen útmutatónk és eligazítónk az életben!",
+  "Hogy életünk példájával mi is világossága legyünk embertestvéreinknek!",
+  "Hogy elhunyt testvéreinknek fényeskedjék örök világosságod!",
+  "Hogy földi életünk után dicsőséged fénye bennünk is felragyogjon!",
+]
+conclusion = "Mindenható, örök Isten! Te meg nem közelíthető fényességben lakozol. Add, hogy kegyelmeddel mi is eljuthassunk a mennyei dicsőség fényébe. Krisztus, a mi Urunk által."

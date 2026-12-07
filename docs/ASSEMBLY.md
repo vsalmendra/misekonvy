@@ -119,6 +119,9 @@ feltöltve." beside the first line of the text.
   (apostles, angels, martyrs, popes/pastors, doctors, missionaries, holy men, holy women, …) and for feasts
   (saved 2026-11-24; sets 1, 2, 11, 17, 22, 28, 35 were not on igenaptár in 2026-06 … 2027-11). Use one with
   `[[faithful]]` + `ref = "@faithful/<key>"` (+ `label`); the day's own set stays first/default unless asked.
+  **Advent weekdays (user, 2026-12-07):** the Advent weekday sets are the missal's "Advent köznapjaira I–IV"
+  (`advent-koznap-1..4`, from the user's photos of pp. 645-648) — NOT igenaptár's day-specific weekday set and not the
+  Sunday sets; offer I–IV as dots (the pope in I: "Leó pápánk"). The Advent Sunday sets are `advent-1-vas`…`advent-4-vas`.
   **Standing rule (user, 2026-11-27): whenever a prayer-of-the-faithful set is related to the saint or the
   celebration of the day (category set such as martyrs/apostles/popes/holy men or women, a feast's own set, the
   Marian set on a Mary Mass …), include it as an option (dot) next to the day's set — without being asked.** Look it
