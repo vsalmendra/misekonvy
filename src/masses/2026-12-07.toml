@@ -196,11 +196,16 @@ Et ecce viri portantes in lecto hominem qui erat paralyticus, et quaerebant eum 
 Ut cognovit autem Iesus cogitationes eorum, respondens dixit ad illos: «Quid cogitatis in cordibus vestris? Quid est facilius, dicere: "Dimittuntur tibi peccata tua", an dicere: "Surge et ambula"? Ut autem sciatis quia Filius hominis potestatem habet in terra dimittere peccata», ait paralytico: «Tibi dico, surge, tolle lectulum tuum et vade in domum tuam». Et confestim surgens coram illis, tulit in quo iacebat, et abiit in domum suam magnificans Deum. Et stupor apprehendit omnes, et magnificabant Deum, et repleti sunt timore dicentes: «Vidimus mirabilia hodie».
 '''
 
-# Prayer of the faithful: the Advent week 2 set of the day (igenaptár 2026-12-07) first; then, as the user asked,
+# Prayer of the faithful: the Advent week 2 set (library `advent-2-vas`, igenaptár's Advent 2 Sunday set) first, then
+# the Monday's own set (igenaptár 2026-12-07, about healing, matching the gospel); then, as the user asked,
 # the pastors' set (library `papak-lelkipasztorok`); and (standing rule 2026-11-27: every set related to the saint)
 # the doctors' set (`egyhaztanitok`) — Ambrose is a bishop and a doctor of the Church.
 [[faithful]]
-label = "Advent"
+label = "Advent 2. hete"
+ref = "@faithful/advent-2-vas"
+
+[[faithful]]
+label = "Hétfő"
 intro = "Testvéreim! Kérjük Urunkat, Jézus Krisztust, aki meggyógyítja gyöngeségeinket, hallgassa meg kéréseinket!"
 response = "Kérünk téged, hallgass meg minket!"
 petitions = [
