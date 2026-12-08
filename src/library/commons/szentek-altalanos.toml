@@ -370,3 +370,65 @@ discamus te super omnia semper inquirere,
 et novi hominis formam in hoc saeculo portare.
 Per Christum Dominum nostrum.
 '''
+
+# B. Egy szent, 1 (Szentek általános miséi; new missal, Római Misekönyv 3rd ed. 2021, pp. 832-833, checked
+# 2026-12-09). Latin: Missale Romanum, editio typica tertia (2002), Commune sanctorum, B. Pro uno Sancto, 1.
+# The common's own collect is not stored (the days that use it have their own). "Szent N." / "beáti N." are filled
+# per Mass via `names` / `la_names`. communion_b = the book's "Vagy" (Mt 6,33).
+[egy-szent-1]
+entrance_cite = "Vö. Zsolt 20,2-3"
+entrance = '''
+Urunk, hatalmadnak örvend az igaz,
+és mérhetetlenül ujjong segítséged miatt.
+Betöltötted szíve vágyát,
+nem tagadtad meg ajka óhaját.
+'''
+entrance_la = '''
+In virtúte tua, Dómine, lætábitur iustus,
+et super salutáre tuum exsultábit veheménter;
+desidérium ánimæ eius tribuísti ei.
+'''
+offertory = '''
+Kérünk, Urunk, Istenünk, hogy ez az áldozat,
+amelyet Szent N. emlékezetére bemutatunk neked,
+árassza hívő népedre a béke és az egység áldását.
+Krisztus, a mi Urunk által.
+'''
+offertory_la = '''
+Præsénti oblatióne, Dómine, in beáti N. commemoratióne deláta,
+fidélibus tuis, quǽsumus, pacis et unitátis dona largíre.
+Per Christum Dóminum nostrum.
+'''
+communion_cite = "Vö. Mt 16,24"
+communion = '''
+Aki követni akar, tagadja meg önmagát,
+vegye keresztjét és kövessen engem – mondja az Úr.
+'''
+communion_la = '''
+Qui vult veníre post me, ábneget semetípsum,
+et tollat crucem suam, et sequátur me, dicit Dóminus.
+'''
+communion_b_cite = "Mt 6,33"
+communion_b = '''
+Keressétek először az Isten országát,
+és minden mást megkaptok hozzá – mondja az Úr.
+'''
+communion_b_la = '''
+Primum quǽrite regnum Dei,
+et ómnia adiciéntur vobis, dicit Dóminus.
+'''
+postcommunion = '''
+Urunk, Istenünk, a mennyei lakoma,
+amelyben Szent N. emléknapján részesültünk,
+szentelje meg szívünket és lelkünket,
+hogy valóban az isteni természet részesei lehessünk.
+Krisztus, a mi Urunk által.
+'''
+postcommunion_la = '''
+Sacraménta quæ súmpsimus, Dómine,
+in beáti N. commemoratióne
+mentes et corda nostra sanctíficent,
+ut divínæ consórtes natúræ éffici mereámur.
+Per Christum Dóminum nostrum.
+'''
+

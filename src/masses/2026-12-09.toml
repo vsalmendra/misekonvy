@@ -1,0 +1,149 @@
+# Recipe: src/masses/2026-12-09.md
+date = "2026-12-09"
+title = "Szent Juan Diego Cuauhtlatoatzin"
+day = "2. adventi hét szerdája · választható emléknap"
+rank = "fehér színben"
+gloria = false
+creed = false
+eucharistic_prayer = 2
+# I. adventi prefáció (Advent, until 16 December) first, then the saints' prefaces.
+prefaces = ["advent-1", "szentek-1", "szentek-2"]
+mass_type = "Szentek általános miséi: egy szent (B. 1) · saját könyörgéssel"
+names = [["Szent N.", "Szent Juan Diego"]]
+la_names = [["beáti N.", "beáti Ioánnis Didaci"]]
+
+# New missal (Római Misekönyv, 3rd ed.), December 9: "Szent Juan Diego Cuauhtlatoatzin guadalupei látnok (választható
+# emléknap) — Szentek általános miséi: egy szent, 832. o." + own collect (p. 759). The Latin of the collect is not in
+# the 2002 missal (Juan Diego was added later): none yet.
+entrance = "@szentek-altalanos/egy-szent-1"
+offertory = "@szentek-altalanos/egy-szent-1"
+postcommunion = "@szentek-altalanos/egy-szent-1"
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 9., 759. o.; latin: nincs a Missale Romanum 2002-ben"
+text = '''
+Istenünk, te a Boldogságos Szűz Mária
+néped iránti szeretetét
+Szent Juan Diego által is megmutattad.
+Közbenjárására add meg nekünk,
+hogy Szűzanyánknak Guadalupében adott
+intelmeit kövessük,
+és így akaratodat szüntelenül teljesítsük.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+
+[[communion]]
+ref = "@szentek-altalanos/egy-szent-1"
+[[communion]]
+ref = "@szentek-altalanos/egy-szent-1:communion_b"
+
+# Readings of the time: ferial, 2. adventi hét szerda (src/cycle/advent-2-3.json). Latin: Missale Romanum cum
+# lectionibus 1977, vol. I, Feria quarta (hebdomada II Adventus), pp. 214-216 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Hatalmas az Úr, és megerősíti az elfáradtakat: a benne bízók új erőre kapnak."
+cite = "Iz 40,25-31"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+Prófétája által szól az Úr: A szent és nagy hatalmú Isten kérdezi: „Kihez hasonlítotok ti engem? És kivel tesztek egyenlővé? Emeljétek föl tekinteteteket és lássátok: Ki alkotta mind a csillagokat? Ő, aki elvezeti seregüket, megszámolja őket, és nevén szólítja valamennyit; hatalma és nagy ereje miatt el nem marad egy sem. Miért mondod ezt, Jákob, miért beszélsz így, Izrael: »Sorsom el van rejtve az Úr elől, és igazságom elkerüli Istenem figyelmét«? Hát nem tudod és nem hallottad még, hogy örökkévaló Isten az Úr? Ő teremtette a föld határait. Nem lankad el és nem fárad el, és bölcsessége kifürkészhetetlen. Erőt ad a fáradtaknak, és gyámolítja a kimerültét. Még a fiatalok is elfáradhatnak, ellankadhatnak, az ifjak is összeeshetnek erőtlenül. De akik az Úrban bíznak, új erőre kapnak, szárnyra kelnek, mint a sasok. Futnak, de nem fáradnak ki, járnak-kelnek, de nem lankadnak el.”
+'''
+la = '''
+«Cui assimilastis me et adaequastis?», dicit Sanctus. Levate in excelsum oculos vestros, et videte: quis creavit haec, qui educit in numero militiam eorum, et omnes ex nomine vocat? Prae multitudine fortitudinis et roboris virtutisque eius, neque unum reliquum fuit. Quare dicis, Iacob, et loqueris, Israel: «Abscondita est via mea a Domino, et a Deo meo iudicium meum transivit?» Numquid nescis, aut non audisti? Deus sempiternus Dominus, qui creavit terminos terrae, non deficiet, neque laborabit, nec est investigatio sapientiae eius. Qui dat lasso virtutem, et his qui non sunt fortitudinem et robur multiplicat. Deficient pueri et laborabunt, et iuvenes in infirmitate cadent; qui autem sperant in Domino mutabunt fortitudinem, assument pennas sicut aquilae, current et non laborabunt, ambulabunt et non deficient.
+'''
+
+[psalm]
+cite = "Zsolt 102,1-2.3-4.8 és 10"
+response = "Áldjad, én lelkem, áldjad az Urat!"
+la_response = "Benedic, anima mea, Domino."
+verses = [
+'''
+Áldjad, lelkem, az Urat,
+egész bensőm az ő szent nevét áldja.
+Áldjad, lelkem, az Urat,
+és ne feledd, hogy hozzád milyen jó volt.
+''',
+'''
+Megbocsátja minden vétkedet,
+meggyógyítja minden gyengeséged.
+A pusztulástól megmenti életed,
+kegyelmében és irgalmában meg is koronázza.
+''',
+'''
+Irgalmas és kegyes a mi Istenünk,
+nagy irgalmú és hosszan tűrő.
+Nem bűneink szerint bánik vélünk,
+és nem gonoszságaink szerint fizet vissza nekünk.
+''']
+la_verses = [
+'''
+Benedic, anima mea, Domino;
+et omnia quae intra me sunt, nomini sancto eius.
+Benedic, anima mea, Domino,
+et noli oblivisci omnes retributiones eius.
+''',
+'''
+Qui propitiatur omnibus iniquitatibus tuis,
+qui sanat omnes infirmitates tuas;
+qui redimit de interitu vitam tuam,
+qui coronat te in misericordia et miserationibus.
+''',
+'''
+Miserator et misericors Dominus,
+longanimis et multae misericordiae.
+Non secundum peccata nostra fecit nobis,
+neque secundum iniquitates nostras retribuit nobis.
+''']
+
+[alleluia]
+cite = ""
+text = "Íme, jön már az Úr, hogy népét megváltsa, boldog, aki készen áll, hogy találkozzék véle!"
+la = "Ecce veniet Dominus, ut salvet populum suum; beati qui parati sunt occurrere illi."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "Jézus magához hívja a megfáradtakat és a szenvedőket."
+cite = "Mt 11,28-30"
+text = '''
+Abban az időben Jézus így szólt az őt követő emberekhez: „Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítelek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű –, és nyugalmat talál lelketek. Mert az én igám édes, és az én terhem könnyű.”
+'''
+la = '''
+In illo tempore: Respondens Iesus dixit: «Venite ad me, omnes qui laboratis et onerati estis, et ego reficiam vos. Tollite iugum meum super vos et discite a me, quia mitis sum et humilis corde, et invenietis requiem animabus vestris; iugum enim meum suave et onus meum leve est».
+'''
+
+# Prayer of the faithful (standing rules 2026-11-27 / 2026-12-07): the Advent weekday sets I-IV of the missal
+# (library `advent-koznap-1..4`; "Leó pápánkra" in I), then the sets related to the saint: holy men (a lay man,
+# `szent-ferfiak`) and the Virgin Mary (Our Lady of Guadalupe, `szuz-maria`).
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
+
+[[faithful]]
+label = "Szent férfiak"
+ref = "@faithful/szent-ferfiak"
+
+[[faithful]]
+label = "Szűz Mária"
+ref = "@faithful/szuz-maria"
