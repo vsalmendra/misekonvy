@@ -1,0 +1,256 @@
+# Recipe: src/masses/2026-12-08.md
+date = "2026-12-08"
+title = "A Boldogságos Szűz Mária szeplőtelen fogantatása"
+day = "Főünnep · Advent 2. hete"
+rank = "fehér színben"
+gloria = true
+creed = true
+eucharistic_prayer = 3
+prefaces = ["maria-egyhaz"]
+mass_type = "Saját mise (főünnep, Római Misekönyv, december 8.)"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), pp. 757-759, 8 December: all propers and the preface are the day's own.
+# Latin: Missale Romanum, editio typica tertia (2002), Die 8 decembris (two-column page, read by column).
+[entrance]
+cite = "Iz 61,10"
+text = '''
+Örvendezve örvendek az Úrban,
+és lelkem ujjong az én Istenemben,
+mert az üdvösség ruhájába öltöztetett engem,
+és az igazság palástját terítette rám
+mint menyasszonyra, aki ékszerekkel díszíti magát.
+'''
+la = '''
+Gaudens gaudébo in Dómino,
+et exsultábit ánima mea in Deo meo;
+quia índuit me vestiméntis salútis,
+et induménto iustítiæ circúmdedit me,
+quasi sponsam ornátam monílibus suis.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 8., 757. o.; latin: Missale Romanum, editio typica tertia (2002), Die 8 decembris"
+text = '''
+Istenünk, te méltó hajlékot készítettél Fiadnak
+a Boldogságos Szűz Mária szeplőtelen fogantatásában,
+amikor őt Fiad halálának érdeméért
+eleve megóvtad minden bűntől.
+Szűz Mária közbenjárására engedd,
+hogy mi is tiszta lélekkel jussunk el hozzád.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Deus, qui per immaculátam Vírginis Conceptiónem
+dignum Fílio tuo habitáculum præparásti,
+quǽsumus, ut, qui ex morte eiúsdem Fílii tui prævísa,
+eam ab omni labe præservásti,
+nos quoque mundos, eius intercessióne,
+ad te perveníre concédas.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Urunk, Istenünk, fogadd jóságosan és
+fordítsd üdvösségünkre az áldozati adományt,
+amelyet a Boldogságos Szűz Mária
+szeplőtelen fogantatásának ünnepén bemutatunk.
+Hittel valljuk,
+hogy kegyelmed eleve megóvta őt minden bűntől,
+és kérünk, adj közbenjárására vétkeinktől szabadulást nekünk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Salutárem hóstiam,
+quam in sollemnitáte immaculátæ Conceptiónis
+beátæ Vírginis Maríæ tibi, Dómine, offérimus,
+súscipe dignánter, et præsta,
+ut, sicut illam tua grátia præveniénte
+ab omni labe profitémur immúnem,
+ita, eius intercessióne, a culpis ómnibus liberémur.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+text = '''
+Dicső dolgokat mondanak rólad, Mária,
+mert tőled született Krisztus,
+a mi Istenünk, az igazság Napja.
+'''
+la = '''
+Gloriósa dicta sunt de te, María,
+quia ex te ortus est sol iustítiæ, Christus Deus noster.
+'''
+
+[postcommunion]
+text = '''
+Urunk, Istenünk, gyógyítsa bennünk
+a magunkhoz vett szentség ereje
+az áteredő bűn sebeit,
+miután ettől a bűntől Szűz Máriát
+a szeplőtelen fogantatás kiváltsága által
+már eleve megóvtad.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Sacraménta quæ súmpsimus, Dómine Deus noster,
+illíus in nobis culpæ vúlnera réparent,
+a qua immaculátam beátæ Maríæ Conceptiónem
+singuláriter præservásti.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: the solemnity's own (src/cycle/fix-12-08.json, igenaptár 2026-12-08). Latin: Missale Romanum cum
+# lectionibus 1977, Proprium sanctorum, Die 8 decembris, pp. 860-863 (OCR corrected by hand; Vulgate
+# numbering; Gen 3,20 from the same lectionary's Commune B. Mariae Virginis, where it is printed whole).
+[reading1]
+label = "Olvasmány"
+sub = "a Teremtés könyvéből"
+summary = "Ellenségeskedést vetek közéd és az asszony közé, a te ivadékod és az ő ivadéka közé."
+cite = "Ter 3,9-15.20"
+la_sub = "Lectio libri Genesis"
+text = '''
+Az (első) ember és felesége a bűn elkövetése után elrejtőztek az Édenkert fái között. De az Úristen hívta az embert, és így szólt hozzá: „Hol vagy?”
+
+Ő így válaszolt: „Hallottam lépteidet a kertben, s féltem, mert mezítelen vagyok, tehát elrejtőztem.”
+
+De Isten így szólt: „Ki adta tudtodra, hogy mezítelen vagy? Talán ettél a fáról, amelyről megtiltottam, hogy egyél?”
+
+Az ember így válaszolt: „Az asszony, akit mellém rendeltél, ő adott nekem a fáról, ezért ettem.”
+
+Az Úristen megkérdezte az asszonyt: „Mit tettél?” Az asszony így felelt: „A kígyó vezetett félre, azért ettem.”
+
+Az Úristen így szólt a kígyóhoz: „Mivel ezt tetted, átkozott leszel minden állat és a mező minden vadja között. Hasadon csúszol, és a föld porát eszed életed minden napján. Ellenkezést vetek közéd és az asszony közé, a te ivadékod és az ő ivadéka közé. Az (ő ivadéka) széttiporja fejedet, te pedig a sarkát mardosod.”
+
+Az ember Évának nevezte feleségét, mert ő lett minden élő anyja.
+'''
+la = '''
+Postquam comedit Adam de ligno, vocavit eum Dominus Deus et dixit ei: «Ubi es?»
+
+Qui ait: «Vocem tuam audivi in paradiso, et timui eo quod nudus essem, et abscondi me».
+
+Cui dixit: «Quis enim indicavit tibi quod nudus esses, nisi quod ex ligno, de quo praeceperam tibi ne comederes, comedisti?»
+
+Dixitque Adam: «Mulier, quam dedisti mihi sociam, dedit mihi de ligno, et comedi».
+
+Et dixit Dominus Deus ad mulierem: «Quare hoc fecisti?» Quae respondit: «Serpens decepit me, et comedi».
+
+Et ait Dominus Deus ad serpentem: «Quia fecisti hoc, maledictus es inter omnia animantia et bestias terrae: super pectus tuum gradieris, et terram comedes cunctis diebus vitae tuae. Inimicitias ponam inter te et mulierem, et semen tuum et semen illius; ipsa conteret caput tuum, et tu insidiaberis calcaneo eius».
+
+Et vocavit Adam nomen uxoris suae Heva, eo quod mater esset cunctorum viventium.
+'''
+
+[psalm]
+cite = "Zsolt 97,1.2-3ab.3cd-4"
+response = "Énekeljetek az Úrnak új éneket, mert csodás dolgokat művelt."
+la_response = "Cantate Domino canticum novum, quia mirabilia fecit."
+verses = [
+'''
+Zengjetek az Úrnak új éneket,
+csodálatra méltó, amit művelt.
+Diadalt aratott jobbjával,
+győzelmet szentséges karjával.
+''',
+'''
+Az Úr megmutatta szabadító erejét,
+igazságosságát feltárta a népek előtt.
+Emlékezetébe idézte jóságát és hűségét
+Izrael népe iránt.
+''',
+'''
+Meglátta a föld minden határa,
+szabadulást Istenünk hozott nekünk.
+Minden földek, zengjetek az Úrnak öröméneket,
+ujjongjatok és zsoltárt mondjatok.
+''']
+la_verses = [
+'''
+Cantate Domino canticum novum,
+quia mirabilia fecit.
+Salvavit sibi dextera eius,
+et bracchium sanctum eius.
+''',
+'''
+Notum fecit Dominus salutare suum,
+in conspectu gentium revelavit iustitiam suam.
+Recordatus est misericordiae suae
+et veritatis suae domui Israel.
+''',
+'''
+Viderunt omnes termini terrae
+salutare Dei nostri.
+Iubilate Deo, omnis terra,
+erumpite, exsultate et psallite.
+''']
+
+[reading2]
+label = "Szentlecke"
+sub = "Szent Pál apostolnak az efezusiakhoz írt leveléből"
+summary = "Isten Krisztusban választott ki minket a világ teremtése előtt, hogy fogadott fiakká legyünk."
+cite = "Ef 1,3-6.11-12"
+la_sub = "Lectio Epistolae beati Pauli apostoli ad Ephesios"
+text = '''
+Testvéreim!
+
+Áldott legyen az Isten, Urunk, Jézus Krisztus Atyja, aki Lelkének minden mennyei áldásával megáldott minket Krisztus által. Őbenne választott ki minket a világ teremtése előtt, hogy szentek és feddhetetlenek legyünk színe előtt. Szeretetből eleve arra rendelt minket, hogy akaratának tetszése szerint Jézus Krisztus által fogadott fiakká legyünk, és magasztaljuk fölséges kegyelmét, amellyel szeretett Fiában jóságosan megajándékozott minket.
+
+Őbenne nyertük el mi is az örökséget annak rendelése szerint, aki mindent szabad elhatározásából tesz. Szolgáljunk hát fölsége dicsőségére, mi, akik már korábban is Krisztusba vetettük reményünket.
+'''
+la = '''
+Fratres:
+
+Benedictus Deus et Pater Domini nostri Iesu Christi, qui benedixit nos in omni benedictione spiritali in caelestibus in Christo; sicut elegit nos in ipso ante mundi constitutionem, ut essemus sancti et immaculati in conspectu eius in caritate; qui praedestinavit nos in adoptionem filiorum per Iesum Christum in ipsum, secundum beneplacitum voluntatis suae, in laudem gloriae gratiae suae, in qua gratificavit nos in Dilecto.
+
+In quo etiam sorte vocati sumus, praedestinati secundum propositum eius, qui omnia operatur secundum consilium voluntatis suae, ut simus in laudem gloriae eius qui ante speravimus in Christo.
+'''
+
+[alleluia]
+cite = "Lk 1,28"
+text = "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, áldottabb vagy te minden asszonynál."
+la = "Ave, Maria, gratia plena; Dominus tecum; benedicta tu in mulieribus."
+
+[gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "Üdvöz légy, kegyelemmel teljes! Az Úr veled van."
+cite = "Lk 1,26-38"
+text = '''
+Abban az időben:
+
+Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött, és gondolkodóba esett, hogy miféle köszöntés ez.
+
+Az angyal azonban folytatta: Ne félj, Mária! Hisz kegyelmet találtál Istennél! Mert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! Nagy lesz ő: a Magasságbeli Fiának fogják hívni. Az Úristen neki adja atyjának, Dávidnak trónját. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!
+
+Mária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”
+
+Erre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!”
+
+Ezután az angyal eltávozott.
+'''
+la = '''
+In illo tempore:
+
+Missus est angelus Gabriel a Deo in civitatem Galilaeae, cui nomen Nazareth, ad virginem desponsatam viro, cui nomen erat Ioseph, de domo David, et nomen virginis Maria. Et ingressus ad eam dixit: «Ave, gratia plena, Dominus tecum». Ipsa autem turbata est in sermone eius, et cogitabat qualis esset ista salutatio.
+
+Et ait Angelus ei: «Ne timeas, Maria; invenisti enim gratiam apud Deum; et ecce concipies in utero, et paries filium, et vocabis nomen eius Iesum. Hic erit magnus, et Filius Altissimi vocabitur, et dabit illi Dominus Deus sedem David patris eius, et regnabit super domum Iacob in aeternum, et Regni eius non erit finis».
+
+Dixit autem Maria ad Angelum: «Quomodo fiet istud, quoniam virum non cognosco?» Et respondens Angelus dixit ei: «Spiritus Sanctus superveniet in te, et virtus Altissimi obumbrabit tibi. Ideoque et quod nascetur Sanctum vocabitur, Filius Dei. Et ecce Elisabeth, cognata tua, et ipsa concepit filium in senecta sua; et hic mensis est sextus illi, quae vocatur sterilis; quia non erit impossibile apud Deum omne verbum».
+
+Dixit autem Maria: «Ecce ancilla Domini; fiat mihi secundum verbum tuum».
+
+Et discessit ab illa Angelus.
+'''
+
+# Prayer of the faithful: the feast's own set (igenaptár 2026-12-08 = numbered set 24, saved in the library) first;
+# then the Marian set (standing rule: every related set).
+[[faithful]]
+label = "Szeplőtelen fogantatás"
+ref = "@faithful/szeplotelen-fogantatas"
+
+[[faithful]]
+label = "Szűz Máriáról"
+ref = "@faithful/szuz-maria"

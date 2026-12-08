@@ -756,3 +756,24 @@ A te boldogságod teljes a mi dicséretünk nélkül is, mégis megadod, hogy j�
 
 Ezért mi is az angyalok kórusához társulunk, dicsőítünk téged, és ujjongva mondjuk:
 '''
+
+[maria-egyhaz]
+label = "Prefáció Mária és az Egyház misztériumáról"
+source = "Római Misekönyv, 3. kiadás (2021), december 8., 758. o. (Mária és az Egyház misztériuma; Szeplőtelen Fogantatás főünnepén); latin: Missale Romanum, editio typica tertia (2002), 8 decembris, Praefatio de mysterio Mariae et Ecclesiae"
+sub = "Mária és az Egyház misztériuma"
+la_label = "Praefatio de mysterio Mariae et Ecclesiae"
+la = '''
+Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus:
+
+Qui beatíssimam Vírginem Maríam ab omni originális culpæ labe præservásti, ut in ea, grátiæ tuæ plenitúdine ditáta, dignam Fílio tuo Genetrícem præparáres, et Sponsæ eius Ecclésiæ, sine ruga vel mácula formósæ, signáres exórdium. Fílium enim erat puríssima Virgo datúra, qui crímina nostra Agnus ínnocens aboléret; et ipsam præ ómnibus tuo pópulo disponébas advocátam grátiæ et sanctitátis exémplar.
+
+Et ídeo, choris angélicis sociáti, te laudámus in gáudio confiténtes:
+'''
+text = '''
+Valóban méltó és igazságos, illő és üdvös, hogy mindig és mindenütt hálát adjunk néked, mi Urunk, szentséges Atyánk, mindenható, örök Isten:
+
+Te megőrizted a Boldogságos Szűz Máriát az áteredő bűn minden szennyétől, és kegyelmed teljességével méltóvá tetted arra, hogy ő legyen Fiadnak édesanyja. Így megjelent benne az eljövendő Egyház, Krisztus szépséges jegyese, melyen ránc és szeplő nincsen. E tiszta Szűz hivatása volt, hogy világra hozza a Fiút, az ártatlan Bárányt, aki elveszi a világ bűneit. Te Máriát adtad népednek, hogy mindenkinél hathatósabban pártfogoljon minket, és ő legyen az életszentség példaképe.
+
+Ezért mi is az angyalok kórusához társulunk, dicsőítünk téged és ujjongva mondjuk:
+'''
+
