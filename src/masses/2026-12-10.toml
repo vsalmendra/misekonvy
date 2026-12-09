@@ -1,0 +1,231 @@
+# Recipe: src/masses/2026-12-10.md
+date = "2026-12-10"
+title = "Advent 2. hetének csütörtöke"
+day = "2. adventi hét csütörtökje"
+rank = "lila színben"
+gloria = false
+creed = false
+eucharistic_prayer = 1
+# I. adventi prefáció (default: Advent, until 16 December), then the Marian preface I, votive form (new missal p. 785;
+# MR 2002: "in Missis votivis: Et te in veneratióne"), as on 2026-12-05; EP II's and IV's own are added by the build.
+prefaces = ["advent-1", "maria-1"]
+mass_type = "Adventi köznap (Római Misekönyv, Advent 2. hete) · lehet: Loretói Boldogságos Szűz Mária / Rorate-mise"
+names = [["s a Boldogságos, mindenkor szűz Mária N. ünnepén", "és amikor tiszteljük a Boldogságos, mindenkor Szűz Máriát,"]]
+la_names = [["Et te in N. beátæ", "Et te in veneratióne beátæ"]]
+
+# Propers of the weekday: new missal (Római Misekönyv, 3rd ed. 2021), Advent II. hete, Csütörtök, pp. 116-117.
+# Latin: Missale Romanum, editio typica tertia (2002), Feria quinta (hebdomada II Adventus), two-column page read by
+# column; communion "Tit 2,12-13" and the prayers checked against the 1977 Missale cum lectionibus vol. I, pp. 217-219.
+# The Marian options (user's note: Loretói Boldogságos Szűz Mária; Rorate-mise = Szűz Mária közös miséje adventi
+# időben) are the dots after the weekday's text: the Loreto collect (new missal p. 759, "Szűz Mária miséi, 776. o.")
+# and the Marian Advent common (`szuz-maria/adventi`, pp. 784-785, as on 2026-12-05).
+[[entrance]]
+label = "Köznap"
+cite = "Vö. Zsolt 118,151-152"
+text = '''
+Közel vagy hozzánk, Urunk, és minden utad igazság;
+kezdettől fogva tudom törvényeidről,
+hogy örök időkre állítottad őket!
+'''
+la = '''
+Prope es tu, Dómine, et omnes viæ tuæ véritas;
+inítio cognóvi de testimóniis tuis,
+quia in ætérnum tu es.
+'''
+[[entrance]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+[[entrance]]
+label = "Szűz Mária (2)"
+ref = "@szuz-maria/adventi:entrance_b"
+
+[[collect]]
+label = "Köznap"
+source = "Római Misekönyv, 3. kiadás (2021), Advent 2. hete, csütörtök, 116. o.; latin: Missale Romanum, editio typica tertia (2002), Feria quinta (hebdomada II Adventus)"
+text = '''
+Kérünk, Urunk, indítsd szívünket
+Egyszülötted útjának előkészítésére,
+hogy az ő eljövetele révén
+megtisztult lélekkel szolgáljunk téged.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Excita, Dómine, corda nostra
+ad præparándas Unigéniti tui vias,
+ut, per eius advéntum,
+purificátis tibi méntibus servíre mereámur.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+[[collect]]
+label = "Loretói Szűz Mária"
+hu_only = true
+source = "Római Misekönyv, 3. kiadás (2021), december 10., 759. o. (választható emléknap: Szűz Mária miséi, 776. o.); a latin szöveg a 2002-es misekönyvben még nincs"
+text = '''
+Istenünk,
+te az ősatyáknak tett ígéretet beteljesítve
+a Boldogságos Szűz Máriát választottad ki,
+hogy Üdvözítőnk Anyja legyen.
+Engedd, kérünk annak példáját követnünk,
+kinek alázatossága tetszésre lelt nálad,
+és kinek engedelmessége gyümölcsöző számunkra.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+[[collect]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+[[collect]]
+label = "Szűz Mária (2)"
+ref = "@szuz-maria/adventi:collect_b"
+
+[[offertory]]
+label = "Köznap"
+text = '''
+Kérünk, Urunk, fogadd el az adományokat,
+amelyeket tőled kapott javainkból felajánlunk,
+és add, hogy buzgó lélekkel bemutatott áldozatunk
+nyerje el számunkra megváltásod örök jutalmát.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Súscipe, quǽsumus, Dómine, múnera,
+quæ de tuis offérimus colláta benefíciis,
+et, quod nostræ devotióni concédis éffici temporáli,
+tuæ nobis fiat prǽmium redemptiónis ætérnæ.
+Per Christum Dóminum nostrum.
+'''
+[[offertory]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+
+[[communion]]
+label = "Köznap"
+cite = "Tit 2,12-13"
+text = '''
+Igazként és jámborul éljünk ezen a világon,
+várjuk a boldog reménységet,
+és a nagy Isten dicsőséges eljövetelét.
+'''
+la = '''
+Iuste et pie vivámus in hoc sǽculo,
+exspectántes beátam spem
+et advéntum glóriæ magni Dei.
+'''
+[[communion]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+
+[[postcommunion]]
+label = "Köznap"
+text = '''
+Urunk, Istenünk, kérünk,
+szolgáljanak javunkra az ünnepelt misztériumok,
+amelyekkel már mostani mulandó életünkben
+megtanítasz arra, hogy az égieket szeressük,
+és az örökkévalókhoz ragaszkodjunk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Prosint nobis, quǽsumus, Dómine, frequentáta mystéria,
+quibus nos, inter prætereúntia ambulántes,
+iam nunc instítuis amáre cæléstia et inhærére mansúris.
+Per Christum Dóminum nostrum.
+'''
+[[postcommunion]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+
+# Readings of the time: ferial, 2. adventi hét csütörtök (src/cycle/advent-2-4.json; igenaptár 2026-12-10 page: same cites).
+# Latin: Missale Romanum cum lectionibus 1977, vol. I, Feria quinta (hebdomada II Adventus), pp. 217-219
+# (OCR corrected by hand; Vulgate numbering). The Hungarian opening line is matched by "Haec dicit Dominus:".
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Az Úr megmutatja mindenható erejét: az őt váróknak mint gyengéd anya, a gőgösöknek mint szigorú bíró."
+cite = "Iz 41,13-20"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+Prófétája által szól az Úr:
+
+Én, az Úr, a te Istened, én ragadtam meg jobbodat. Én szólok hozzád így: Ne félj! Én megsegítelek. Ne félj hát, Jákob, te, szegény féreg, te, maroknyi Izrael. Az Úr mondja ezt neked: Én magam vagyok a te gyámolod. Izrael Szentje, a te Megváltód. Nézd, cséplőszánná teszlek, új és éles fogú cséplőszánná. Hegyeket csépelsz és törsz majd össze, halmokat zúzol pozdorjává. Szélnek engeded majd, és a szél elsodorja őket, a forgószél szétszórja mind. De te ujjongsz majd az Úrban, és dicsekszel Izrael Szentjében. Vizet keresnek a szűkölködők és a szegények, de nincs, a nyelvük száraz a szomjúságtól. Én, az Úr, meghallgatom őket, én, Izraelnek Istene, nem hagyom el őket. Folyókat fakasztok a kopár dombokon, és forrásokat a völgyek ölén. A pusztaságot tóvá változtatom, vizek forrásaivá a kiaszott földet. A sivatagban cédrust növesztek, akácot, mirtuszt és olajfát; a pusztában fenyőt ültetek, platánt és ciprust, egymás mellett. Hogy így mindenki lássa és megtudja, meggondolja és megértse: Az Úr keze vitte ezt végbe mind, Izrael Szentje teremtette.
+'''
+la = '''
+Haec dicit Dominus:
+
+Ego Dominus Deus tuus apprehendens manum tuam, dicensque tibi: «Ne timeas, ego adiuvi te». Noli timere, vermis Iacob, qui mortui estis ex Israel; ego auxiliatus sum tibi, dicit Dominus, et redemptor tuus, Sanctus Israel. Ego posui te quasi plaustrum triturans novum, habens rostra serrantia; triturabis montes et comminues, et colles quasi pulverem pones, ventilabis eos, et ventus tollet, et turbo disperget eos; et tu exsultabis in Domino, in Sancto Israel laetaberis. Egeni et pauperes quaerunt aquas, et non sunt; lingua eorum siti aruit. Ego Dominus exaudiam eos; Deus Israel non derelinquam eos. Aperiam in supinis collibus flumina, et in medio camporum fontes; ponam desertum in stagna aquarum, et terram inviam in rivos aquarum. Dabo in solitudinem cedrum et spinam et myrtum et lignum olivae; ponam in deserto abietem, ulmum et buxum simul, ut videant, et sciant, et recogitent, et intellegant pariter, quia manus Domini fecit hoc, et Sanctus Israel creavit illud.
+'''
+
+[psalm]
+cite = "Zsolt 144,1 és 9.10-11.12-13ab"
+response = "Könyörületes az Úr és kegyes hozzánk, nagy irgalmú és hosszan tűrő."
+la_response = "Miserator et misericors Dominus, longanimis et multae misericordiae."
+verses = [
+'''
+Istenem és Királyom, magasztallak téged,
+szent nevedet áldom örökkön örökké.
+Mindenkihez jóságos vagy, Uram,
+és irgalmas vagy minden művedhez.
+''',
+'''
+Magasztaljon téged, Uram, minden műved,
+szentjeid áldást mondjanak.
+Országod dicsőségéről szóljanak,
+és hatalmadat mindenek hirdessék.
+''',
+'''
+Hirdessék az emberek hatalmas tetteid,
+királyságod fölséges dicsőségét.
+A te országod örökkévaló ország,
+uralmad megmarad nemzedékről nemzedékre.
+''']
+la_verses = [
+'''
+Exaltabo te, Deus meus rex,
+et benedicam nomini tuo in saeculum et in saeculum saeculi.
+Suavis Dominus universis,
+et miserationes eius super omnia opera eius.
+''',
+'''
+Confiteantur tibi, Domine, omnia opera tua,
+et sancti tui benedicant tibi.
+Gloriam regni tui dicant,
+et potentiam tuam loquantur,
+''',
+'''
+ut notas faciant filiis hominum potentias tuas,
+et gloriam magnificentiae regni tui.
+Regnum tuum regnum omnium saeculorum,
+et dominatio tua in omnem generationem et generationem.
+''']
+
+[alleluia]
+cite = "Iz 45,8"
+text = "Harmatozzatok egek, onnan felülről, és ti, felhők hullassátok közénk az Igazat! Nyíljék meg a föld, és teremje az Üdvözítőt."
+la = "Rorate, caeli, desuper, et nubes pluant iustum; aperiatur terra, et germinet Salvatorem."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "A Messiás magasztalja előhírnökének nagyságát."
+cite = "Mt 11,11-15"
+text = '''
+Abban az időben Jézus így nyilatkozott Keresztelő Jánosról: Bizony mondom nektek: Az asszonyok szülöttei között nem támadt nagyobb Keresztelő Jánosnál. De aki legkisebb a mennyek országában, nagyobb, mint ő. A mennyek országa Keresztelő János napjaitól mindmáig erőszakot szenved, és az erőszakosok szerzik meg. A próféták és a törvény Jánosig mindannyian ezt jövendölték. Ha tudni akarjátok, Illés ő, akinek el kell jönnie. Akinek füle van, hallja meg!
+'''
+la = '''
+In illo tempore: Dixit Iesus ad turbas: «Amen dico vobis: Non surrexit inter natos mulierum maior Ioanne Baptista; qui autem minor est in Regno caelorum, maior est illo. A diebus autem Ioannis Baptistae usque nunc Regnum caelorum vim patitur et violenti rapiunt illud. Omnes enim Prophetae et Lex usque ad Ioannem prophetaverunt; et si vultis recipere, ipse est Elias qui venturus est. Qui habet aures audiat».
+'''
+
+# Prayer of the faithful (the planner's choice): the missal's set "Advent köznapjaira II." first (the week's set; library
+# `advent-koznap-2`), then the Marian set (`szuz-maria`) for Our Lady of Loreto, under the standing rule.
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Szűz Mária"
+ref = "@faithful/szuz-maria"
