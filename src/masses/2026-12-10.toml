@@ -9,16 +9,26 @@ eucharistic_prayer = 1
 # I. adventi prefáció (default: Advent, until 16 December), then the Marian preface I, votive form (new missal p. 785;
 # MR 2002: "in Missis votivis: Et te in veneratióne"), as on 2026-12-05; EP II's and IV's own are added by the build.
 prefaces = ["advent-1", "maria-1"]
-mass_type = "Adventi köznap (Római Misekönyv, Advent 2. hete) · lehet: Loretói Boldogságos Szűz Mária / Rorate-mise"
+mass_type = "Loretói Boldogságos Szűz Mária / Rorate-mise (Szűz Mária közös miséje adventi időben)"
 names = [["s a Boldogságos, mindenkor szűz Mária N. ünnepén", "és amikor tiszteljük a Boldogságos, mindenkor Szűz Máriát,"]]
 la_names = [["Et te in N. beátæ", "Et te in veneratióne beátæ"]]
 
+# Common of Mary (user, 2026-12-10: "Use for both the common of Mary"): the Loreto memorial and the Rorate Mass both
+# take Szűz Mária közös miséje adventi időben (`szuz-maria/adventi`, new missal pp. 784-785); the Loreto collect is
+# the proper one (first collect dot). The weekday's own propers stay as the last dot of each slot ("Köznap").
 # Propers of the weekday: new missal (Római Misekönyv, 3rd ed. 2021), Advent II. hete, Csütörtök, pp. 116-117.
 # Latin: Missale Romanum, editio typica tertia (2002), Feria quinta (hebdomada II Adventus), two-column page read by
 # column; communion "Tit 2,12-13" and the prayers checked against the 1977 Missale cum lectionibus vol. I, pp. 217-219.
 # The Marian options (user's note: Loretói Boldogságos Szűz Mária; Rorate-mise = Szűz Mária közös miséje adventi
 # időben) are the dots after the weekday's text: the Loreto collect (new missal p. 759, "Szűz Mária miséi, 776. o.")
 # and the Marian Advent common (`szuz-maria/adventi`, pp. 784-785, as on 2026-12-05).
+[[entrance]]
+label = "Szűz Mária"
+ref = "@szuz-maria/adventi"
+[[entrance]]
+label = "Szűz Mária (2)"
+ref = "@szuz-maria/adventi:entrance_b"
+
 [[entrance]]
 label = "Köznap"
 cite = "Vö. Zsolt 118,151-152"
@@ -31,34 +41,6 @@ la = '''
 Prope es tu, Dómine, et omnes viæ tuæ véritas;
 inítio cognóvi de testimóniis tuis,
 quia in ætérnum tu es.
-'''
-[[entrance]]
-label = "Rorate"
-ref = "@szuz-maria/adventi"
-[[entrance]]
-label = "Szűz Mária (2)"
-ref = "@szuz-maria/adventi:entrance_b"
-
-[[collect]]
-label = "Köznap"
-source = "Római Misekönyv, 3. kiadás (2021), Advent 2. hete, csütörtök, 116. o.; latin: Missale Romanum, editio typica tertia (2002), Feria quinta (hebdomada II Adventus)"
-text = '''
-Kérünk, Urunk, indítsd szívünket
-Egyszülötted útjának előkészítésére,
-hogy az ő eljövetele révén
-megtisztult lélekkel szolgáljunk téged.
-A mi Urunk, Jézus Krisztus, a te Fiad által,
-aki veled él és uralkodik a Szentlélekkel egységben,
-Isten mindörökkön örökké.
-'''
-la = '''
-Excita, Dómine, corda nostra
-ad præparándas Unigéniti tui vias,
-ut, per eius advéntum,
-purificátis tibi méntibus servíre mereámur.
-Per Dóminum nostrum Iesum Christum, Filium tuum,
-qui tecum vivit et regnat in unitáte Spíritus Sancti,
-Deus, per ómnia sǽcula sæculórum.
 '''
 [[collect]]
 label = "Loretói Szűz Mária"
@@ -83,6 +65,31 @@ ref = "@szuz-maria/adventi"
 label = "Szűz Mária (2)"
 ref = "@szuz-maria/adventi:collect_b"
 
+[[collect]]
+label = "Köznap"
+source = "Római Misekönyv, 3. kiadás (2021), Advent 2. hete, csütörtök, 116. o.; latin: Missale Romanum, editio typica tertia (2002), Feria quinta (hebdomada II Adventus)"
+text = '''
+Kérünk, Urunk, indítsd szívünket
+Egyszülötted útjának előkészítésére,
+hogy az ő eljövetele révén
+megtisztult lélekkel szolgáljunk téged.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Excita, Dómine, corda nostra
+ad præparándas Unigéniti tui vias,
+ut, per eius advéntum,
+purificátis tibi méntibus servíre mereámur.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+[[offertory]]
+label = "Szűz Mária"
+ref = "@szuz-maria/adventi"
+
 [[offertory]]
 label = "Köznap"
 text = '''
@@ -99,8 +106,8 @@ et, quod nostræ devotióni concédis éffici temporáli,
 tuæ nobis fiat prǽmium redemptiónis ætérnæ.
 Per Christum Dóminum nostrum.
 '''
-[[offertory]]
-label = "Rorate"
+[[communion]]
+label = "Szűz Mária"
 ref = "@szuz-maria/adventi"
 
 [[communion]]
@@ -116,8 +123,8 @@ Iuste et pie vivámus in hoc sǽculo,
 exspectántes beátam spem
 et advéntum glóriæ magni Dei.
 '''
-[[communion]]
-label = "Rorate"
+[[postcommunion]]
+label = "Szűz Mária"
 ref = "@szuz-maria/adventi"
 
 [[postcommunion]]
@@ -136,10 +143,6 @@ quibus nos, inter prætereúntia ambulántes,
 iam nunc instítuis amáre cæléstia et inhærére mansúris.
 Per Christum Dóminum nostrum.
 '''
-[[postcommunion]]
-label = "Rorate"
-ref = "@szuz-maria/adventi"
-
 # Readings of the time: ferial, 2. adventi hét csütörtök (src/cycle/advent-2-4.json; igenaptár 2026-12-10 page: same cites).
 # Latin: Missale Romanum cum lectionibus 1977, vol. I, Feria quinta (hebdomada II Adventus), pp. 217-219
 # (OCR corrected by hand; Vulgate numbering). The Hungarian opening line is matched by "Haec dicit Dominus:".
