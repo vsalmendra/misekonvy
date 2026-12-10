@@ -9,14 +9,14 @@ eucharistic_prayer = 1
 # I. adventi prefáció (default: Advent, until 16 December), then the Marian preface I, votive form (new missal p. 785;
 # MR 2002: "in Missis votivis: Et te in veneratióne"), as on 2026-12-05; EP II's and IV's own are added by the build.
 prefaces = ["advent-1", "maria-1"]
-mass_type = "Loretói Boldogságos Szűz Mária (Szűz Mária miséi) / Rorate-mise (Szűz Mária közös miséje adventi időben)"
+mass_type = "Szűz Mária közös miséje adventi időben (Rorate-mise; Loretói Boldogságos Szűz Mária)"
 names = [["s a Boldogságos, mindenkor szűz Mária N. ünnepén", "és amikor tiszteljük a Boldogságos, mindenkor Szűz Máriát,"]]
 la_names = [["Et te in N. beátæ", "Et te in veneratióne beátæ"]]
 
-# Common of Mary (user, 2026-12-10: "Use for both the common of Mary", then "Put Loreto mass first"): first the Loreto
-# Mass = its proper collect (new missal p. 759) + Szűz Mária miséi, I. Évközi időben, 1 (`szuz-maria/1`, pp. 776-777, as the
-# missal directs: "Szűz Mária miséi, 776. o."), then the Rorate Mass = Szűz Mária közös miséje adventi időben
-# (`szuz-maria/adventi`, pp. 784-785); the weekday's own propers stay as the last dot of each slot ("Köznap").
+# Mary Advent Mass (user, 2026-12-10: "Use for both the common of Mary", "Put Loreto mass first", then "Use Mary advent mass"):
+# the Mass is Szűz Mária közös miséje adventi időben (`szuz-maria/adventi`, new missal pp. 784-785, the Rorate Mass) for
+# every slot, with its "Vagy" entrance/collect; the Loreto collect (new missal p. 759) is the third collect dot; the
+# weekday's own propers stay as the last dot of each slot ("Köznap").
 # Propers of the weekday: new missal (Római Misekönyv, 3rd ed. 2021), Advent II. hete, Csütörtök, pp. 116-117.
 # Latin: Missale Romanum, editio typica tertia (2002), Feria quinta (hebdomada II Adventus), two-column page read by
 # column; communion "Tit 2,12-13" and the prayers checked against the 1977 Missale cum lectionibus vol. I, pp. 217-219.
@@ -24,15 +24,11 @@ la_names = [["Et te in N. beátæ", "Et te in veneratióne beátæ"]]
 # időben) are the dots after the weekday's text: the Loreto collect (new missal p. 759, "Szűz Mária miséi, 776. o.")
 # and the Marian Advent common (`szuz-maria/adventi`, pp. 784-785, as on 2026-12-05).
 [[entrance]]
-label = "Loreto"
-ref = "@szuz-maria/1"
-
-[[entrance]]
-label = "Rorate"
+label = "Szűz Mária adventi"
 ref = "@szuz-maria/adventi"
 
 [[entrance]]
-label = "Rorate (2)"
+label = "Szűz Mária adventi (2)"
 ref = "@szuz-maria/adventi:entrance_b"
 
 [[entrance]]
@@ -50,33 +46,16 @@ quia in ætérnum tu es.
 '''
 
 [[collect]]
-label = "Loreto"
-hu_only = true
-source = "Római Misekönyv, 3. kiadás (2021), december 10., 759. o. (választható emléknap: Szűz Mária miséi, 776. o.); a latin szöveg a 2002-es misekönyvben még nincs"
-text = '''
-Istenünk,
-te az ősatyáknak tett ígéretet beteljesítve
-a Boldogságos Szűz Máriát választottad ki,
-hogy Üdvözítőnk Anyja legyen.
-Engedd, kérünk annak példáját követnünk,
-kinek alázatossága tetszésre lelt nálad,
-és kinek engedelmessége gyümölcsöző számunkra.
-A mi Urunk, Jézus Krisztus, a te Fiad által,
-aki veled él és uralkodik a Szentlélekkel egységben,
-Isten mindörökkön örökké.
-'''
-
-[[collect]]
-label = "Loreto (közös)"
-ref = "@szuz-maria/1"
-
-[[collect]]
-label = "Rorate"
+label = "Szűz Mária adventi"
 ref = "@szuz-maria/adventi"
 
 [[collect]]
-label = "Rorate (2)"
+label = "Szűz Mária adventi (2)"
 ref = "@szuz-maria/adventi:collect_b"
+
+[[entrance]]
+label = "Loreto"
+ref = "@szuz-maria/1"
 
 [[collect]]
 label = "Köznap"
@@ -101,11 +80,7 @@ Deus, per ómnia sǽcula sæculórum.
 '''
 
 [[offertory]]
-label = "Loreto"
-ref = "@szuz-maria/1"
-
-[[offertory]]
-label = "Rorate"
+label = "Szűz Mária adventi"
 ref = "@szuz-maria/adventi"
 
 [[offertory]]
@@ -126,11 +101,7 @@ Per Christum Dóminum nostrum.
 '''
 
 [[communion]]
-label = "Loreto"
-ref = "@szuz-maria/1"
-
-[[communion]]
-label = "Rorate"
+label = "Szűz Mária adventi"
 ref = "@szuz-maria/adventi"
 
 [[communion]]
@@ -148,11 +119,7 @@ et advéntum glóriæ magni Dei.
 '''
 
 [[postcommunion]]
-label = "Loreto"
-ref = "@szuz-maria/1"
-
-[[postcommunion]]
-label = "Rorate"
+label = "Szűz Mária adventi"
 ref = "@szuz-maria/adventi"
 
 [[postcommunion]]
