@@ -1,0 +1,134 @@
+# Recipe: src/masses/2026-12-12.md
+date = "2026-12-12"
+title = "A Guadalupei Boldogságos Szűz Mária"
+day = "2. adventi hét szombatja · választható emléknap"
+rank = "fehér színben"
+gloria = false
+creed = false
+eucharistic_prayer = 3
+# I. adventi prefáció (default: Advent, until 16 December), then the Marian prefaces I (votive form) and II (as on
+# 2026-12-05 and 2026-12-10); EP IV's own is added by the build (EP III has none).
+prefaces = ["advent-1", "maria-1", "maria-2"]
+mass_type = "Szűz Mária közös miséje adventi időben (Guadalupei Boldogságos Szűz Mária)"
+names = [["s a Boldogságos, mindenkor szűz Mária N. ünnepén", "és amikor tiszteljük a Boldogságos, mindenkor Szűz Máriát,"]]
+la_names = [["Et te in N. beátæ", "Et te in veneratióne beátæ"]]
+
+offertory = "@szuz-maria/adventi"
+communion = "@szuz-maria/adventi"
+postcommunion = "@szuz-maria/adventi"
+
+# Szűz Mária közös miséje adventi időben (new missal pp. 784-785; Latin MR 2002, Commune BMV, II. Tempore Adventus).
+# Entrance and collect: the book's "Vagy"s as dots. The collect: the proper of the memorial first (new missal p. 760,
+# December 12, "Szűz Mária miséi, 776. o."; **no Latin in MR 2002**), then the common's two collects.
+[[entrance]]
+ref = "@szuz-maria/adventi"
+[[entrance]]
+ref = "@szuz-maria/adventi:entrance_b"
+
+[[collect]]
+label = "Saját"
+hu_only = true
+source = "Római Misekönyv, 3. kiadás (2021), december 12., 760. o. (választható emléknap); a latin szöveg a 2002-es misekönyvben még nincs"
+text = '''
+Istenünk, irgalmas Atyánk, te népedet
+Fiad szentséges Anyjának
+különleges védelme alá helyezted.
+Add, hogy mindazok, akik a Guadalupei
+Boldogságos Szűz Máriát segítségül hívják,
+az igazság és béke útján mindig buzgó lélekkel
+munkálják a népek fejlődését.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+[[collect]]
+label = "Közös"
+ref = "@szuz-maria/adventi"
+[[collect]]
+label = "Közös (2)"
+ref = "@szuz-maria/adventi:collect_b"
+
+# Readings of the time: ferial, 2. adventi hét szombat (src/cycle/advent-2-6.json; the calendar lists the same cites).
+# Latin: Missale Romanum cum lectionibus 1977, vol. I, Sabbato (hebdomada II Adventus), pp. 222-224
+# (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Sirák fia könyvéből"
+summary = "Illés próféta megjelenése mindig az Úr közeledését jelenti. Ezért várta őt a nép Jézus korában Keresztelő János személyében, és várja a világ végére is."
+cite = "Sir 48,1-4.9-11"
+la_sub = "Lectio libri Siracidae"
+text = '''
+(Isten elküldte népéhez Mózest és az ősatyákat.) Azután, mint a tűzvész, Illés próféta jött, kinek szava lángolt, mint az égő fáklya. Éhínséget hozott rájuk, és haragjában megtizedelte őket. Az Úr szavával elzárta az eget, és tüzet hozott le háromszor az égből. Illés, mily nagy voltál csodatetteiddel! Ki tarthatná magát olyan nagynak, mint te vagy? Tüzes forgószélben magasba ragadtattál, szekéren, amellyel tüzes lovak száguldottak. Rólad írták, hogy az ítélet idején csillapítod az Úr haragját; az apák szívét fiaik felé fordítod, és helyre állítod Jákob törzseit. Boldogok mind, akik téged láttak, akik a te barátságodban hunytak el.
+'''
+la = '''
+Et surrexit Elias propheta quasi ignis, et verbum ipsius quasi facula ardebat. Qui induxit in illos famem, et irritantes illum invidia sua pauci facti sunt; non enim poterant sustinere praecepta Domini. Verbo Domini continuit caelum, et deiecit de caelo ignem ter. Sic amplificatus est Elias in mirabilibus suis. Et quis potest similiter sic gloriari tibi? Qui receptus es in turbine ignis, in curru equorum igneorum; qui scriptus es in iudiciis temporum, lenire iracundiam Domini, conciliare cor patris ad filium, et restituere tribus Iacob. Beati sunt qui te viderunt, et in amicitia tua decorati sunt!
+'''
+
+[psalm]
+cite = "Zsolt 79,2ac és 3b.15-16.18-19"
+response = "Téríts meg minket, Istenünk, ragyogtasd ránk arcodat, és szabadok leszünk."
+la_response = "Deus, converte nos, illustra faciem tuam, et salvi erimus."
+verses = [
+'''
+Figyelj ránk, Izrael pásztora,
+ragyogj fel, aki trónolsz a kerubok fölött.
+Mutasd meg hatalmadat,
+jöjj, hogy megszabadíts minket!
+''',
+'''
+Seregek Ura, fordulj hozzánk, tekints le az égből,
+lásd és látogasd meg ezt a szőlőt.
+Védd meg, amit jobbod ültetett,
+és az emberfiát, akit magadnak megerősítettél.
+''',
+'''
+Jobbod embere fölé tárd ki kezedet,
+az emberfia fölé, akit magadnak megerősítettél.
+Nem hagyunk el többé, éltess bennünket,
+és mi segítségül hívjuk nevedet.
+''']
+la_verses = [
+'''
+Qui pascis Israel, intende.
+Qui sedes super Cherubim, effulge.
+Excita potentiam tuam, et veni.
+''',
+'''
+Deus virtutum, convertere;
+respice de caelo et vide, et visita vineam istam.
+Et protege eam quam plantavit dextera tua,
+et super filium hominis quem confirmasti tibi.
+''',
+'''
+Fiat manus tua super virum dexterae tuae,
+super filium hominis quem confirmasti tibi.
+Et non discedemus a te, vivificabis nos,
+et nomen tuum invocabimus.
+''']
+
+[alleluia]
+cite = "Lk 3,4.6"
+text = "Készítsétek elő az Úr útját, egyengessétek ösvényét, és minden ember meglátja az Üdvözítőt, akit elküld az Isten."
+la = "Parate viam Domini, rectas facite semitas eius; videbit omnis caro salutare Dei."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "Keresztelő Jánosban beteljesedik Illés próféta második eljövetele is: de nemcsak az Előhírnököt nem ismeri fel a nép, hanem magát a Megváltót sem."
+cite = "Mt 17,10-13"
+text = '''
+Színeváltozása után tanítványai megkérdezték Jézust: „Miért mondják az írástudók, hogy előbb Illésnek kell eljönnie?” Ő így felelt: „Illés eljön ugyan, és helyreállít mindent, én azonban azt mondom nektek, hogy Illés már eljött, de nem ismerték föl, és kényük-kedvük szerint bántak vele. Így szenved majd az Emberfia is tőlük.” Ekkor értették meg a tanítványok, hogy Keresztelő Jánosról beszélt nekik.
+'''
+la = '''
+Descendentibus illis de monte, interrogaverunt Iesum discipuli dicentes: «Quid ergo scribae dicunt quod Eliam oporteat primum venire?». At ille respondens ait: «Elias quidem venturus est et restituet omnia. Dico autem vobis quia Elias iam venit, et non cognoverunt eum, sed fecerunt in eo quaecumque voluerunt; sic et Filius hominis passurus est ab eis». Tunc intellexerunt discipuli quia de Ioanne Baptista dixisset eis.
+'''
+
+# Prayer of the faithful (the planner's choice): "Advent köznapjaira II." first (library `advent-koznap-2`), then the
+# Marian set (`szuz-maria`) for Our Lady of Guadalupe, under the standing rule.
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Szűz Mária"
+ref = "@faithful/szuz-maria"
