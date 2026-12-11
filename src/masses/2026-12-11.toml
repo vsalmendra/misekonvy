@@ -12,8 +12,9 @@ mass_type = "Adventi köznap (Római Misekönyv, Advent 2. hete)"
 # Propers of the weekday: new missal (Római Misekönyv, 3rd ed. 2021), Advent II. hete, Péntek, pp. 117-118.
 # Latin: Missale Romanum, editio typica tertia (2002), Feria sexta (hebdomada II Adventus), two-column page read by
 # column; checked against the 1977 Missale cum lectionibus vol. I, pp. 219-222.
-# The beginning of the Rorate Mass (user's request): the Marian Advent common's entrance antiphons and collects
-# (`szuz-maria/adventi`, new missal pp. 784-785, as on 2026-12-05) are offered as the dots after the weekday's text.
+# The Rorate Mass (user's request, then "the prayers of the rorate mass, all"): the Marian Advent common's entrance
+# antiphons, collects, prayer over the offerings, communion antiphon and prayer after communion (`szuz-maria/adventi`,
+# new missal pp. 784-785, as on 2026-12-05) are offered as the dots after the weekday's text in every slot.
 [[entrance]]
 label = "Köznap"
 text = '''
@@ -63,7 +64,8 @@ ref = "@szuz-maria/adventi"
 label = "Rorate (2)"
 ref = "@szuz-maria/adventi:collect_b"
 
-[offertory]
+[[offertory]]
+label = "Köznap"
 text = '''
 Kérünk, Urunk, engeszteljenek ki
 alázatos imádságaink és felajánlott adományaink,
@@ -79,7 +81,12 @@ tuæ nobis indulgéntiæ succúrre præsídiis.
 Per Christum Dóminum nostrum.
 '''
 
-[communion]
+[[offertory]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+
+[[communion]]
+label = "Köznap"
 cite = "Vö. Fil 3,20-21"
 text = '''
 Várjuk az Üdvözítőt, Urunkat, Jézus Krisztust,
@@ -92,7 +99,12 @@ qui reformábit corpus humilitátis nostræ,
 configurátum córpori claritátis suæ.
 '''
 
-[postcommunion]
+[[communion]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+
+[[postcommunion]]
+label = "Köznap"
 text = '''
 Lelki eledellel tápláltál minket.
 Esedezve kérünk téged, Urunk, Istenünk,
@@ -109,6 +121,10 @@ dóceas nos terréna sapiénter perpéndere,
 et cæléstibus inhærére.
 Per Christum Dóminum nostrum.
 '''
+
+[[postcommunion]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
 
 # Readings of the time: ferial, 2. adventi hét péntek (src/cycle/advent-2-5.json). Latin: Missale Romanum cum
 # lectionibus 1977, vol. I, Feria sexta (hebdomada II Adventus), pp. 219-221 (OCR corrected by hand; Vulgate numbering).
