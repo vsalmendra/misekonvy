@@ -1,0 +1,206 @@
+# Recipe: src/masses/2026-12-11.md
+date = "2026-12-11"
+title = "Advent 2. hetének péntekje"
+day = "2. adventi hét péntekje"
+rank = "lila színben"
+gloria = false
+creed = false
+eucharistic_prayer = 2
+prefaces = ["advent-1"]
+mass_type = "Adventi köznap (Római Misekönyv, Advent 2. hete)"
+
+# Propers of the weekday: new missal (Római Misekönyv, 3rd ed. 2021), Advent II. hete, Péntek, pp. 117-118.
+# Latin: Missale Romanum, editio typica tertia (2002), Feria sexta (hebdomada II Adventus), two-column page read by
+# column; checked against the 1977 Missale cum lectionibus vol. I, pp. 219-222.
+# The beginning of the Rorate Mass (user's request): the Marian Advent common's entrance antiphons and collects
+# (`szuz-maria/adventi`, new missal pp. 784-785, as on 2026-12-05) are offered as the dots after the weekday's text.
+[[entrance]]
+label = "Köznap"
+text = '''
+Íme, jön az Úr, nagy fényességgel száll közénk,
+hogy meglátogassa népét békességben,
+és meghozza számára az örök életet.
+'''
+la = '''
+Ecce Dóminus véniet cum splendóre descéndens
+visitáre pópulum suum in pace,
+et constitúere super eum vitam sempitérnam.
+'''
+[[entrance]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+[[entrance]]
+label = "Rorate (2)"
+ref = "@szuz-maria/adventi:entrance_b"
+
+[[collect]]
+label = "Köznap"
+source = "Római Misekönyv, 3. kiadás (2021), Advent 2. hete, péntek, 117. o.; latin: Missale Romanum, editio typica tertia (2002), Feria sexta (hebdomada II Adventus)"
+text = '''
+Kérünk, mindenható Istenünk,
+engedd a te népednek,
+hogy egyszülött Fiad eljövetelét virrasztva várjuk,
+és amint üdvösségünk szerzője tanította,
+égő lámpással, virrasztva siessünk eléje.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Concéde, quǽsumus, omnípotens Deus,
+plebi tuæ advéntum Unigéniti tui
+cum summa vigilántia exspectáre,
+ut, sicut ipse dócuit auctor nostræ salútis,
+accénsis lampádibus in eius occúrsum vigilántes properémus.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+[[collect]]
+label = "Rorate"
+ref = "@szuz-maria/adventi"
+[[collect]]
+label = "Rorate (2)"
+ref = "@szuz-maria/adventi:collect_b"
+
+[offertory]
+text = '''
+Kérünk, Urunk, engeszteljenek ki
+alázatos imádságaink és felajánlott adományaink,
+és bár érdemeink elégtelenek,
+megbocsátó jóságoddal siess segítségünkre.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Placáre, Dómine, quǽsumus,
+nostræ précibus humilitátis et hóstiis,
+et, ubi nulla súppetunt suffrágia meritórum,
+tuæ nobis indulgéntiæ succúrre præsídiis.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Vö. Fil 3,20-21"
+text = '''
+Várjuk az Üdvözítőt, Urunkat, Jézus Krisztust,
+aki átalakítja gyarló testünket,
+és hasonlóvá teszi megdicsőült testéhez.
+'''
+la = '''
+Salvatórem exspectámus Dóminum Iesum Christum,
+qui reformábit corpus humilitátis nostræ,
+configurátum córpori claritátis suæ.
+'''
+
+[postcommunion]
+text = '''
+Lelki eledellel tápláltál minket.
+Esedezve kérünk téged, Urunk, Istenünk,
+taníts meg minket ebben a misztériumban való részesedés által,
+hogy a földi dolgokról okosan gondolkodjunk,
+és az égiekhez ragaszkodjunk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Repléti cibo spiritális alimóniæ,
+súpplices te, Dómine, deprecámur,
+ut, huius participatióne mystérii,
+dóceas nos terréna sapiénter perpéndere,
+et cæléstibus inhærére.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings of the time: ferial, 2. adventi hét péntek (src/cycle/advent-2-5.json). Latin: Missale Romanum cum
+# lectionibus 1977, vol. I, Feria sexta (hebdomada II Adventus), pp. 219-221 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Isten védi a választott népet, de hűséget vár tőle. Különben nincs kiút a bajból."
+cite = "Iz 48,17-19"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+Ezt mondja az Úr, a te Megváltód, Izrael Szentje: „Én az Úr, a te Istened arra tanítalak, ami javadra válik, és arra az útra vezetlek, amelyen járnod kell. Ha megtartottad volna parancsaimat, békéd olyan lenne, mint a folyam, igazságod, mint a tenger hullámai. Nemzetséged annyi volna, mint a föveny, és ivadékod, mint a homokszem. Neved sohasem tűnne el, és nem halványodnék el szemem előtt.”
+'''
+la = '''
+Haec dicit Dominus, redemptor tuus, Sanctus Israel: «Ego Dominus Deus tuus docens te utilia, gubernans te in via, qua ambulas. Utinam attendisses mandata mea! Facta fuisset sicut flumen pax tua, et iustitia tua sicut gurgites maris! Et fuisset quasi arena semen tuum, et stirps uteri tui ut lapilli eius; non interisset et non fuisset attritum nomen eius a facie mea!».
+'''
+
+[psalm]
+cite = "Zsolt 1,1-2.3.4 és 6"
+response = "Aki téged követ, Uram, azé lesz az élet világossága."
+la_response = "Qui sequitur te, Domine, habebit lumen vitae."
+verses = [
+'''
+Boldog ember, aki nem követi a gonoszok tanácsát,
+nem lép a bűnösök útjára,
+a gúnyolódok körében nem foglal helyet,
+hanem az Úr törvényében leli örömét,
+az ő parancsairól elmélkedik éjjel és nappal.
+''',
+'''
+Olyan, mint a fa, melyet folyóvíz mellé ültettek,
+mely idejében gyümölcsöt érlel.
+Nem fonnyad el a lombja,
+siker koronázza minden tettét.
+''',
+'''
+Nem így járnak a gonoszok, nem így,
+hanem mint a pelyva, melyet szétszór a szél,
+mert az Úr őrzi az igazak útját,
+a gonoszok útja pusztulás.
+''']
+la_verses = [
+'''
+Beatus vir qui non abiit in consilio impiorum,
+et in via peccatorum non stetit,
+et in conventu derisorum non sedit,
+sed in lege Domini voluntas eius,
+et in lege eius meditatur die ac nocte.
+''',
+'''
+Et erit tamquam lignum plantatum secus decursus aquarum,
+quod fructum suum dabit in tempore suo;
+et folium eius non defluet,
+et omnia quaecumque faciet prosperabuntur.
+''',
+'''
+Non sic impii, non sic,
+sed tamquam pulvis quem proicit ventus.
+Quoniam novit Dominus viam iustorum,
+et iter impiorum peribit.
+''']
+
+[alleluia]
+cite = ""
+text = "Eljön a mi Urunk, siessünk elébe! Uralma meghozza az áldott békét."
+la = "Dominus veniet, occurrite illi; ipse est princeps pacis."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "Ne tartozzunk azok közé, akik sem a Keresztelőre, sem a Messiásra nem hallgatnak!"
+cite = "Mt 11,16-19"
+text = '''
+Egy alkalommal így szólt Jézus a néphez: „Kihez hasonlítsam ezt a nemzedéket? Hasonlít a piacon tanyázó gyermekekhez, akik odakiáltják pajtásaiknak: »Furulyáztunk, de nem táncoltatok. Siránkoztunk, de nem zokogtatok.« Eljött János. Nem eszik, és nem iszik; azt mondják rá: »Ördöge van.« Eljött az Emberfia. Eszik-iszik, és azt mondják rá: »Lám, a falánk, borissza ember, a vámosok és a bűnösök barátja!« Az Isten bölcsességét azonban művei igazolták.”
+'''
+la = '''
+In illo tempore: Dixit Iesus ad turbas: «Cui similem aestimabo generationem istam? Similis est pueris sedentibus in foro, qui clamantes coaequalibus dicunt: "Cecinimus vobis, et non saltastis; lamentavimus, et non planxistis". Venit enim Ioannes neque manducans neque bibens, et dicunt: "Daemonium habet". Venit Filius hominis manducans et bibens, et dicunt: "Ecce homo vorax et potator vini, publicanorum amicus et peccatorum". Et iustificata est sapientia ab operibus suis».
+'''
+
+# Prayer of the faithful: "Advent" (user): the four sets "Advent köznapjaira I-IV" of the missal as dots (library
+# `advent-koznap-1..4`), the planner's week-2 set first.
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
