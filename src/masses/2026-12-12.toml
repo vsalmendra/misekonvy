@@ -6,9 +6,9 @@ rank = "fehér színben"
 gloria = false
 creed = false
 eucharistic_prayer = 3
-# I. adventi prefáció (default: Advent, until 16 December), then the Marian prefaces I (votive form) and II (as on
-# 2026-12-05 and 2026-12-10); EP IV's own is added by the build (EP III has none).
-prefaces = ["advent-1", "maria-1", "maria-2"]
+# Default (user, 2026-12-12): the Marian preface I (votive form), then I. adventi prefáció and Marian preface II;
+# EP IV's own is added by the build (EP III has none).
+prefaces = ["maria-1", "advent-1", "maria-2"]
 mass_type = "Szűz Mária közös miséje adventi időben (Guadalupei Boldogságos Szűz Mária)"
 names = [["s a Boldogságos, mindenkor szűz Mária N. ünnepén", "és amikor tiszteljük a Boldogságos, mindenkor Szűz Máriát,"]]
 la_names = [["Et te in N. beátæ", "Et te in veneratióne beátæ"]]

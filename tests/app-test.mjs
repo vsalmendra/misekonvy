@@ -107,7 +107,7 @@ async function open(day, path = '', { blockCalendar = false, blockOrdinary = fal
   await t.page.click('#sel-greet-la button[value="dv"]');
   const gBack = await t.page.$eval('#r1 .variants[data-group="greet"] > .variant:not([hidden])', v => v.dataset.opt);
   const selects = await t.page.$$eval('#mass select[data-sel]', ss => [...new Set(ss.map(s => s.dataset.sel))].sort().join());
-  check(g0 === 'dv' && gHu === 'pax' && gLa === 'pax' && gBtnLa === 'pax' && gBack === 'dv' && selects === 'ep,pref',
+  check(g0 === 'dv' && gHu === 'pax' && gLa === 'pax' && gBtnLa === 'pax' && gBack === 'dv' && (selects === 'ep,pref' || selects === 'alt-faithful,ep,pref'),
     `buttons switch alternatives in both languages (${g0}→${gHu}/${gLa}, back ${gBack}); dropdowns only for ${selects}`);
   // Penitential act: three forms, the Confiteor by default, followed by the Kyrie; the third form (the
   // invocations) contains the Kyrie, so the separate Kyrie is hidden then. Latin section in step.

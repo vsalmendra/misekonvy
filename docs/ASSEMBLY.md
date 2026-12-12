@@ -114,14 +114,14 @@ feltöltve." beside the first line of the text.
   (Source still to be found online — www.liturgia.hu? Until then igenaptár's text is used and the
   day's recipe says so.) Drop "Pap:/Lektor:/Hívek:", write the response in full, keep the optional
   petition for a deceased person with its rubric.
-  Several sets: write `[[faithful]]` once per set (with `label`); they become dots like every other choice.
+  Several sets: write `[[faithful]]` once per set (with `label`); they become a dropdown of the sets (user, 2026-12-12; first = default).
   **Saved sets:** `src/library/faithful.toml` holds igenaptár's numbered sets for the saints' categories
   (apostles, angels, martyrs, popes/pastors, doctors, missionaries, holy men, holy women, …) and for feasts
   (saved 2026-11-24; sets 1, 2, 11, 17, 22, 28, 35 were not on igenaptár in 2026-06 … 2027-11). Use one with
   `[[faithful]]` + `ref = "@faithful/<key>"` (+ `label`); the day's own set stays first/default unless asked.
   **Advent weekdays (user, 2026-12-07):** the Advent weekday sets are the missal's "Advent köznapjaira I–IV"
   (`advent-koznap-1..4`, from the user's photos of pp. 645-648) — NOT igenaptár's day-specific weekday set and not the
-  Sunday sets; offer I–IV as dots (the pope in I: "Leó pápánk"). The Advent Sunday sets are `advent-1-vas`…`advent-4-vas`.
+  Sunday sets; offer I–IV in the dropdown (the pope in I: "Leó pápánk"). The Advent Sunday sets are `advent-1-vas`…`advent-4-vas`.
   **Standing rule (user, 2026-11-27): whenever a prayer-of-the-faithful set is related to the saint or the
   celebration of the day (category set such as martyrs/apostles/popes/holy men or women, a feast's own set, the
   Marian set on a Mary Mass …), include it as an option (dot) next to the day's set — without being asked.** Look it
@@ -170,7 +170,7 @@ the rubric also allows (user, 2026-10-28: Eucharist votive → formula A, not Ú
 
 **Choices in the app** — every set of alternatives (greeting, prayers, antiphons, readings, preface,
 Eucharistic prayer, Creed, the text for a deceased person) has its first option selected, and the
-same control in the Latin section; both stay in step. The preface and the Eucharistic prayer are
+same control in the Latin section; both stay in step. The preface, the Eucharistic prayer and the prayer-of-the-faithful set (2026-12-12) are
 dropdowns; every other choice is a row of small dot buttons (no text) above the text, one per alternative
 (user, 2026-11-11; the earlier sideways swipe was removed). The greeting offers the three
 forms, "Az Úr legyen veletek / Dóminus vobíscum" first (user, 2026-11-08). The "Elhunytért" buttons

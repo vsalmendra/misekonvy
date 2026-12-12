@@ -273,11 +273,11 @@ def opt_label(o, i):
 
 
 # ---------- choice controls ----------
-# The preface and the Eucharistic prayer are chosen from a dropdown; every other set of alternatives
+# The preface, the Eucharistic prayer and the prayer-of-the-faithful set (user, 2026-12-12) are chosen from a dropdown; every other set of alternatives
 # (greeting, prayers, antiphons, readings, Creed, the text for a deceased person) from a row of small
 # buttons above the text, one per alternative, without text (dots; user, 2026-11-11). Both carry data-sel=<group>; the app
 # keeps all controls of a group (Hungarian part, Latin section) in step.
-DROPDOWN = ('pref', 'ep')
+DROPDOWN = ('pref', 'ep', 'alt-faithful')
 
 
 def picker(group, sid, label, items, default, la=False):
