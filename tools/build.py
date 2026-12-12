@@ -163,13 +163,16 @@ def sil_bi(key):
     return f'<div class="sil bi-sil" data-n="{_sil_len(rows)}">{_sil_button(" bi-full")}<div class="sil-body" hidden>{body}</div></div>'
 
 
+def hide_after(head, rest, la, name):
+    """The heading stays; the rest sits behind the discreet button of the silent parts (a day without the Gloria /
+    the Creed, user, 2026-12-12). The block has its own class, so merge_sil leaves it alone."""
+    bar = _sil_button(' bi-full' if la else '', f'{name} (ezen a napon nem mondjuk) – megnyitás', f'{name} – ezen a napon nem mondjuk')
+    return f'{head}<div class="sil{" bi-sil" if la else ""} gloria-sil">{bar}<div class="sil-body" hidden>{rest}</div></div>'
+
+
 def hidden_gloria(html, la):
-    """On a day without Gloria the text is still in the page (user, 2026-12-12), hidden behind the same discreet
-    button as the silent parts; its heading stays. The block has its own class, so merge_sil leaves it alone."""
     cut = html.rindex('</h3>', 0, html.index('<p')) + len('</h3>')
-    head, body = html[:cut], html[cut:]
-    bar = _sil_button(' bi-full' if la else '', 'Dicsőség (ezen a napon nem mondjuk) – megnyitás', 'Dicsőség – ezen a napon nem mondjuk')
-    return (f'{head}<div class="sil{" bi-sil" if la else ""} gloria-sil">{bar}<div class="sil-body" hidden>{body}</div></div>')
+    return hide_after(html[:cut], html[cut:], la, 'Dicsőség')
 
 
 def _expand_sil(html, la):
@@ -653,17 +656,19 @@ def split_head(h):
     return m.group(1), m.group(2)
 
 
-def creed_hu():
+def creed_hu(hidden=False):
     head, body = split_head(ORDO['creed'])
     bodies = {'nicea': body, 'apostoli': ORDO['creed_apostles']}
-    return head + chooser('creed', 'Hitvallás', [(k, lab, bodies[k]) for k, lab, _ in CREEDS], 'nicea')
+    rest = chooser('creed', 'Hitvallás', [(k, lab, bodies[k]) for k, lab, _ in CREEDS], 'nicea')
+    return hide_after(head, rest, False, 'Hitvallás') if hidden else head + rest
 
 
-def creed_la():
+def creed_la(hidden=False):
     head, body = split_head(ORDO_LA['creed'])
     bodies = {'nicea': body, 'apostoli': ORDO_LA['creed_apostles']}
-    return (head + la_chooser('creed', 'Symbolum · Hitvallás', [(k, la) for k, _, la in CREEDS], 'nicea') +
+    rest = (la_chooser('creed', 'Symbolum · Hitvallás', [(k, la) for k, _, la in CREEDS], 'nicea') +
             variants('creed', [(k, bodies[k]) for k, _, _ in CREEDS], 'nicea'))
+    return hide_after(head, rest, True, 'Hitvallás') if hidden else head + rest
 
 
 def mark_first(h, hu, la):
@@ -824,8 +829,7 @@ def render(m):
     else:
         h.append('<div class="day-readings">' + placeholder_readings() + '</div>')
     h.append('<h3>Homília</h3>')
-    if m.get('creed'):
-        h.append(creed_hu())
+    h.append(creed_hu(hidden=not m.get('creed')))
     if 'faithful' in m:
         fs = faithful_sets(m['faithful'])
         h.append('<h3>Egyetemes könyörgések</h3>' + options(fs, faithful, 'alt-faithful', 'Egyetemes könyörgések'))
@@ -868,8 +872,7 @@ def render(m):
                  variants('lect', [(str(i), bi_word(r)) for i, r in enumerate(sets)], '0'))
     else:
         g.append('<div class="day-readings-la">' + bi_placeholder_readings() + '</div>')
-    if m.get('creed'):
-        g.append(creed_la())
+    g.append(creed_la(hidden=not m.get('creed')))
     if 'faithful' in m:
         fs = faithful_sets(m['faithful'])
         g.append(bi_h3('Oratio universalis', 'Egyetemes könyörgések') + bi_options('alt-faithful', fs, bi_faithful))

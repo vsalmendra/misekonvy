@@ -150,6 +150,9 @@ async function open(day, path = '', { blockCalendar = false, blockOrdinary = fal
   await t.page.$eval('#r1 .gloria-sil .sil-btn', b => b.click());
   check(glo.hidden && glo.text.startsWith('Dicsőség a magasságban') && glo.head === 'Dicsőség' && gloOpen,
     `Gloria on a day without it: text kept, hidden behind the button, heading shown, button opens it`);
+  // Same for the Creed on a day without it (if the test day has none).
+  const cre = await t.page.$eval('#r2 .gloria-sil', d => ({ hidden: d.querySelector('.sil-body').hidden, n: d.querySelectorAll('[data-sel="creed"]').length })).catch(() => null);
+  if (cre) check(cre.hidden && cre.n > 0, `Creed on a day without it: kept (${cre.n} control), hidden behind the button`);
   // The Eucharistic prayers carry their gestures too (hidden): each of the four, Hungarian and Latin.
   const epSil = await t.page.$$eval('#r3 .variants[data-group="ep"] > .variant', vs => vs.map(v => v.querySelectorAll('.sil').length));
   const epSilLa = await t.page.$$eval('#latin .variants[data-group="ep"] > .variant', vs => vs.map(v => v.querySelectorAll('.sil').length));
@@ -159,7 +162,7 @@ async function open(day, path = '', { blockCalendar = false, blockOrdinary = fal
     `Eucharistic prayers: gesture blocks in all four, short ones shown inline, long ones hidden (${epSil.join('/')} Hungarian, ${epSilLa.join('/')} Latin)`);
   await t.page.evaluate(() => window.scrollTo(0, 0));
   // Creed (days with it): the Nicene by default, the Apostles' to choose; the Latin section follows.
-  if (await t.page.$('#sel-creed')) {
+  if (await t.page.$eval('#sel-creed', e => !e.closest('.gloria-sil')).catch(() => false)) {
     const creedText = sel => t.page.$$eval(sel + ' .variants[data-group="creed"] > .variant:not([hidden]) p', ps => ps.map(p => p.textContent).join(' '));
     const nic = await creedText('#r2');
     await t.page.click('#sel-creed button[value="apostoli"]');
