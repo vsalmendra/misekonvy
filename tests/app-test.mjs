@@ -143,6 +143,13 @@ async function open(day, path = '', { blockCalendar = false, blockOrdinary = fal
   const adj = await t.page.$$eval('.sil + .sil', d => d.length);
   const centred = await t.page.$eval('#r3 .sil:not(.sil-sm) .sil-btn', b => { const r = b.getBoundingClientRect(), q = b.closest('.sil').getBoundingClientRect(); return Math.abs((r.left + r.width / 2) - (q.left + q.width / 2)) < 2; });
   check(adj === 0 && centred, `hidden parts: sequential ones merged (${adj} adjacent blocks left), button centred`);
+  // A day without Gloria keeps the text, hidden behind the same button (heading stays); the button opens it.
+  const glo = await t.page.$eval('#r1 .gloria-sil', d => ({ hidden: d.querySelector('.sil-body').hidden, text: d.querySelector('.sil-body').textContent.trim().slice(0, 30), head: d.previousElementSibling.textContent }));
+  await t.page.$eval('#r1 .gloria-sil .sil-btn', b => b.click());
+  const gloOpen = await t.page.$eval('#r1 .gloria-sil .sil-body', b => !b.hidden);
+  await t.page.$eval('#r1 .gloria-sil .sil-btn', b => b.click());
+  check(glo.hidden && glo.text.startsWith('Dicsőség a magasságban') && glo.head === 'Dicsőség' && gloOpen,
+    `Gloria on a day without it: text kept, hidden behind the button, heading shown, button opens it`);
   // The Eucharistic prayers carry their gestures too (hidden): each of the four, Hungarian and Latin.
   const epSil = await t.page.$$eval('#r3 .variants[data-group="ep"] > .variant', vs => vs.map(v => v.querySelectorAll('.sil').length));
   const epSilLa = await t.page.$$eval('#latin .variants[data-group="ep"] > .variant', vs => vs.map(v => v.querySelectorAll('.sil').length));

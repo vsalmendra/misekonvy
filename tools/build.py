@@ -119,9 +119,9 @@ SIL_ICON = ('<svg class="ic-closed" viewBox="0 0 12 18" aria-hidden="true"><path
             '<svg class="ic-open" viewBox="0 0 12 18" aria-hidden="true"><path d="M2 2.5 6 6.5 10 2.5M2 15.5 6 11.5 10 15.5"/></svg>')
 
 
-def _sil_button(extra=''):
+def _sil_button(extra='', label='Csendben mondott rész vagy szertartási mozdulat – megnyitás', title='Csendben mondott rész'):
     return (f'<div class="sil-bar{extra}"><button type="button" class="sil-btn" aria-expanded="false" '
-            f'aria-label="Csendben mondott rész vagy szertartási mozdulat – megnyitás" title="Csendben mondott rész">{SIL_ICON}</button></div>')
+            f'aria-label="{label}" title="{title}">{SIL_ICON}</button></div>')
 
 
 def _sil_rows(keys):
@@ -161,6 +161,15 @@ def sil_bi(key):
     rows = _sil_rows(key)
     body = ''.join(bi(la, hu, cls) for la, hu, cls in rows)
     return f'<div class="sil bi-sil" data-n="{_sil_len(rows)}">{_sil_button(" bi-full")}<div class="sil-body" hidden>{body}</div></div>'
+
+
+def hidden_gloria(html, la):
+    """On a day without Gloria the text is still in the page (user, 2026-12-12), hidden behind the same discreet
+    button as the silent parts; its heading stays. The block has its own class, so merge_sil leaves it alone."""
+    cut = html.rindex('</h3>', 0, html.index('<p')) + len('</h3>')
+    head, body = html[:cut], html[cut:]
+    bar = _sil_button(' bi-full' if la else '', 'Dicsőség (ezen a napon nem mondjuk) – megnyitás', 'Dicsőség – ezen a napon nem mondjuk')
+    return (f'{head}<div class="sil{" bi-sil" if la else ""} gloria-sil">{bar}<div class="sil-body" hidden>{body}</div></div>')
 
 
 def _expand_sil(html, la):
@@ -803,8 +812,8 @@ def render(m):
     h.append('<section id="r1"><h2 class="part">Bevezető szertartás</h2>')
     h.append('<h3>Bevezető ének</h3>' + options(o['entrance'], antiphon, 'alt-entrance'))
     h += [greeting_hu(), penitential_hu()]
-    if m.get('gloria'):
-        h.append(ORDO['gloria'])
+    if 'gloria' in ORDO:
+        h.append(ORDO['gloria'] if m.get('gloria') else hidden_gloria(ORDO['gloria'], False))
     h.append('<h3>Könyörgés</h3>' + options(o['collect'], prayer(True), 'alt-collect'))
     h.append('</section>')
 
@@ -848,8 +857,8 @@ def render(m):
          bi_h2('Ritus initiales · Bevezető szertartás'),
          bi_antiphon('Antiphona ad introitum', 'Bevezető ének', o['entrance'], 'alt-entrance'),
          greeting_la(), penitential_la()]
-    if m.get('gloria'):
-        g.append(ORDO_LA['gloria'])
+    if 'gloria' in ORDO_LA:
+        g.append(ORDO_LA['gloria'] if m.get('gloria') else hidden_gloria(ORDO_LA['gloria'], True))
     g.append(bi_prayer('Collecta', 'Könyörgés', o['collect'], True, 'alt-collect'))
     g.append(bi_h2('Liturgia verbi · Az Ige liturgiája'))
     if len(sets) == 1:

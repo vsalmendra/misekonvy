@@ -238,3 +238,6 @@ If the liturgical text is not available, show the placeholder and say so (user's
 `postcommunion = …`, `entrance = …`) **before** any `[[entrance]]`/`[[collect]]`/`[table]` header; written after
 one, they become keys of that table and the slot silently shows "Textus proprius diei e Missali." Check the built
 page for that placeholder.
+
+**Gloria** — with `gloria = false` the build still puts the Gloria in the page (Hungarian and Latin section): the heading stays,
+the text is hidden behind the same discreet button as the silent parts (user, 2026-12-12; `hidden_gloria` in `tools/build.py`).
