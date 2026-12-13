@@ -1,0 +1,194 @@
+# Recipe: src/masses/2026-12-13.md
+date = "2026-12-13"
+title = "Advent 3. vasárnapja"
+day = "Advent 3. vasárnapja · Gaudete · B év"
+rank = "lila vagy rózsaszín színben"
+gloria = false
+creed = true
+eucharistic_prayer = 2
+# I. adventi prefáció (default: until 16 December), then the II. (the missal: "I. vagy II. adventi prefáció").
+prefaces = ["advent-1", "advent-2"]
+mass_type = "A vasárnap saját miséje"
+
+# Propers: the new missal (Római Misekönyv, 3rd ed. 2021), Advent III. vasárnapja, pp. 119-120. Latin: Missale
+# Romanum, editio typica tertia (2002), Dominica III Adventus (two-column page, read by column).
+[entrance]
+cite = "Vö. Fil 4,4-5"
+text = '''
+Örüljetek az Úrban mindig,
+újra mondom: örüljetek!
+Az Úr közel van!
+'''
+la = '''
+Gaudéte in Dómino semper:
+íterum dico, gaudéte.
+Dóminus enim prope est.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), Advent III. vasárnapja, 119. o.; latin: Missale Romanum, editio typica tertia (2002), Dominica III Adventus"
+text = '''
+Istenünk, te látod,
+hogy néped milyen hűséges lélekkel várja
+Urának születése napját.
+Add, kérünk, hogy elérkezzünk
+az üdvösség nagy örömére,
+s örvendező lélekkel, áhítatosan ünnepeljünk.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Deus, qui cónspicis pópulum tuum
+nativitátis domínicæ festivitátem fidéliter exspectáre,
+præsta, quǽsumus, ut valeámus
+ad tantæ salútis gáudia perveníre,
+et ea votis sollémnibus álacri semper lætítia celebráre.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Kérünk, Urunk, álljon előtted szüntelenül
+odaadó lélekkel bemutatott áldozatunk,
+valósítsa meg az általad rendelt szent misztériumot,
+és hatékonyan munkálja bennünk az üdvösséget.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Devotiónis nostræ tibi, Dómine, quǽsumus,
+hóstia iúgiter immolétur,
+quæ et sacri péragat institúta mystérii,
+et salutáre tuum nobis poténter operétur.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Vö. Iz 35,4"
+text = '''
+Mondjátok: Ti, csüggedt szívűek,
+legyetek erősek és ne féljetek!
+Íme, a mi Istenünk eljön, és megszabadít minket.
+'''
+la = '''
+Dícite: Pusillánimes, confortámini et nolíte timére:
+ecce Deus noster véniet et salvábit nos.
+'''
+
+[postcommunion]
+text = '''
+Kegyességedért esedezünk, Urunk,
+hogy ez az isteni erőforrás mossa le bűneinket,
+és készítsen elő a közelgő ünnepekre.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Tuam, Dómine, cleméntiam implorámus,
+ut hæc divína subsídia, a vítiis expiátos,
+ad festa ventúra nos prǽparent.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: Advent 3. vasárnapja, B év (src/cycle/advent-3-vas-B.json = igenaptár 2023-12-17; year B does not
+# change; the calendar of 2026-27 lists the same cites). Latin: Missale Romanum cum lectionibus 1977, vol. I,
+# Dominica III Adventus, anno B, pp. 228-230 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Egyedül a Megváltó hozza meg az igazi boldogságot."
+cite = "Iz 61,1-2a.10-11"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+A próféta így beszél: Az Úr Lelke nyugszik rajtam. Azért kent föl az Úr és küldött engem, hogy örömhírt vigyek a szegényeknek, és meggyógyítsam a megtört szívűeket. Hogy szabadulást hirdessek a foglyoknak, és szabadságot a börtönök lakóinak. Hogy hirdessem az Úr kegyelmének esztendejét. Nagy örömmel örvendezem az Úrban, lelkem ujjong az én Istenemben, mert az üdvösség ruhájába öltöztetett, s az igazság köntösét terítette rám. Felékesített, mint a vőlegényt, aki koszorút visel, és mint a menyasszonyt, aki ékszerekkel díszíti magát. Mert amint a föld megtermi növényeit, és a kert veteményeket sarjaszt, úgy sarjasztja ki az Úristen az igazságot, és a magasztalást minden nép színe előtt.
+'''
+la = '''
+Spiritus Domini super me, eo quod unxerit Dominus me, ad annuntiandum mansuetis misit me, ut mederer contritis corde, et praedicarem captivis indulgentiam et clausis apertionem, ut praedicarem annum placabilem Domino. Gaudens gaudebo in Domino, et exsultabit anima mea in Deo meo, quia induit me vestimentis salutis, et indumento iustitiae circumdedit me quasi sponsum decoratum corona et quasi sponsam ornatam monilibus suis. Sicut enim terra profert germen suum et sicut hortus semen suum germinat, sic Dominus Deus germinabit iustitiam et laudem coram universis gentibus.
+'''
+
+[psalm]
+cite = "Lk 1,46-48.49-50.53-54"
+response = "Lelkem ujjongva hirdeti Istenemnek dicsőségét."
+la_response = "Exsultat anima mea in Deo meo."
+verses = [
+'''
+Magasztalja az én lelkem az Urat,
+és szívem ujjong üdvözítő Istenemben.
+Mivel tekintetre méltatta alázatos szolgálóleányát,
+íme, mostantól fogva boldognak hirdet engem minden nemzedék.
+''',
+'''
+Mert nagy dolgot művelt velem ő, aki hatalmas,
+ő, akit Szentnek hívunk.
+Nemzedékről nemzedékre megmarad irgalma
+azokon, akik istenfélők.
+''',
+'''
+Az éhezőket minden jóval betölti,
+a gazdagokat elbocsátja üres kézzel.
+Gondjába vette gyermekét, Izraelt,
+megemlékezett irgalmáról.
+''']
+la_verses = [
+'''
+Magnificat anima mea Dominum,
+et exsultavit spiritus meus in Deo salvatore meo,
+quia respexit humilitatem ancillae suae.
+Ecce enim ex hoc beatam me dicent omnes generationes.
+''',
+'''
+Quia fecit mihi magna qui potens est,
+et sanctum nomen eius,
+et misericordia eius in progenies et progenies
+timentibus eum.
+''',
+'''
+Esurientes implevit bonis
+et divites dimisit inanes.
+Suscepit Israel puerum suum,
+memorari misericordiae.
+''']
+
+[reading2]
+label = "Szentlecke"
+sub = "Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből"
+summary = "Őrizze meg Isten a szellemeteket, lelketeket és testeteket feddhetetlenül!"
+cite = "1Tessz 5,16-24"
+la_sub = "Lectio Epistolae primae beati Pauli apostoli ad Thessalonicenses"
+text = '''
+Testvéreim!
+
+Legyetek mindig derűsek. Imádkozzatok szüntelenül. Adjatok hálát mindenért, mert Isten ezt kívánja mindnyájatoktól Krisztus Jézusban. Ne oltsátok ki a Lelket, s a prófétai beszédet ne vessétek meg. Vizsgáljatok meg mindent, és a jót tartsátok meg. Mindenféle rossztól óvakodjatok. A békesség Istene szenteljen meg titeket, hogy tökéletesek legyetek. Őrizze meg szellemeteket, lelketeket és testeteket feddhetetlenül Urunk, Jézus Krisztus eljöveteléig. Hűséges az, aki meghívott benneteket, ő majd végbe is viszi.
+'''
+la = '''
+Fratres:
+
+Semper gaudete, sine intermissione orate, in omnibus gratias agite; haec enim voluntas Dei est in Christo Iesu erga vos. Spiritum nolite exstinguere, prophetias nolite spernere; omnia autem probate, quod bonum est tenete, ab omni specie mala abstinete vos. Ipse autem Deus pacis sanctificet vos per omnia, ut integer spiritus vester et anima et corpus sine querela in adventu Domini nostri Iesu Christi servetur. Fidelis est qui vocat vos, qui etiam faciet.
+'''
+
+[alleluia]
+cite = "Iz 61,1"
+text = "Az Úr lelke van rajtam: elküldött, hogy a szegényeknek örömhírt vigyek."
+la = "Spiritus Domini super me: evangelizare pauperibus misit me."
+
+[gospel]
+book = "Szent János"
+la_book = "Ioannem"
+summary = "Köztetek van az, akit ti nem ismertek."
+cite = "Jn 1,6-8.19-28"
+text = '''
+Abban az időben: Föllépett egy ember: az Isten küldte, és János volt a neve. Azért jött, hogy tanúságot tegyen, tanúságot a világosságról, hogy mindenki higgyen általa. Nem ő volt a világosság, hanem (azért jött, hogy) tanúságot tegyen a világosságról. János így tett tanúságot: A zsidók papokat és levitákat küldtek hozzá Jeruzsálemből, hogy megkérdezzék őt: „Ki vagy te?” Erre megvallotta, nem tagadta, hanem megvallotta: „Nem én vagyok a Messiás.” Ezért megkérdezték tőle: „Hát akkor? Talán Illés vagy?” „Nem vagyok” – felelte. „A próféta vagy?” Erre is nemmel válaszolt. Azt mondták tehát neki: „Akkor ki vagy? Mert választ kell vinnünk azoknak, akik küldtek minket. Mit mondasz magadról?”
+
+Ezt felelte: „A pusztában kiáltó hangja vagyok: Egyengessétek az Úr útját”, amint Izajás próféta mondta. A küldöttek a farizeusoktól jöttek, ezért megkérdezték: „Miért keresztelsz hát, ha nem te vagy a Messiás, sem Illés, sem pedig a próféta?” János így válaszolt: „Én csak vízzel keresztelek. De köztetek áll az, akit nem ismertek, aki utánam jön, s akinek még a saruszíját sem vagyok méltó megoldani.” Ez Betániában történt, a Jordánon túl, ahol János tartózkodott és keresztelt.
+'''
+la = '''
+Fuit homo missus a Deo, cui nomen erat Ioannes: hic venit in testimonium, ut testimonium perhiberet de lumine, ut omnes crederent per illum. Non erat ille lux, sed ut testimonium perhiberet de lumine. Et hoc est testimonium Ioannis, quando miserunt ad eum Iudaei ab Hierosolymis sacerdotes et Levitas ut interrogarent eum: «Tu quis es?». Et confessus est, et non negavit; et confessus est: «Non sum ego Christus». Et interrogaverunt eum: «Quid ergo? Elias es tu?». Et dicit: «Non sum». «Propheta es tu?». Et respondit: «Non». Dixerunt ergo ei: «Quis es? Ut responsum demus his, qui miserunt nos; quid dicis de te ipso?».
+
+Ait: «Ego vox clamantis in deserto: Dirigite viam Domini, sicut dixit Isaias propheta». Et qui missi fuerant, erant ex Pharisaeis. Et interrogaverunt eum, et dixerunt ei: «Quid ergo baptizas, si tu non es Christus, neque Elias, neque propheta?». Respondit eis Ioannes dicens: «Ego baptizo in aqua; medius vestrum stat, quem vos non scitis, qui post me venturus est, cuius ego non sum dignus ut solvam eius corrigiam calceamenti». Haec in Bethania facta sunt trans Iordanem, ubi erat Ioannes baptizans.
+'''
+
+# Prayer of the faithful: igenaptár 2026-12-13 (Advent 3. vasárnapja), saved in src/library/faithful.toml
+# (`advent-3-vas`; "N. pápát" → "Leó pápát"). Chosen in the planner: "Advent Sunday 3".
+[faithful]
+ref = "@faithful/advent-3-vas"
