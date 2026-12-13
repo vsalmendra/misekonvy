@@ -5,7 +5,7 @@ day = "Advent 3. vasárnapja · Gaudete · B év"
 rank = "lila vagy rózsaszín színben"
 gloria = false
 creed = true
-eucharistic_prayer = 2
+eucharistic_prayer = 3
 # I. adventi prefáció (default: until 16 December), then the II. (the missal: "I. vagy II. adventi prefáció").
 prefaces = ["advent-1", "advent-2"]
 mass_type = "A vasárnap saját miséje"
