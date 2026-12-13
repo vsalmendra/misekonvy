@@ -107,7 +107,7 @@ feltöltve." beside the first line of the text.
 - igenaptár labels Pauline readings "Szentlecke"; keep its label: it is the first word of the
   **title the reader announces** ("Szentlecke Szent Pál apostolnak a filippiekhez írt leveléből."),
   shown in black small capitals just above the text. The heading names only the place: "Olvasmány"
-  (one reading), "Első olvasmány" / "Második olvasmány" (two). The lectionary's summary sentence
+  (one reading), "Olvasmány" / "Szentlecke" (two; user, 2026-12-14). The lectionary's summary sentence
   (`summary`) comes between the heading and the title, in red italics (user, 2026-10-30).
 - **Prayer of the faithful: from the lectionary, not from igenaptár.** The weekday lectionary has
   different sets for even and odd years, and igenaptár does not always pick the right one.

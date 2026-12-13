@@ -365,10 +365,9 @@ def bi_prayer(la_title, hu_title, opts, intro, group):
 
 # ---------- readings ----------
 
-# Headings name the reading's place (first / second), never "Szentlecke": that word belongs to the
-# title the reader announces ("Szentlecke Szent Pál apostolnak …"), shown in black just above the text.
+# Headings (user, 2026-12-14): the first reading is "Olvasmány", the second (if any) "Szentlecke".
 # The summary sentence of the lectionary comes before the title, in red italics.
-HEADS = {1: [('Olvasmány', 'Lectio')], 2: [('Első olvasmány', 'Lectio prior'), ('Második olvasmány', 'Lectio altera')]}
+HEADS = {1: [('Olvasmány', 'Lectio')], 2: [('Olvasmány', 'Lectio prior'), ('Szentlecke', 'Lectio altera')]}
 
 
 def heads(r):

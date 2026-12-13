@@ -1,0 +1,242 @@
+# Recipe: src/masses/2026-12-14.md
+date = "2026-12-14"
+title = "Keresztes Szent János áldozópap és egyháztanító"
+day = "3. adventi hét hétfője · emléknap"
+rank = "fehér színben"
+gloria = false
+creed = false
+eucharistic_prayer = 3
+prefaces = ["lelkipasztorok", "advent-1"]
+mass_type = "Saját mise (Római Misekönyv, december 14.)"
+names = [["Szent N.", "Szent János"]]
+la_names = [["sancti N.", "sancti Ioánnis"]]
+
+# New missal (Római Misekönyv, 3rd ed. 2021), pp. 761-762, 14 December: all five propers are the saint's own.
+# Latin: Missale Romanum, editio typica tertia (2002), Die 14 decembris (two-column page, read by column).
+[entrance]
+cite = "Gal 6,14"
+text = '''
+Semmi másban nem dicsekedhetünk,
+mint a mi Urunk, Jézus Krisztus keresztjében.
+Általa keresztre szegezték nekem a világot,
+és engem is a világnak.
+'''
+la = '''
+Mihi autem absit gloriári,
+nisi in cruce Dómini nostri Iesu Christi,
+per quem mihi mundus crucifíxus est,
+et ego mundo.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 14., 761. o.; latin: Missale Romanum, editio typica tertia (2002), Die 14 decembris"
+text = '''
+Istenünk, te Szent János áldozópapot
+és egyháztanítót a tökéletes önmegtagadás
+és a kereszt nagy szeretetére nevelted.
+Engedd, hogy kitartóan kövessük példáját,
+és eljussunk dicsőséged boldog szemlélésére
+az örökkévalóságban.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Deus, qui beátum Ioánnem presbýterum
+perféctæ sui abnegatiónis
+et crucis amatórem exímium effecísti,
+concéde ut, eius imitatióni iúgiter inhæréntes,
+ad contemplatiónem glóriæ tuæ perveniámus ætérnam.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Mindenható Istenünk,
+tekints adományainkra, melyeket
+Szent János ünnepén felajánlunk.
+Segíts, hogy Urunk szenvedésének emlékét ünnepelve,
+életünkkel valóra váltsuk,
+amit az áldozatban végbeviszünk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Réspice quas offérimus hóstias,
+omnípotens Deus,
+in commemoratióne beáti Ioánnis,
+et præsta,
+ut, qui domínicæ passiónis mystéria celebrámus,
+imitémur quod ágimus.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Vö. Mt 16,24"
+text = '''
+Aki követni akar, tagadja meg magát,
+vegye fel keresztjét és kövessen – mondja az Úr.
+'''
+la = '''
+Qui vult veníre post me, ábneget semetípsum,
+et tollat crucem suam, et sequátur me, dicit Dóminus.
+'''
+
+[postcommunion]
+text = '''
+Istenünk, te a kereszt titkának tanítását
+Szent János életében csodálatosan elénk tártad.
+Add kegyelmesen,
+hogy ebből az áldozatból erőt merítve,
+Krisztushoz hűségesen ragaszkodjunk,
+és az Egyházban minden ember üdvösségéért
+munkálkodjunk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Deus, qui crucis mystérium
+in beáto Ioánne mirabíliter illustrásti,
+concéde propítius, ut, ex hoc sacrifício roboráti,
+Christo fidéles hæreámus,
+et in Ecclésia ad salútem ómnium operémur.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: ferial, 3. adventi hét hétfő (src/cycle/advent-3-1.json). Latin: Missale Romanum cum lectionibus 1977,
+# vol. I, Feria secunda (hebdomada III Adventus), pp. 234-236 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Mózes negyedik könyvéből"
+summary = "A Bileám által megjövendölt Csillag győzelmes világossága Isten népének, és legyőzője a pogányság sötét hatalmának."
+cite = "Szám 24,2-7.15-17a"
+la_sub = "Lectio libri Numeri"
+text = '''
+Bileám – akit azért küldött pogány ura, hogy átkozza meg Isten népét – széttekintett a hegyről, és meglátta a törzsek szerint táborozó választott népet. Akkor az Isten Lelke leszállott rá, és ő így kezdte prófétai tanítását: „Így beszél Bileám, Beor fia, így beszél a mélyreható tekintetű ember. Így beszél, aki felfogja az Isten szavát, látja a Mindenható arcát, Istentől kap választ, a szeme megnyílik; Mily szépek, Jákob, a sátraid, és a hajlékaid, Izrael! Mint a szétterülő völgyek s a kertek a folyó mentén! Mint az Úr ültette tölgyek s a cédrusok végig a parton. Miként a víz ömlik vedreiből, oly bőven árad ivadéka is. Királya hatalmasabb lesz Agágnál, és királysága dicsőségre emelkedik.”
+
+Majd újra kezdte: „Így beszél Bileám, Beor fia, így beszél a mélyreható tekintetű ember. Így beszél, aki felfogja Isten szavát, birtokolja a Magasságbeli tudását, látja a Mindenható arcát, Istentől kap választ, a szeme megnyílik: Látom őt, de nincs még itt; nézem őt, de nincs még közel. Csillag támad Jákob (törzséből), és királyi pálca kél fel Izraelből.”
+'''
+la = '''
+Balaam elevans oculos vidit Israel in tentoriis commorantem per tribus suas; et irruente in se spiritu Dei, assumpta parabola, ait:
+«Dixit Balaam, filius Beor, dixit homo, cuius obturatus est oculus; dixit auditor sermonum Dei, qui visionem Omnipotentis intuitus est, qui cadit, et sic aperiuntur oculi eius. Quam pulchra tabernacula tua, Iacob, et tentoria tua, Israel! Ut valles nemorosae, ut horti iuxta fluvios irrigui, ut tabernacula, quae fixit Dominus, quasi cedri prope aquas. Fluet aqua de situla eius, et semen illius erit in aquas multas. Tolletur propter Agag rex eius, et auferetur regnum illius».
+
+Sumpta igitur parabola, rursum ait:
+«Dixit Balaam, filius Beor, dixit homo, cuius obturatus est oculus; dixit auditor sermonum Dei, qui novit doctrinam Altissimi et visiones Omnipotentis videt, qui cadens apertos habet oculos. Videbo eum, sed non modo; intuebor illum, sed non prope. Orietur stella ex Iacob, et consurget virga de Israel; et percutiet duces Moab, vastabitque omnes filios Seth».
+'''
+
+[psalm]
+cite = "Zsolt 24,4bc-5ab.6-7bc.8-9"
+response = "Ösvényeidre taníts meg engem, én Uram, Istenem."
+la_response = "Semitas tuas, Domine, edoce me."
+verses = [
+'''
+Utaidat, Uram, mutasd meg nekem,
+ösvényeidre taníts meg engem.
+Taníts és vezess igazságod szerint,
+mert te vagy üdvözítő Istenem.
+''',
+'''
+Irgalmasságodról emlékezzél meg, Uram,
+és könyörületességedről, mely öröktől való.
+Ne emlékezzél ifjúságom bűnére és vétkére,
+jóságodban, Uram, gondolj rám irgalommal.
+''',
+'''
+Az Úr igazságos és jóságos,
+ezért a bűnösöknek is utat mutat.
+A szelídeket törvénnyel vezeti,
+az alázatosaknak ösvényét tanítja.
+''']
+la_verses = [
+'''
+Vias tuas, Domine, demonstra mihi,
+et semitas tuas edoce me.
+Dirige me in veritate tua et doce me,
+quia tu es Deus salutis meae.
+''',
+'''
+Reminiscere miserationum tuarum, Domine,
+et misericordiarum tuarum, quoniam a saeculo sunt.
+Secundum misericordiam tuam memento mei tu,
+propter bonitatem tuam, Domine.
+''',
+'''
+Dulcis et rectus Dominus,
+propter hoc peccatores viam docebit;
+diriget mansuetos in iudicio,
+docebit mites vias suas.
+''']
+
+[alleluia]
+cite = "Zsolt 84,8"
+text = "Urunk, mutasd meg nekünk irgalmas szívedet, és üdvösségedet add meg nékünk."
+la = "Ostende nobis, Domine, misericordiam tuam, et salutare tuum da nobis."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "Jézus a farizeusok kérdésére kérdéssel válaszol: „Honnan van János keresztsége?”"
+cite = "Mt 21,23-27"
+text = '''
+Egy alkalommal Jézus a templomba ment, és tanított. Közben odaléptek hozzá a főpapok meg a nép vénei, és megkérdezték: „Miféle hatalommal teszed ezeket? Ki adta neked a hatalmat ehhez?”
+
+Jézus így válaszolt: „Én is kérdezek tőletek valamit. Ha megfeleltek rá, megmondom nektek, milyen hatalommal teszek így. Honnan volt János keresztsége? A mennyből-e vagy az emberektől?”
+
+Azok tanakodni kezdtek egymás között: „Ha azt mondjuk, a mennyből volt, azt feleli: »Hát akkor miért nem hittetek neki?« Ha pedig azt mondjuk: »Az emberektől, akkor meg félnünk kell a néptől, mert Jánost mindenki prófétának tartja.”
+
+Ezért ezt a választ adták Jézusnak: „Nem tudjuk.”
+
+„Akkor én sem mondom meg nektek, hogy milyen hatalommal teszek így” – felelte Jézus.
+'''
+la = '''
+In illo tempore: Cum venisset Iesus in templum, accesserunt ad eum docentem principes sacerdotum et seniores populi dicentes: «In qua potestate haec facis? Et quis tibi dedit hanc potestatem?»
+
+Respondens autem Iesus dixit illis: «Interrogabo vos et ego unum sermonem, quem si dixeritis mihi, et ego vobis dicam in qua potestate haec facio: baptismum Ioannis unde erat? A caelo an ex hominibus?»
+
+At illi cogitabant inter se dicentes: «Si dixerimus: "E caelo", dicet nobis: "Quare ergo non credidistis illi?". Si autem dixerimus: "Ex hominibus", timemus turbam; omnes enim habent Ioannem sicut prophetam».
+
+Et respondentes Iesu dixerunt: «Nescimus».
+
+Ait illis et ipse: «Nec ego dico vobis in qua potestate haec facio».
+'''
+
+# Prayer of the faithful: the day's weekday set "Advent köznapjaira III." first, the other three Advent sets, then the
+# pastors' set (user's request) and the doctors' set (standing rule: the saint is a priest and doctor). Dots.
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
+
+[[faithful]]
+label = "Lelkipásztorok"
+ref = "@faithful/papak-lelkipasztorok"
+petitions = [
+  "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+  "Aki nyájadat Péterre és utódaira bíztad, add, hogy Leó pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+  "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+  "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+  "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+  { note = "Ha a szentmisét elhunytért mutatják be:", text = "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!" },
+]
+
+[[faithful]]
+label = "Egyháztanítók"
+ref = "@faithful/egyhaztanitok"
