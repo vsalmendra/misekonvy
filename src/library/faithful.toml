@@ -1,6 +1,8 @@
 # Prayer-of-the-faithful sets for categories and feasts (igenaptár's numbered "Egyetemes könyörgések" sets), saved
 # 2026-11-24 from igenaptar.katolikus.hu (the pages of 2026-06 … 2027-11; the dates in `seen` are where each was
-# found). Texts are verbatim, with "N." left in. Use in a Mass with
+# found). Audited 2026-12-14 against every igenaptár page 2023-12 … 2027-11 (1452 pages): all sets match except the
+# four fixed that day (two with the first petition glued to the intro, two with another set's conclusion); the `seen`
+# dates in 2027 are where they were first saved, but those pages now show other days. Texts are verbatim, with "N." left in. Use in a Mass with
 #     [[faithful]]
 #     ref = "@faithful/vertanuk"
 # (add `label = "..."` for the dot's name). Not found on igenaptár in that period: sets 1, 2, 11, 17, 22, 28, 35.
@@ -54,9 +56,10 @@ conclusion = "Urunk, Jézus Krisztus, aki érettünk emberi testet öltöttél, 
 number = 6
 title = "KERESZTELŐ SZENT JÁNOS ÜNNEPÉRE (június 24. és augusztus 29.)"
 seen = "2026-06-24"
-intro = "Testvéreim! Keresztelő Szent János születését ünnepelve kérjük mennyei Atyánktól, hogy Krisztus előhírnökének tanítására figyeljünk, és példáját kövessük!  l. Add, Urunk, hogy híveid igaz hittel és bűnbánó lélekkel járják azt az utat, amelyre Keresztelő Szent János is buzdította a népet!"
+intro = "Testvéreim! Keresztelő Szent János születését ünnepelve kérjük mennyei Atyánktól, hogy Krisztus előhírnökének tanítására figyeljünk, és példáját kövessük!"
 response = "Kérünk téged, hallgass meg minket!"
 petitions = [
+  "Add, Urunk, hogy híveid igaz hittel és bűnbánó lélekkel járják azt az utat, amelyre Keresztelő Szent János is buzdította a népet!",
   "Támassz buzgó és bátor igehirdetőket, hogy szavuk nyomán a nemzetek felismerjék Jézusban az Isten Bárányát, aki elveszi a világ bűneit!",
   "Ne engedd, hogy széltől lengetett nádszál módjára eltérjünk az igazságtól, vagy a kényelmes élet kedvéért elhanyagoljuk önmagunk fegyelmezését!",
   "Tégy minket alázatossá, hogy ne a magunk dicsőségét hajhásszuk, hanem Krisztusról, az Isten Fiáról tegyünk tanúságot a világban!",
@@ -264,9 +267,10 @@ conclusion = "Urunk, mentsd meg ifjúságunkat a bűn káprázatától és a sze
 number = 23
 title = "ÁRPÁD-HÁZI SZENT ERZSÉBETRŐL (november 19.)"
 seen = "2026-11-19"
-intro = "Testvéreim! Kérjük Istent, hogy Árpád-házi Szent Erzsébet érdemeiért hallgassa meg könyörgésünket! l. Hogy az Egyház mindig és mindenütt hirdesse és gyakorolja Szent Erzsébet önfeláldozó emberszeretetét!"
+intro = "Testvéreim! Kérjük Istent, hogy Árpád-házi Szent Erzsébet érdemeiért hallgassa meg könyörgésünket!"
 response = "Kérünk téged, hallgass meg minket!"
 petitions = [
+  "Hogy az Egyház mindig és mindenütt hirdesse és gyakorolja Szent Erzsébet önfeláldozó emberszeretetét!",
   "Hogy hívő néped irántad való szeretete embertársainak segítésében is megmutatkozzék!",
   "Hogy egyházközségeink Szent Erzsébet példája nyomán gondoskodjanak szegényeikről és betegeikről, az öregekről és az elhagyatottakról!",
   "Hogy a keresztény családanyák és az özvegyek az istenfélelemben és a jótékonyságban lássák igazi ékességüket!",
@@ -394,7 +398,7 @@ petitions = [
   "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
   { note = "Ha a szentmisét elhunytért mutatják be:", text = "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!" },
 ]
-conclusion = "Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által."
+conclusion = "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké."
 
 [egyhaztanitok]
 number = 33
@@ -410,7 +414,7 @@ petitions = [
   "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
   { note = "Ha a szentmisét elhunytért mutatják be:", text = "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!" },
 ]
-conclusion = "Urunk, te kedveled a szüzességet, de megszenteled a hitvesek szeretetét is. Teljesítsd kéréseinket, és adj Egyházadnak hívásodat követő szüzeket és törvényed szerint élő házastársakat! Aki élsz és uralkodol mindörökkön örökké."
+conclusion = "Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által."
 
 [hithirdetok]
 number = 34
