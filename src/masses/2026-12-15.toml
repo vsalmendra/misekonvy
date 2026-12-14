@@ -1,0 +1,184 @@
+# Recipe: src/masses/2026-12-15.md
+date = "2026-12-15"
+title = "Boldog Brenner János áldozópap és vértanú"
+day = "3. adventi hét kedd · szabadon választható emléknap"
+rank = "piros színben"
+gloria = false
+creed = false
+eucharistic_prayer = 2
+prefaces = ["vertanuk", "advent-1"]
+mass_type = "Vértanúk közös miséje: egy vértanú (B. 1) · saját könyörgéssel"
+names = [["Szent N.", "Boldog János"]]
+la_names = [["beátum N.", "beátum Ioánnem"], ["sanctus N.", "beátus Ioánnes"], ["tui N.", "tui Ioánnis"], ["mártyris N.", "mártyris Ioánnis"], ["sancti N.", "beáti Ioánnis"]]
+
+# New missal (Római Misekönyv, 3rd ed. 2021), December 15, p. 762: "Boldog Brenner János áldozópap és vértanú —
+# Vértanúk miséi: egy vértanú, 794. o., vagy Lelkipásztorok miséi: egy lelkipásztor, 812. o." + own collect (the
+# user's photo of the page, 2026-12-14). Only the collect is proper; the rest is the martyr's common (B. 1), with both
+# "Vagy"s offered. The collect is not in the Missale Romanum 2002 (a blessed of 2018): `hu_only`.
+[[entrance]]
+ref = "@vertanuk/egy-vertanu-1"
+[[entrance]]
+ref = "@vertanuk/egy-vertanu-1:entrance_b"
+
+[[collect]]
+label = "Saját"
+hu_only = true
+source = "Római Misekönyv, 3. kiadás (2021), december 15., 762. o. (a felhasználó fényképe)"
+text = '''
+Urunk, Istenünk,
+aki Boldog János áldozópap szívét
+szereteted tüzével olyannyira lángra gyújtottad,
+hogy vére árán is megvédje Krisztus szent Testét,
+add, hogy példájára mi is
+teljesen odaszenteljük magunkat Isten szolgálatára
+az emberek üdvösségéért.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+
+[[collect]]
+label = "Közös"
+ref = "@vertanuk/egy-vertanu-1"
+
+[[offertory]]
+ref = "@vertanuk/egy-vertanu-1"
+[[offertory]]
+ref = "@vertanuk/egy-vertanu-1:offertory_b"
+
+[[communion]]
+ref = "@vertanuk/egy-vertanu-1"
+[[communion]]
+ref = "@vertanuk/egy-vertanu-1:communion_b"
+
+postcommunion = "@vertanuk/egy-vertanu-1"
+
+# Readings: ferial, 3. adventi hét kedd (src/cycle/advent-3-2.json). Latin: Missale Romanum cum lectionibus 1977,
+# vol. I, Feria tertia (hebdomada III Adventus), pp. 237-239 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Szofoniás próféta könyvéből"
+summary = "Isten megígéri a Megváltót, mint a szegények Szabadítóját és Üdvözítőjét. – De jaj a nagyhangú kevélyeknek!"
+cite = "Szof 3,1-2.9-13"
+la_sub = "Lectio libri Sophoniae prophetae"
+text = '''
+Prófétája által feddően szól az Úr: Jaj a lázadó és tisztátalan városnak, a hatalmaskodónak! Nem hallgatott a szóra, nem fogadta el a figyelmeztetést. Nem bízott az Úrban, Istenéhez nem közeledett! Igen, akkor majd tiszta ajkat adok a népeknek, hogy mindannyian segítségül hívhassák az Úr nevét, és egy szívvel szolgáljanak neki. Etiópia folyóin túlról is hoznak majd nekem áldozatot az én híveim, a szétszóratás fiai. Azon a napon nem kell majd szégyenkezned a tetteid miatt, amelyeket ellenem elkövettél. Mert akkor majd eltávolítom körödből azokat, akik gőgösek és hivalkodnak. Nem fogsz többé kérkedni szent hegyemen. Nem hagyok meg belőled mást, csak egy szerény kis népet, amely az Úr nevében reménykedik: Izrael maradékát. Nem művelnek többé gonoszságot, nem beszélnek hazugságot, és nem ejtenek álnok szavakat. Legelnek, delelnek, és senki sem háborgatja őket.
+'''
+la = '''
+Haec dicit Dominus: «Vae provocatrix et redempta civitas, columba! Non audivit vocem et non suscepit disciplinam, in Domino non est confisa, ad Deum suum non appropinquavit.
+
+Tunc reddam populis labium electum, ut invocent omnes in nomine Domini et serviant ei humero uno. Ultra flumina Aethiopiae inde supplices mei; filii dispersorum meorum deferent munus mihi.
+
+In die illa, non confunderis super cunctis adinventionibus tuis, quibus praevaricata es in me; quia tunc auferam de medio tui magniloquos superbiae tuae, et non adicies exaltari amplius in monte sancto meo. Et derelinquam in medio tui populum pauperem et egenum, et sperabunt in nomine Domini.
+
+Reliquiae Israel non facient iniquitatem nec loquentur mendacium, et non invenietur in ore eorum lingua dolosa, quoniam ipsi pascentur et accubabunt, et non erit qui exterreat».
+'''
+
+[psalm]
+cite = "Zsolt 33,2-3.6-7.17-18.19 és 23"
+response = "A szegény az Úrhoz kiáltott, és az Úr meghallgatta őt."
+la_response = "Pauper clamavit, et Dominus exaudivit eum."
+verses = [
+'''
+Minden időben áldom az Urat,
+dicséretét szüntelenül zengi ajkam.
+Lelkem az Úrban dicsekszik,
+hallják meg ezt a szelídek és örvendezzenek.
+''',
+'''
+Megvilágosultok, ha az Úrra néztek,
+és arcotokat nem éri szégyen.
+Az Úr meghallgatta a szegényt, aki hozzá kiáltott,
+és minden szorongatásból kiszabadította.
+''',
+'''
+Közel van az Úr azokhoz, akik töredelmes szívűek,
+szabadulást hoz a megtört lelkeknek.
+Az Úr megváltja szolgáinak lelkét,
+és nem bűnhődnek, akik őbenne bíznak,
+''']
+la_verses = [
+'''
+Benedicam Dominum in omni tempore,
+semper laus eius in ore meo.
+In Domino gloriabitur anima mea,
+audiant mansueti et laetentur.
+''',
+'''
+Respicite ad eum, et illuminamini,
+et facies vestrae non confundentur.
+Iste pauper clamavit, et Dominus exaudivit eum,
+et de omnibus tribulationibus eius salvavit eum.
+''',
+'''
+Iuxta est Dominus iis qui contrito sunt corde,
+et confractos spiritu salvabit.
+Redimet Dominus animas servorum suorum,
+et non punientur omnes qui sperant in eo.
+''']
+
+[alleluia]
+cite = ""
+text = "Jöjj, és ne késlekedjél, Urunk, oldozd fel néped bűneit."
+la = "Veni, Domine, et noli tardare; relaxa facinora plebis tuae."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "Ne szavakkal, hanem tettekkel szeressük az Istent!"
+cite = "Mt 21,28-32"
+text = '''
+Abban az időben Jézus ezt mondta a főpapoknak és a nép véneinek: „Erről mi a véleményetek? Egy embernek két fia volt. Odament az egyikhez, és így szólt hozzá: »Fiam, menj ki ma, és dolgozz a szőlőben!« A fiú azt válaszolta: »Nincs kedvem!«, de később megbánta, és mégis kiment. Odament a másikhoz, és annak is szólt. Az így válaszolt: »Szívesen, uram!« menni azonban nem ment. Kettőjük közül melyikük teljesítette az apa akaratát?”
+
+Azt felelték: „Az első.”
+
+Erre Jézus így szólt hozzájuk: „Bizony mondom nektek: A vámosok és utcanők megelőznek titeket Isten országában. Mert eljött hozzátok János az igazságosság útján járva, és ti nem hittetek neki, a vámosok és utcanők viszont hittek neki. De ti, akik mindezt láttátok, még ezután sem tértetek jobb belátásra, hogy higgyetek neki!”
+'''
+la = '''
+In illo tempore: Dixit Iesus principibus sacerdotum et senioribus populi: «Quid vobis videtur? Homo quidam habebat duos filios. Et accedens ad primum dixit: "Fili, vade hodie, operare in vinea". Ille autem respondens ait: "Nolo"; postea autem paenitentia motus abiit. Accedens autem ad alterum, dixit similiter. At ille respondens ait: "Eo, domine", et non ivit. Quis ex duobus fecit voluntatem patris?»
+
+Dicunt: «Primus».
+
+Dicit illis Iesus: «Amen dico vobis: Publicani et meretrices praecedunt vos in Regnum Dei. Venit enim ad vos Ioannes in via iustitiae, et non credidistis ei; publicani autem et meretrices crediderunt ei; vos autem videntes nec paenitentiam habuistis postea ut crederetis ei».
+'''
+
+# Prayer of the faithful: the day's weekday set "Advent köznapjaira III." first, the other three Advent sets, then the martyrs' set (the
+# saint is a martyr) and the pastors' set (a priest; the book also allows the pastors' common). Dots.
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
+
+[[faithful]]
+label = "Vértanúk"
+ref = "@faithful/vertanuk"
+
+[[faithful]]
+label = "Lelkipásztorok"
+ref = "@faithful/papak-lelkipasztorok"
+petitions = [
+  "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+  "Aki nyájadat Péterre és utódaira bíztad, add, hogy Leó pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+  "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+  "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+  "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+  { note = "Ha a szentmisét elhunytért mutatják be:", text = "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!" },
+]
