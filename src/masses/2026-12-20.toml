@@ -1,0 +1,229 @@
+# Recipe: src/masses/2026-12-20.md
+date = "2026-12-20"
+title = "Advent 4. vasárnapja"
+day = "Advent 4. vasárnapja · B év"
+rank = "lila színben"
+gloria = false
+creed = true
+eucharistic_prayer = 2
+prefaces = ["advent-2"]
+mass_type = "A vasárnap saját miséje"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), Advent IV. vasárnapja, p. 125. Latin: Missale Romanum, editio typica
+# tertia (2002), Dominica IV Adventus (two-column page, read by column).
+[entrance]
+cite = "Iz 45,8"
+text = '''
+Harmatozzatok, egek a magasságból,
+és a felhők hullassák közénk az Igazat!
+Nyíljék meg a föld, és teremje az Üdvözítőt.
+'''
+la = '''
+Roráte, cæli, désuper, et nubes pluant iustum;
+aperiátur terra et gérminet Salvatórem.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), Advent IV. vasárnapja, 125. o.; latin: Missale Romanum, editio typica tertia (2002), Dominica IV Adventus"
+text = '''
+Kérünk téged, Úristen,
+öntsd lelkünkbe szent kegyelmedet,
+hogy akik az angyali üzenet által
+szent Fiadnak, Jézus Krisztusnak
+megtestesülését megismertük,
+az ő kínszenvedése és keresztje által
+a feltámadás dicsőségébe vitessünk.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Grátiam tuam, quǽsumus, Dómine,
+méntibus nostris infúnde,
+ut qui, Angelo nuntiánte,
+Christi Fílii tui incarnatiónem cognóvimus,
+per passiónem eius et crucem
+ad resurrectiónis glóriam perducámur.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Kérünk, Urunk, hogy ugyanaz a Szentlélek,
+aki a Boldogságos Szűz Mária méhét
+eltöltötte égi erejével,
+szentelje meg oltárodra helyezett áldozati adományainkat.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Altári tuo, Dómine, superpósita múnera
+Spíritus ille sanctíficet,
+qui beátæ Maríæ víscera sua virtúte replévit.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Iz 7,14"
+text = '''
+Íme, a Szűz méhében fogan és fiút szül,
+Emmánuelnek fogja hívni.
+'''
+la = '''
+Ecce Virgo concípiet, et páriet fílium;
+et vocábitur nomen eius Emmánuel.
+'''
+
+[postcommunion]
+text = '''
+Magunkhoz véve megváltásunk zálogát,
+kérünk, mindenható Istenünk, add,
+hogy minél inkább közeledik az ünnep üdvöt hozó napja,
+annál nagyobb odaadással készüljünk
+Fiad születése misztériumának méltó ünneplésére.
+Aki él és uralkodik mindörökkön örökké.
+'''
+la = '''
+Sumpto pígnore redemptiónis ætérnæ,
+quǽsumus, omnípotens Deus,
+ut quanto magis dies salutíferæ festivitátis accédit,
+tanto devótius proficiámus
+ad Fílii tui digne nativitátis mystérium celebrándum.
+Qui vivit et regnat in sǽcula sæculórum.
+'''
+
+# Readings, B year (src/cycle/advent-4-vas-B.json). Latin: Missale Romanum cum lectionibus 1977, vol. I, Dominica IV
+# Adventus anno B, pp. 253-255 (OCR corrected by hand; Vulgate numbering). Typos of the cycle text fixed here
+# ("az. Úr", "olyat; mint", "juhok, mellől").
+[reading1]
+label = "Olvasmány"
+sub = "Sámuel, második könyvéből"
+summary = "Dávid királysága a családjából származó Messiás révén szilárdan áll mindörökké."
+cite = "2Sám 7,1-5.8b-12.14a.16"
+la_sub = "Lectio libri secundi Samuelis"
+text = '''
+Amikor Dávid király már a házában lakott, és az Úr nyugalmat adott neki körös-körül minden ellenségétől, a király így szólt Nátán prófétához: „Nézd, magam cédrusfából készült házban lakom, az Úr ládája meg, sátorban lakik.” Erre Nátán ezt mondta a királynak: „Tedd meg mindazt, amit szándékozol, mert veled van az Úr.”
+
+Még azon az éjszakán történt, hogy az Úr szózatot intézett Nátánhoz: „Menj és mondd meg szolgámnak, Dávidnak: »Ezt mondja az Úr: Te akarsz nekem házat építeni lakóhelyül? Elhoztalak a legelőről, a juhok mellől, hogy népem, Izrael fejedelme légy. Veled voltam minden vállalkozásodban, és minden ellenségedet megsemmisítettem előtted. Nagy nevet szereztem neked, olyat, mint a föld nagyjaié. Népemnek, Izraelnek is meghatároztam egy helyet, és oda telepítettem. Ezen a helyen lakik majd, és nem fogják többé háborgatni. A gonoszok sem szorongatják, mint kezdetben, attól a naptól fogva, hogy bírákat rendeltem népem, Izrael fölé. Azért megszabadítalak minden ellenségedtől. Azt is közli veled az Úr, hogy fölépíti (uralkodó)-házadat. Ha aztán napjaid betelnek és megtérsz atyáidhoz, fölemelem magvadból származó utódodat, és megszilárdítom királyságát. Az ő atyja leszek, ő meg a fiam lesz. Házad és királyságod örökre fennmarad színem előtt, és trónod mindörökké szilárd marad.«”
+'''
+la = '''
+Factum est cum sedisset David rex in domo sua, et Dominus dedisset ei requiem undique ab universis inimicis suis, dixit ad Nathan prophetam: «Videsne quod ego habitem in domo cedrina, et arca Dei posita sit in medio pellium». Dixitque Nathan ad regem: «Omne quod est in corde tuo, vade, fac, quia Dominus tecum est».
+
+Factum est autem in illa nocte, et ecce sermo Domini ad Nathan dicens: «Vade et loquere ad servum meum David: "Haec dicit Dominus: Numquid tu aedificabis mihi domum ad habitandum? Ego tuli te de pascuis sequentem greges, ut esses dux super populum meum Israel, et fui tecum in omnibus ubicumque ambulasti, et interfeci universos inimicos tuos a facie tua; fecique tibi nomen grande iuxta nomen magnorum qui sunt in terra. Et ponam locum populo meo Israel, et plantabo eum, et habitabit sub eo, et non turbabitur amplius; nec addent filii iniquitatis ut affligant eum sicut prius, ex die qua constitui iudices super populum meum Israel. Et requiem dabo tibi ab omnibus inimicis tuis, praedicitque tibi Dominus quod domum faciat tibi Dominus. Cumque completi fuerint dies tui et dormieris cum patribus tuis, suscitabo semen tuum post te quod egredietur de utero tuo; et firmabo regnum eius. Ego ero ei in patrem, et ipse erit mihi in filium. Et fidelis erit domus tua et regnum tuum usque in aeternum ante faciem tuam, et thronus tuus erit firmus iugiter"».
+'''
+
+[psalm]
+cite = "Zsolt 88,2-3.4-5.27.29"
+response = "Hadd énekeljem örökké Urunknak irgalmas jóságát!"
+la_response = "Misericordias tuas, Domine, in aeternum cantabo."
+verses = [
+'''
+Az Úr irgalmáról énekelek örökkön-örökké,
+hűségedet nemzedékről nemzedékre hirdeti ajkam.
+Így szóltál: † „Irgalmam szilárdan áll mindörökké.”
+Valóban, a te hűséged erős, miként a mennybolt.
+''',
+'''
+„Választottammal szövetséget kötöttem,
+megesküdtem szolgámnak, Dávidnak.
+Megerősítem ivadékodat örökre,
+és megszilárdítom trónodat nemzedékről nemzedékre.”
+''',
+'''
+„Így szólít engem: »Atyám vagy nékem,
+Istenem és üdvöm sziklája.«
+Irgalmam iránta örökké megmarad,
+szövetségem hűsége nem szűnik meg.”
+''']
+la_verses = [
+'''
+Misericordias Domini in aeternum cantabo,
+in generationem et generationem annuntiabo veritatem tuam in ore meo.
+Quoniam dixisti: «In aeternum misericordia aedificabitur»,
+in caelis firmabitur veritas tua.
+''',
+'''
+«Disposui testamentum electo meo,
+iuravi David servo meo:
+Usque in aeternum confirmabo semen tuum,
+et aedificabo in generationem et generationem sedem tuam».
+''',
+'''
+Ipse invocabit me: Pater meus es tu,
+Deus meus et refugium salutis meae.
+In aeternum servabo illi misericordiam meam,
+et testamentum meum fidele ipsi.
+''']
+
+[reading2]
+label = "Szentlecke"
+sub = "Szent Pál apostolnak a rómaiakhoz írt leveléből"
+summary = "Kinyilvánult a titok, amelyre ősidők óta csend borult."
+cite = "Róm 16,25-27"
+la_sub = "Lectio Epistolae beati Pauli apostoli ad Romanos"
+text = '''
+Testvéreim!
+
+Istennek hatalmában áll megerősíteni benneteket evangéliumomban, a Jézus Krisztusról szóló tanításban, annak a titoknak kinyilvánításában, amelyre ősidők óta csend borult, de amelyet most az örök Isten parancsára a próféták írásai kinyilatkoztattak, és minden nemzet előtt ismertté tettek, hogy így a hit befogadására eljussanak. Neki, az egyedül bölcs Istennek legyen dicsőség Jézus Krisztus által örökkön-örökké! Ámen.
+'''
+la = '''
+Fratres:
+
+Ei qui potens est vos confirmare iuxta Evangelium meum et praedicationem Iesu Christi secundum revelationem mysterii temporibus aeternis taciti, manifestati autem nunc, et per Scripturas Prophetarum secundum praeceptum aeterni Dei ad oboeditionem fidei in cunctis gentibus patefacti, soli sapienti Deo per Iesum Christum, cui gloria in saecula. Amen.
+'''
+
+[alleluia]
+cite = "Lk 1,38"
+text = "Íme, az Úrnak szolgálóleánya: legyen nekem a te igéd szerint!"
+la = "Ecce ancilla Domini: fiat mihi secundum verbum tuum."
+
+[gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "Üdvöz légy, kegyelemmel teljes! Az Úr veled van."
+cite = "Lk 1,26-38"
+text = '''
+Abban az időben: Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt.
+
+Az angyal belépett hozzá, és így szólt: „Üdvözlégy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!”
+
+Ennek hallatára Mária zavarba jött és gondolkodóba esett, hogy miféle köszöntés ez.
+
+Az angyal azonban folytatta: „Ne félj, Mária! Hisz kegyelmet találtál Istennél! Mert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! Nagy lesz ő: a Magasságbeli Fiának fogják hívni. Az Úristen neki adja atyjának, Dávidnak trónját. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!”
+
+Mária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?”
+
+Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”
+
+Erre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!”
+
+Ezután az angyal eltávozott.
+'''
+la = '''
+In illo tempore: Missus est angelus Gabriel a Deo in civitatem Galilaeae, cui nomen Nazareth, ad virginem desponsatam viro cui nomen erat Ioseph de domo David, et nomen virginis Maria.
+
+Et ingressus ad eam dixit: «Ave, gratia plena, Dominus tecum».
+
+Ipsa autem turbata est in sermone eius et cogitabat qualis esset ista salutatio.
+
+Et ait Angelus ei: «Ne timeas, Maria, invenisti enim gratiam apud Deum: et ecce concipies in utero et paries filium, et vocabis nomen eius Iesum. Hic erit magnus et Filius Altissimi vocabitur, et dabit illi Dominus Deus sedem David patris eius, et regnabit super domum Iacob in aeternum, et Regni eius non erit finis».
+
+Dixit autem Maria ad Angelum: «Quomodo fiet istud, quoniam virum non cognosco?»
+
+Et respondens Angelus dixit ei: «Spiritus Sanctus superveniet in te, et virtus Altissimi obumbrabit tibi: ideoque et quod nascetur Sanctum vocabitur, Filius Dei. Et ecce Elisabeth cognata tua et ipsa concepit filium in senecta sua, et hic mensis est sextus illi quae vocatur sterilis: quia non erit impossibile apud Deum omne verbum».
+
+Dixit autem Maria: «Ecce ancilla Domini, fiat mihi secundum verbum tuum».
+
+Et discessit ab illa angelus.
+'''
+
+# Prayer of the faithful: igenaptár's Advent 4. vasárnapja set (library `advent-4-vas`; identical to the set of
+# Advent 2023, also year B), then the Marian set (the Sunday's Gospel is the Annunciation; standing rule).
+[[faithful]]
+label = "Advent 4. vasárnapja"
+ref = "@faithful/advent-4-vas"
+
+[[faithful]]
+label = "Szűz Mária"
+ref = "@faithful/szuz-maria"
