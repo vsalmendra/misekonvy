@@ -1,0 +1,275 @@
+# Recipe: src/masses/2026-12-21.md
+date = "2026-12-21"
+title = "Advent köznapja · december 21."
+day = "4. adventi hét hétfője · december 21."
+rank = "lila színben"
+gloria = false
+creed = false
+eucharistic_prayer = 2
+prefaces = ["advent-2"]
+mass_type = "Adventi köznap (december 17-24., Római Misekönyv, december 21.)"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), Advent köznapjai december 17-től 24-ig, December 21., pp. 129-130.
+# Latin: Missale Romanum, editio typica tertia (2002), Die 21 decembris; checked against the 1977 Missale cum
+# lectionibus vol. I, pp. 271-274. (The memorial of Szent Kaníziusz Péter would be only a commemoration on this day.)
+[entrance]
+cite = "Vö. Iz 7,14; 8,10"
+text = '''
+Már jön is Urunk, Királyunk,
+és Emmánuelnek fogják hívni,
+mert velünk az Isten.
+'''
+la = '''
+Modo véniet Dominátor Dóminus,
+et vocábitur nomen eius Emmánuel,
+quia nobíscum Deus.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 21., 129. o.; latin: Missale Romanum, editio typica tertia (2002), Die 21 decembris"
+text = '''
+Kérünk, Urunk, hallgasd meg kegyesen
+néped imáját, hogy akik Egyszülötted
+emberi testünkben való eljövetelén örvendeznek,
+elnyerjék az örök élet jutalmát,
+amikor dicsőségében újra eljön.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Preces pópuli tui, quǽsumus, Dómine, cleménter exáudi,
+ut, qui de Unigéniti tui in nostra carne advéntu lætántur,
+cum vénerit in sua maiestáte,
+ætérnæ vitæ prǽmium consequántur.
+Per Dóminum nostrum Iesum Christum, Filium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Urunk, fogadd tetszéssel
+Egyházad áldozati adományait,
+amelyeket jóvoltodból hozunk színed elé.
+Kérünk, változtasd át üdvösségünk misztériumává.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Ecclésiæ tuæ, Dómine, múnera placátus assúme,
+quæ et misericors offeránda tribuísti,
+et in nostræ salútis poténter éfficis transíre mystérium.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Lk 1,45"
+text = '''
+Boldog vagy, aki hitted,
+hogy beteljesedik, amit az Úr mondott neked.
+'''
+la = '''
+Beáta, quæ credidísti,
+quóniam perficiéntur ea quæ dicta sunt tibi a Dómino.
+'''
+
+[postcommunion]
+text = '''
+Urunk, az isteni misztériumokban való részesedés
+legyen népednek állandó védelmére,
+hogy fölségednek teljesen alávetve magát,
+teste-lelke bőségesen megkapja
+üdvözítő kegyelmedet.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Sit plebi tuæ, Dómine, continuáta defénsio
+divíni participátio mystérii,
+ut, maiestáti tuæ plena devotióne subiécta,
+salvatiónem méntis et córporis affluénter accípiat.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: ferial of 21 December (src/cycle/dec-21.json = igenaptár 2026-12-21): the Song of Songs or, "tetszés szerint",
+# Zephaniah. Latin: Missale Romanum cum lectionibus 1977, vol. I, Die 21 decembris, pp. 272-274 (OCR corrected by hand;
+# Vulgate numbering).
+[[readings]]
+label = "Énekek éneke"
+
+[readings.reading1]
+label = "Olvasmány"
+sub = "az Énekek Éneke könyvéből"
+summary = "A vőlegény közeledésén érzett menyasszonyi örömöt az Egyház önmagára vonatkoztatja; mert Krisztusra vár."
+cite = "Én 2,8-14"
+la_sub = "Lectio Cantici Canticorum"
+text = '''
+(Így szól az Egyház, mint Krisztus menyasszonya:) A kedvesem, íme, itt jön! Ugrál a hegyeken át és szökell a dombokon át! Olyan a kedvesem, mint a gazella, a fiatal szarvashoz hasonló. Nézzétek, már itt áll házunk falánál, benéz az ablakon, nézelődik a rácson át. Aztán így szól hozzám a kedvesem: Kelj föl, barátnőm, jöjj, galambom, szépségem! Nézd, elmúlt a tél, elállt az eső, elvonult. A föld színén immár virágok nyílnak, itt van a szőlőmetszés ideje, és gerlice hangja hallatszik földünkön. Már színesedik az első fügetermés, hajtanak a szőlők és jó illatot árasztanak. Kelj föl, kedvesem, gyere szépségem! Sziklák hasadékában fészkelő galambom, rejtekhelyeden, a szirtek szegélyezte ösvényen mutasd meg arcodat, hadd halljam hangodat, mert szépen cseng a hangod, és bájos az arcod.
+'''
+la = '''
+Vox dilecti mei: ecce iste venit saliens in montibus, transiliens colles. Similis est dilectus meus capreae hinnuloque cervorum. En ipse stat post parietem nostrum, respiciens per fenestras, prospiciens per cancellos. En dilectus meus loquitur mihi: «Surge, propera, amica mea, columba mea, formosa mea. Iam enim hiems transiit, imber abiit et recessit. Flores apparuerunt in terra nostra, tempus putationis advenit; vox turturis audita est in terra nostra; ficus protulit grossos suos, vineae florentes dederunt odorem suum. Surge, amica mea, speciosa mea, et veni, columba mea, in foraminibus petrae, in caverna maceriae. Ostende mihi faciem tuam, sonet vox tua in auribus meis; vox enim tua dulcis, et facies tua decora».
+'''
+
+[readings.psalm]
+cite = "Zsolt 32,2-3.11-12.20-21"
+response = "Örvendezzetek, igazak, az Úrban! Új éneket zengjetek néki!"
+la_response = "Exsultate, iusti, in Domino; cantate ei canticum novum."
+verses = [
+'''
+Dicsérjétek az Urat citerával,
+tízhúrú hárfán zengjetek néki.
+Énekeljetek néki új éneket,
+zengjetek zsoltárt ujjongó szóval.
+''',
+'''
+Az Úr szándéka megmarad örökre,
+szívének gondolata nemzedékről nemzedékre.
+Boldog az a nemzet, amelynek az Úr az Istene,
+a nép, amelyet örökségül választott magának.
+''',
+'''
+Az Úrra hagyatkozik lelkünk,
+mert ő a mi segítségünk és ő a mi oltalmunk.
+Benne örvend a szívünk,
+az ő szent nevében reménykedünk.
+''']
+la_verses = [
+'''
+Confitemini Domino in cithara,
+in psalterio decem chordarum psallite illi.
+Cantate ei canticum novum,
+bene psallite ei in vociferatione.
+''',
+'''
+Consilium autem Domini in aeternum manet,
+cogitationes cordis eius in generatione et generationem.
+Beata gens, cui Dominus est Deus,
+populus, quem elegit in hereditatem sibi.
+''',
+'''
+Anima nostra sustinet Dominum,
+quoniam adiutor et protector noster est;
+quia in eo laetabitur cor nostrum,
+et in nomine sancto eius speravimus.
+''']
+
+[readings.alleluia]
+cite = ""
+text = "Velünk lakó Isten, királyunk, aki törvényt alkotsz nékünk! Jöjj, Urunk, Istenünk, ments meg minket!"
+la = "Emmanuel, rex et legifer noster: veni ad salvandum nos, Domine Deus noster."
+
+[readings.gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "Szűz Mária meglátogatja idős rokonát, Erzsébetet."
+cite = "Lk 1,39-45"
+text = '''
+Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet. Hangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat! Boldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!”
+'''
+la = '''
+In diebus illis: Exsurgens Maria abiit in montana cum festinatione in civitatem Iudae, et intravit in domum Zachariae et salutavit Elisabeth. Et factum est, ut audivit salutationem Mariae Elisabeth, exsultavit infans in utero eius, et repleta est Spiritu Sancto Elisabeth, et exclamavit voce magna, et dixit: «Benedicta tu inter mulieres, et benedictus fructus ventris tui. Et unde hoc mihi ut veniat mater Domini mei ad me? Ecce enim, ut facta est vox salutationis tuae in auribus meis, exsultavit in gaudio infans in utero meo. Et beata quae credidit, quoniam perficientur ea quae dicta sunt ei a Domino».
+'''
+
+[[readings]]
+label = "Szofoniás"
+
+[readings.reading1]
+label = "Olvasmány"
+sub = "Szofoniás próféta könyvéből"
+summary = "Veled van az Úr, a te Istened!"
+cite = "Szof 3,14-18a"
+la_sub = "Lectio libri Sophoniae prophetae"
+text = '''
+Dalolj, Sion leánya, zengj éneket, Izrael! Örülj és ujjongj egész szívedből, Jeruzsálem leánya. Elvette az Úr ítéletedet, elűzte ellenségedet; Izrael királya, az Úr közöttetek van, ne félj többé semmi rossztól! Azon a napon így szólnak majd Jeruzsálemben: „Ne félj, Sion! Ne lankadjon kezed!” Veled van az Úr, a te Istened, az erős szabadító! Örül majd neked nagy örömmel, újjáéleszt szeretetével; örül majd neked ujjongó örömmel, úgy mintha ünnepet ülne.
+'''
+la = '''
+Lauda, filia Sion! iubila, Israel! laetare et exsulta in omni corde, filia Ierusalem! Abstulit Dominus iudicium tuum, avertit inimicos tuos; rex Israel Dominus in medio tui, non timebis malum ultra. In die illa, dicetur Ierusalem: «Noli timere, Sion; non dissolvantur manus tuae. Dominus Deus tuus in medio tui fortis, ipse salvabit; gaudebit super te in laetitia, silebit in dilectione sua, exsultabit super te in laude».
+'''
+
+[readings.psalm]
+cite = "Zsolt 32,2-3.11-12.20-21"
+response = "Örvendezzetek, igazak, az Úrban! Új éneket zengjetek néki!"
+la_response = "Exsultate, iusti, in Domino; cantate ei canticum novum."
+verses = [
+'''
+Dicsérjétek az Urat citerával,
+tízhúrú hárfán zengjetek néki.
+Énekeljetek néki új éneket,
+zengjetek zsoltárt ujjongó szóval.
+''',
+'''
+Az Úr szándéka megmarad örökre,
+szívének gondolata nemzedékről nemzedékre.
+Boldog az a nemzet, amelynek az Úr az Istene,
+a nép, amelyet örökségül választott magának.
+''',
+'''
+Az Úrra hagyatkozik lelkünk,
+mert ő a mi segítségünk és ő a mi oltalmunk.
+Benne örvend a szívünk,
+az ő szent nevében reménykedünk.
+''']
+la_verses = [
+'''
+Confitemini Domino in cithara,
+in psalterio decem chordarum psallite illi.
+Cantate ei canticum novum,
+bene psallite ei in vociferatione.
+''',
+'''
+Consilium autem Domini in aeternum manet,
+cogitationes cordis eius in generatione et generationem.
+Beata gens, cui Dominus est Deus,
+populus, quem elegit in hereditatem sibi.
+''',
+'''
+Anima nostra sustinet Dominum,
+quoniam adiutor et protector noster est;
+quia in eo laetabitur cor nostrum,
+et in nomine sancto eius speravimus.
+''']
+
+[readings.alleluia]
+cite = ""
+text = "Velünk lakó Isten, királyunk, aki törvényt alkotsz nékünk! Jöjj, Urunk, Istenünk, ments meg minket!"
+la = "Emmanuel, rex et legifer noster: veni ad salvandum nos, Domine Deus noster."
+
+[readings.gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "Szűz Mária meglátogatja idős rokonát, Erzsébetet."
+cite = "Lk 1,39-45"
+text = '''
+Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet. Hangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat! Boldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!”
+'''
+la = '''
+In diebus illis: Exsurgens Maria abiit in montana cum festinatione in civitatem Iudae, et intravit in domum Zachariae et salutavit Elisabeth. Et factum est, ut audivit salutationem Mariae Elisabeth, exsultavit infans in utero eius, et repleta est Spiritu Sancto Elisabeth, et exclamavit voce magna, et dixit: «Benedicta tu inter mulieres, et benedictus fructus ventris tui. Et unde hoc mihi ut veniat mater Domini mei ad me? Ecce enim, ut facta est vox salutationis tuae in auribus meis, exsultavit in gaudio infans in utero meo. Et beata quae credidit, quoniam perficientur ea quae dicta sunt ei a Domino».
+'''
+
+# Prayer of the faithful: the day's weekday set "Advent köznapjaira IV." first (the planner), then I-III and the Marian set
+# (the Gospel is the Visitation).
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
+
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Szűz Mária"
+ref = "@faithful/szuz-maria"
