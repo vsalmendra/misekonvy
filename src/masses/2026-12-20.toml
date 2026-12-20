@@ -5,7 +5,7 @@ day = "Advent 4. vasárnapja · B év"
 rank = "lila színben"
 gloria = false
 creed = true
-eucharistic_prayer = 2
+eucharistic_prayer = 3
 prefaces = ["advent-2"]
 mass_type = "A vasárnap saját miséje"
 
