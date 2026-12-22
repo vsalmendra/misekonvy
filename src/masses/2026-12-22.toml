@@ -1,0 +1,216 @@
+# Recipe: src/masses/2026-12-22.md
+date = "2026-12-22"
+title = "Advent köznapja · december 22."
+day = "4. adventi hét keddje · december 22."
+rank = "lila színben"
+gloria = false
+creed = false
+eucharistic_prayer = 1
+prefaces = ["advent-2"]
+mass_type = "Adventi köznap (december 17-24., Római Misekönyv, december 22.)"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), Advent köznapjai december 17-től 24-ig, December 22., pp. 130-131.
+# Latin: Missale Romanum, editio typica tertia (2002), Die 22 decembris (two-column page, read by column);
+# checked against the 1977 Missale cum lectionibus vol. I, pp. 275-277.
+[entrance]
+cite = "Zsolt 23,7"
+text = '''
+Emeljétek föl fejeteket, kapuk,
+táruljatok fel, örök kapuk:
+a dicsőség Királya bevonul.
+'''
+la = '''
+Attóllite, portæ, cápita vestra,
+et elevámini, portæ æternáles,
+et introíbit rex glóriæ.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 22., 130. o.; latin: Missale Romanum, editio typica tertia (2002), Die 22 decembris"
+text = '''
+Istenünk, amikor az ember bukásával
+halált érdemelt, te megszántad,
+és Egyszülötted eljövetelével akartad megváltani.
+Kérünk, add, hogy akik alázatos áhítattal vallják
+az ő megtestesülését,
+eljuthassanak a Megváltó társaságába.
+Aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Deus, qui, hóminem delápsum in mortem conspíciens,
+Unigéniti tui advéntum redímere voluísti,
+præsta, quǽsumus,
+ut qui húmili eius incarnatiónem devotióne faténtur,
+ipsíus étiam Redemptóris consórtia mereántur.
+Qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Urunk, kegyességedben bízva
+adományokkal sietünk szent oltárodhoz,
+hogy kegyelmed által megtisztulva,
+javunkra váljanak ezek a misztériumok,
+melyekkel neked szolgálunk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+In tua pietáte confidéntes, Dómine,
+cum munéribus ad altária veneránda concúrrimus,
+ut, tua purificánte nos grátia,
+iísdem quibus famulámur mystériis emundémur.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Lk 1,46.49"
+text = '''
+Magasztalja az én lelkem az Urat,
+mert nagyot tett velem a Hatalmas.
+'''
+la = '''
+Magníficat ánima mea Dóminum,
+quia fecit mihi magna qui potens est.
+'''
+
+[postcommunion]
+text = '''
+Erősítsen minket, Urunk, a magunkhoz vett szentség,
+hogy közelgő Üdvözítőnk elé
+méltó tettekkel járuljunk,
+és kiérdemelhessük az örök boldogság jutalmát.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Róboret nos, Dómine, tui sacraménti percéptio,
+ut veniénti Salvatóri mereámur
+cum dignis opéribus obviáre,
+et beatitúdinis prǽmia promeréri.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: ferial of 22 December (src/cycle/dec-22.json = igenaptár 2026-12-22). Latin: Missale Romanum cum
+# lectionibus 1977, vol. I, Die 22 decembris, pp. 275-277 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Sámuel első könyvéből"
+summary = "Hanna – Szűz Mária előképe – felviszi a gyermek Sámuelt az Úr házába, hogy a szokásos hálaáldozattal együtt bemutassa az Úrnak."
+cite = "1Sám 1,24-28"
+la_sub = "Lectio libri primi Samuelis"
+text = '''
+A bírák korában történt:
+
+Amikor Hanna elválasztotta a gyermek Sámuelt, felvitte magával a templomba, egy hároméves marhával, egy efa liszttel és egy tömlő borral egyetemben, és Silóban belépett az Úr templomába. A fiú még nagyon kicsi volt. Amikor a marhát feláldozták, a fiú anyja odament Élihez. Megszólította: „Engedd meg, uram! Amint igaz, hogy élsz, uram, az az asszony vagyok, aki itt álltam melletted és imádkoztam az Úrhoz. Ezért a fiúért imádkoztam. S lám az Úr teljesítette kérésemet, amellyel hozzá fordultam. Ezért én is átengedem (fiamat) az Úrnak, egész életére átengedem az Úrnak.” És ott leborultak az Úr előtt.
+'''
+la = '''
+In diebus illis:
+
+Adduxit Anna Samuelem secum, postquam ablactaverat, in vitulis tribus et tribus modiis farinae et amphora vini; et adduxit eum ad domum Domini in Silo. Puer autem erat adhuc infantulus. Et immolaverunt vitulum, et obtulerunt puerum Heli. Et ait Anna: «Obsecro, mi domine, vivit anima tua, domine; ego sum illa mulier, quae steti coram te, hic orans Dominum. Pro puero isto oravi, et dedit mihi Dominus petitionem meam quam postulavi eum. Idcirco et ego commodavi eum Domino cunctis diebus, quibus fuerit commodatus Domino». Et adoraverunt ibi Dominum.
+'''
+
+[psalm]
+cite = "1Sám 2,1.4-5.6-7.8abcd"
+response = "Szívem ujjong az Úrban, megváltó Istenemben."
+la_response = "Exsultavit cor meum in Domino salvatore meo."
+verses = [
+'''
+Szívem ujjong az Úrban,
+erővel tölt el Istenem.
+Ellenségeimmel bátran szembeszállok,
+mert örvendezem segítségeden.
+''',
+'''
+A hatalmasok íja eltörött,
+a gyengéket azonban erő övezi.
+Kenyérért szegődnek el, kik azelőtt bővelkedtek,
+jóllakhatnak, akik nélkülöztek.
+Anya lesz, kinek nem volt gyermeke,
+erőtlenné válik a nagycsaládú.
+''',
+'''
+Az Úr adja a halált és az életet,
+letaszít az alvilágra és felhoz onnan.
+Az Úr tesz szegénnyé és ő tesz gazdaggá,
+ő az, aki megaláz és felmagasztal.
+''',
+'''
+Fölemeli a porból a rászorulót,
+a sárból a szegényt fölsegíti.
+A fejedelmek sorába ülteti,
+a dicsőség trónusára.
+''']
+la_verses = [
+'''
+Exsultavit cor meum in Domino:
+et exaltatum est cornu meum in Deo meo:
+dilatatum est os meum super inimicos meos,
+quia laetata sum in salutari tuo.
+''',
+'''
+Arcus fortium superatus est,
+et infirmi accincti sunt robore.
+Repleti prius pro panibus se locaverunt,
+et famelici saturati sunt;
+donec sterilis peperit plurimos,
+et quae multos habebat filios infirmata est.
+''',
+'''
+Dominus mortificat et vivificat,
+deducit ad inferos et reducit;
+Dominus pauperem facit et ditat,
+humiliat et sublevat.
+''',
+'''
+Suscitat de pulvere egenum
+et de stercore elevat pauperem,
+ut sedeat cum principibus
+et solium gloriae teneat.
+''']
+
+[alleluia]
+cite = ""
+text = "Királya vagy a nemzeteknek és szegletköve az Egyháznak, Jöjj, mentsd meg az embert, akit a föld sarából alkottál!"
+la = "Rex gentium et lapis angularis Ecclesiae: veni, et salva hominem quem de limo formasti."
+
+[gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "A Szent Szűz énekkel ad hálát megváltósága kegyelmeiért."
+cite = "Lk 1,46-56"
+text = '''
+Erzsébet meglátogatása alkalmával Mária így magasztalta Istent: „Magasztalja lelkem az Urat, és szívem ujjong megváltó Istenemben! Mert tekintetre méltatta alázatos szolgálóleányát, lám, ezentúl boldognak hirdet engem minden nemzedék. Nagy dolgokat művelt velem a Hatalmas, szentséges az ő neve! Irgalma nemzedékről nemzedékre száll, mindazokra, akik félik őt. Nagyszerű dolgot tett karja ereje, széjjelszórta mind a gőgös szívűeket. Lesöpörte trónjukról a hatalmasokat, és felmagasztalta az alázatosakat. Az éhezőket elhalmozta minden jóval, de a gazdagokat elküldte Üres kézzel. Felkarolta gyermekét, Izraelt, megemlékezve irgalmasságáról, amint atyáinknak megígérte: Ábrahámnak és utódainak mindörökre!” Mária ott maradt még körülbelül három hónapig, azután visszatért otthonába.
+'''
+la = '''
+In illo tempore: Ait Maria: «Magnificat anima mea Dominum, et exsultavit spiritus meus in Deo Salvatori meo, quia respexit humilitatem ancillae suae. Ecce enim ex hoc beatam me dicent omnes generationes: quia fecit mihi magna qui potens est, et sanctum Nomen eius, et misericordia eius in progenies et progenies timentibus eum. Fecit potentiam in bracchio suo, dispersit superbos mente cordis sui; deposuit potentes de sede et exaltavit humiles, esurientes implevit bonis et divites dimisit inanes. Suscepit Israel puerum suum, memorari misericordiae, sicut locutus est ad patres nostros, Abraham et semini eius in saecula». Mansit autem Maria cum Elisabeth quasi mensibus tribus, et reversa est in domum suam.
+'''
+
+# Prayer of the faithful: the day's weekday set "Advent köznapjaira IV." first (the planner), then I-III and the Marian set
+# (the Gospel is the Magnificat).
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
+
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Szűz Mária"
+ref = "@faithful/szuz-maria"
