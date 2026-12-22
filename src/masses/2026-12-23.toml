@@ -1,0 +1,205 @@
+# Recipe: src/masses/2026-12-23.md
+date = "2026-12-23"
+title = "Advent köznapja · december 23."
+day = "4. adventi hét szerdája · december 23."
+rank = "lila színben"
+gloria = false
+creed = false
+eucharistic_prayer = 3
+prefaces = ["advent-2"]
+mass_type = "Adventi köznap (december 17-24., Római Misekönyv, december 23.)"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), Advent köznapjai, December 23., pp. 131-132. Latin: Missale Romanum,
+# editio typica tertia (2002), Die 23 decembris (two-column page, read by column); checked against the 1977 Missale
+# cum lectionibus vol. I, pp. 277-281.
+[entrance]
+cite = "Vö. Iz 9,5; Zsolt 71,17"
+text = '''
+Gyermek születik nekünk,
+és így fogják hívni: Erős Isten.
+Benne nyer áldást a föld minden nemzetsége.
+'''
+la = '''
+Nascétur nobis párvulus, et vocábitur Deus, Fortis;
+in ipso benedicéntur omnes tribus terræ.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 23., 131. o.; latin: Missale Romanum, editio typica tertia (2002), Die 23 decembris"
+text = '''
+Mindenható, örök Isten,
+Fiad test szerinti születésének napjára készülve
+kérünk, méltatlan szolgáid iránt
+legyen irgalommal az Ige,
+aki Szűz Máriától testet öltött és közöttünk lakott,
+a mi Urunk, Jézus Krisztus.
+Aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Omnípotens sempitérne Deus,
+nativitátem Fílii tui secúndum carnem propinquáre cernéntes,
+quǽsumus, ut nobis indígnis fámulis tuis
+misericórdiam præstet Verbum,
+quod ex Vírgine María dignátum est caro fíeri,
+et in nobis habitáre Iesus Christus, Dóminus noster.
+Qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Urunk, Istenünk,
+szolgáljon tökéletes engesztelésül ez az áldozat,
+amelyben az istentisztelet teljessége rejlik számunkra,
+hogy Megváltónk érkezését megtisztult lélekkel ünnepeljük.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Hæc oblátio, qua divíni cultus nobis est índita plenitúdo,
+sit tibi, Dómine, perfécta placátio,
+ut nostri Redemptóris exórdia purificátis méntibus celebrémus.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Jel 3,20"
+text = '''
+Íme, az ajtónál állok és zörgetek:
+ha valaki meghallja szavamat, és kinyitja nekem az ajtót,
+bemegyek hozzá, vele eszem, ő meg énvelem.
+'''
+la = '''
+Ecce sto ad óstium et pulso:
+si quis audíerit vocem meam, et aperúerit mihi iánuam,
+intrábo ad illum, et cenábo cum illo, et ipse mecum.
+'''
+
+[postcommunion]
+text = '''
+Urunk, mennyei eledellel tápláltál minket.
+Kérünk, add kegyesen a te békédet,
+hogy szeretett Fiad eljövetelekor
+égő lámpásokkal, méltóképpen vonuljunk eléje.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Cælésti múnere satiátis, Dómine,
+pacem tuam propitiátus indúlge,
+ut Fílio tuo dilectíssimo veniénti
+accénsis lampádibus digni præstolémur occúrsum.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: ferial of 23 December (src/cycle/dec-23.json = igenaptár 2026-12-23). Latin: 1977 vol. I, Die 23
+# decembris, pp. 278-280 (OCR corrected by hand; Vulgate numbering). Missing opening quote of the cycle's gospel
+# ("„János a neve.”") added here.
+[reading1]
+label = "Olvasmány"
+sub = "Malakiás próféta könyvéből"
+summary = "Az Úr megjelenését „angyal” készíti elő. A Megváltó előhírnöke – miként Illés – a bűnbánat tüzével tisztítja a szíveket."
+cite = "Mal 3,1-4.23-24"
+la_sub = "Lectio libri Malachiae prophetae"
+text = '''
+Ezt mondja az Úr, a mi Istenünk: „Íme, elküldöm hírnökömet, hogy elkészítse előttem az utat. Hamarosan belép szentélyébe az Úr, akit kerestek, és a szövetség angyala, aki után vágyakoztok. Lám, már jön is! – mondja a Seregek Ura. De ki tudja majd elviselni jövetele napját? És ki maradhat állva, amikor megjelenik? Mert olyan, mint az olvasztók tüze és a ványolók lúgja. Leül, mint az ezüstolvasztó és tisztító mester. Megtisztítja Lévi fiait, megnemesíti őket, mint az aranyat és az ezüstöt szokás, hogy igazságban mutassanak be áldozatot az Úrnak.” Júda és Jeruzsálem áldozata tetszeni fog akkor az Úrnak, éppúgy, mint a régmúlt időkben, mint az első években. Nézzétek, elküldöm nektek Illés prófétát, mielőtt elérkeznék az én nagy és félelmetes napom. Ő újra a fiak felé fordítja az apák szívét, és az apák felé a fiak szívét, nehogy elmenjek és átokkal sújtsam a földet.
+'''
+la = '''
+Haec dicit Dominus Deus: «Ecce ego mitto angelum meum, et praeparabit viam ante faciem meam. Et statim veniet ad templum suum Dominator, quem vos quaeritis, et Angelus testamenti, quem vos vultis. Ecce venit, dicit Dominus exercituum. Et quis poterit cogitare diem adventus eius? et quis stabit ad videndum eum? Ipse enim quasi ignis conflans et quasi herba fullonum; et sedebit conflans et emundans argentum, et purgabit filios Levi, et colabit eos quasi aurum et quasi argentum, et erunt Domino offerentes sacrificia in iustitia. Et placebit Domino sacrificium Iuda et Ierusalem sicut dies saeculi et sicut anni antiqui». «Ecce ego mittam vobis Eliam prophetam, antequam veniat dies Domini magnus et horribilis. Et convertet cor patrum ad filios, et cor filiorum ad patres eorum, ne forte veniam et percutiam terram anathemate».
+'''
+
+[psalm]
+cite = "Zsolt 24,4bc-5ab.8-9.10 és 14"
+response = "Emeljétek föl fejeteket és nézzetek az égre, megváltástok napja közel van!"
+la_response = "Respicite et levate capita vestra, quoniam appropinquat redemptio vestra."
+verses = [
+'''
+Utaidat, Uram, mutasd meg nékem,
+ösvényeidre taníts meg engem.
+Taníts és vezess igazságod szerint,
+mert te vagy üdvözítő Istenem.
+''',
+'''
+Az Úr igazságos és jóságos,
+ezért a bűnösöknek is utat mutat.
+A szelídeket törvénnyel vezeti,
+az alázatosaknak ösvényét tanítja.
+''',
+'''
+Az Úr minden útja irgalom és hűség azoknak,
+akik szövetségét és törvényét megtartják.
+Isten barátságát élvezik, akik őt félik,
+szövetségét feltárja nekik.
+''']
+la_verses = [
+'''
+Vias tuas, Domine, demonstra mihi,
+et semitas tuas edoce me.
+Dirige me in veritate tua et doce me,
+quia tu es Deus salutis meae.
+''',
+'''
+Dulcis et rectus Dominus,
+propter hoc peccatores viam docebit;
+diriget mansuetos in iudicio,
+docebit mites vias suas.
+''',
+'''
+Universae viae Domini misericordia et veritas
+custodientibus testamentum eius et testimonia eius.
+Familiariter aget Dominus cum timentibus eum,
+ut testamentum suum manifestet illis.
+''']
+
+[alleluia]
+cite = ""
+text = "Királya vagy a nemzeteknek és szegletköve az Egyháznak. Jöjj, mentsd meg az embert, akit a föld sarából alkottál!"
+la = "Rex gentium et lapis angularis Ecclesiae: veni, et salva hominem quem de limo formasti."
+
+[gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "Keresztelő Szent János születése."
+cite = "Lk 1,57-66"
+text = '''
+Amikor elérkezett Erzsébet szülésének ideje, fiúgyermeket szült. Szomszédjai és rokonai meghallották, hogy milyen irgalmas volt hozzá az Úr, és együtt örült vele mindenki. A nyolcadik napon jöttek, hogy körülmetéljék a gyermeket. Atyja nevéről Zakariásnak akarták hívni. De anyja ellenezte: „Nem, János legyen a neve.” Azok megjegyezték: „Hiszen senki sincs a rokonságodban, akit így hívnának!”
+
+Érdeklődtek erre atyjától, hogyan akarja őt nevezni. Atyja írótáblát kért, és ezeket a szavakat írta rá: „János a neve.” Erre mindnyájan meglepődtek. Neki pedig megnyílt az ajka, és megoldódott a nyelve: szólni kezdett, és magasztalta Istent.
+
+Akkor félelem szállta meg az összes szomszédokat, és Júdában meg az egész hegyvidéken erről az eseményről beszéltek. Aki csak hallott róla, elgondolkodva mondta: „Mi lesz ebből a gyermekből? Hiszen nyilván az Úr van vele.”
+'''
+la = '''
+Elisabeth impletum est tempus pariendi, et peperit filium. Et audierunt vicini et cognati eius quia magnificavit Dominus misericordiam suam cum illa, et congratulabantur ei. Et factum est in die octavo venerunt circumcidere puerum, et vocabant eum nomine patris eius Zachariam. Et respondens mater eius dixit: «Nequaquam, sed vocabitur Ioannes». Et dixerunt ad illam: «Nemo est in cognatione tua qui vocetur hoc nomine».
+
+Innuebant autem patri eius quem vellet vocari eum. Et postulans pugillarem scripsit dicens: «Ioannes est nomen eius». Et mirati sunt universi. Apertum est autem illico os eius et lingua eius, et loquebatur benedicens Deum.
+
+Et factus est timor super omnes vicinos eorum, et super omnia montana Iudaeae divulgabantur omnia verba haec. Et posuerunt omnes qui audierant in corde suo dicentes: «Quid, putas, puer iste erit?» Etenim manus Domini erat cum illo.
+'''
+
+# Prayer of the faithful: the day's weekday set "Advent köznapjaira IV." first (the planner), then I-III and the set of
+# Saint John the Baptist (the Gospel is his birth).
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
+
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Keresztelő Szent János"
+ref = "@faithful/keresztelo-janos"
