@@ -1,0 +1,201 @@
+# Recipe: src/masses/2026-12-24.md
+date = "2026-12-24"
+title = "Advent köznapja · december 24."
+day = "4. adventi hét csütörtökje · december 24. · reggeli mise"
+rank = "lila színben"
+gloria = false
+creed = false
+eucharistic_prayer = 1
+prefaces = ["advent-2"]
+mass_type = "Adventi köznap (december 24., reggeli mise, Római Misekönyv)"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), December 24., Reggeli mise, p. 133. Latin: Missale Romanum,
+# editio typica tertia (2002), Die 24 decembris, Ad Missam matutinam.
+[entrance]
+cite = "Vö. Gal 4,4"
+text = '''
+Íme, elérkezett már az idők teljessége,
+amikor Isten elküldte Fiát a földre.
+'''
+la = '''
+Ecce iam venit plenitúdo témporis,
+in quo misit Deus Fílium suum in terram.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 24., reggeli mise, 133. o.; latin: Missale Romanum, editio typica tertia (2002)"
+text = '''
+Kérünk, Urunk, Jézus, siess és ne késlekedj!
+Eljöveteled vigasztalásával emeld fel azokat,
+akik jóságodban bíznak.
+Aki élsz és uralkodol
+az Atyaistennel és a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Festína, quǽsumus, ne tardáveris, Dómine Iesu,
+ut advéntus tui consolatiónibus sublevéntur,
+qui in tua pietáte confídunt.
+Qui vivis et regnas cum Deo Patre
+in unitáte Spíritus Sancti, Deus,
+per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Urunk, fogadd jóságosan neked felajánlott adományainkat,
+hogy általuk elnyerjük bűneink bocsánatát,
+és Fiad dicsőséges eljövetelét tiszta lélekkel várjuk.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Obláta tibi, Dómine, múnera benígnus assúme,
+ut eórum perceptióne expiémur a peccátis,
+et advéntus Fílii tui glóriam puris mereámur méntibus præstolári.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "Lk 1,68"
+text = '''
+Áldott az Úr, Izrael Istene,
+mert meglátogatta és megváltotta az ő népét.
+'''
+la = '''
+Benedíctus Dóminus Deus Israel,
+quia visitávit et fecit redemptiónem plebis suæ.
+'''
+
+[postcommunion]
+text = '''
+Urunk, megerősödtünk a te csodálatos ajándékod által.
+Add, hogy amint imádandó Fiad születésére készülünk,
+úgy örök ajándékaiban is örvendezve részesedjünk.
+Aki él és uralkodik mindörökkön örökké.
+'''
+la = '''
+Da nobis, Dómine, hoc dono tuo mirábili recreátis,
+ut, sicut adoránda Fílii tui natalícia prævenímus,
+sic eius múnera capiámus sempitérna gaudéntes.
+Qui vivit et regnat in sǽcula sæculórum.
+'''
+
+# Readings: morning Mass of 24 December (igenaptár 2026-12-24). Latin: 1977 vol. I, Die 24 decembris, pp. 281-283
+# (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Sámuel második könyvéből"
+summary = "Isten megígéri prófétája által, hogy Dávid trónja mindörökre fennmarad. Ez csak Krisztus királyságában valósulhat meg."
+cite = "2Sám 7,1-5.8b-12.14a.16"
+la_sub = "Lectio libri secundi Samuelis"
+text = '''
+Amikor Dávid király már a házában lakott, és az Úr nyugalmat adott neki körös-körül minden ellenségétől, a király így szólt Nátán prófétához: „Nézd, magam cédrusfából készült házban lakom, az Úr ládája meg sátorban lakik.”
+
+Erre Nátán ezt mondta a királynak: „Tedd meg mindazt, amit szándékozol, mert veled van az Úr.”
+
+Még azon az éjszakán történt, hogy az Úr szózatot intézett Nátánhoz: „Menj és mondd meg szolgámnak, Dávidnak: »Ezt mondja az Úr: Te akarsz nekem házat építeni lakóhelyül? Elhoztalak a legelőről, a juhok mellől, hogy népem, Izrael fejedelme légy. Veled voltam minden vállalkozásodban, és minden ellenségedet megsemmisítettem előtted. Nagy nevet szereztem neked, olyat, mint a föld nagyjaié. Népemnek, Izraelnek is meghatároztam egy helyet, és oda telepítettem. Ezen a helyen lakik majd, és nem fogják többé háborgatni. A gonoszok sem szorongatják, mint kezdetben, attól a naptól fogva, hogy bírákat rendeltem népem, Izrael fölé. Megszabadítalak minden ellenségedtől. Azt is közli veled az Úr, hogy fölépíti (uralkodó)-házadat. Házad és királyságod örökre fennmarad színem előtt, és trónod mindörökké szilárd marad.«”
+'''
+la = '''
+Factum est cum sedisset David rex in domo sua, et Dominus dedisset ei requiem undique ab universis inimicis suis, dixit ad Nathan prophetam: «Videsne quod ego habitem in domo cedrina, et arca Dei posita sit in medio pellium?»
+
+Dixitque Nathan ad regem: «Omne, quod est in corde tuo, vade, fac, quia Dominus tecum est».
+
+Factum est autem in illa nocte, et ecce sermo Domini ad Nathan dicens: «Vade et loquere ad servum meum David: "Haec dicit Dominus: Numquid tu aedificabis mihi domum ad habitandum? Ego tuli te de pascuis sequentem greges, ut esses dux super populum meum Israel, et fui tecum in omnibus ubicumque ambulasti, et interfeci universos inimicos tuos a facie tua; fecique tibi nomen grande iuxta nomen magnorum qui sunt in terra. Et ponam locum populo meo Israel, et plantabo eum, et habitabit sub eo, et non turbabitur amplius; nec addent filii iniquitatis ut affligant eum sicut prius, ex die qua constitui iudices super populum meum Israel. Et requiem dabo tibi ab omnibus inimicis tuis, praedicitque tibi Dominus quod domum faciat tibi Dominus. Cumque completi fuerint dies tui et dormieris cum patribus tuis, suscitabo semen tuum post te quod egredietur de utero tuo; et firmabo regnum eius. Ego ero ei in patrem, et ipse erit mihi in filium. Et fidelis erit domus tua et regnum tuum usque in aeternum ante faciem tuam, et thronus tuus erit firmus iugiter"».
+'''
+
+[psalm]
+cite = "Zsolt 88,2-3.4-5.27 és 29"
+response = "Hadd énekeljem örökké Urunknak irgalmas jóságát!"
+la_response = "Misericordias tuas, Domine, in aeternum cantabo."
+verses = [
+'''
+Az Úr irgalmáról énekelek örökkön örökké,
+hűségedet nemzedékről nemzedékre hirdeti ajkam.
+Így szóltál: „Irgalmam szilárdan áll mindörökké.”
+Valóban, a te hűséged erős, miként a mennybolt.
+''',
+'''
+Választottammal szövetséget kötöttem,
+megesküdtem szolgámnak, Dávidnak:
+„Megerősítem ivadékodat örökre
+és megszilárdítom trónodat nemzedékről nemzedékre.”
+''',
+'''
+„Így szólít engem: Atyám vagy nékem,
+Istenem és üdvöm sziklája.
+Irgalmam iránta örökké megmarad,
+szövetségem hűsége nem szűnik meg.”
+''']
+la_verses = [
+'''
+Misericordias Domini in aeternum cantabo,
+in generationem et generationem annuntiabo veritatem tuam in ore meo.
+Quoniam dixisti: «In aeternum misericordia aedificabitur»,
+in caelis firmabitur veritas tua.
+''',
+'''
+«Disposui testamentum electo meo,
+iuravi David servo meo:
+Usque in aeternum confirmabo semen tuum,
+et aedificabo in generationem et generationem sedem tuam».
+''',
+'''
+Ipse invocabit me: Pater meus es tu,
+Deus meus et refugium salutis meae.
+In aeternum servabo illi misericordiam meam,
+et testamentum meum fidele ipsi.
+''']
+
+[alleluia]
+cite = ""
+text = "Szent virradat, igazság napja, örök világosság fénye, ragyogj fel azoknak, akik a halál sötét árnyékában ülnek!"
+la = "Oriens, splendor lucis aeternae et sol iustitiae: veni, et illumina sedentes in tenebris et umbra mortis."
+
+[gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "Zakariás hálaéneket zeng gyermeke, Keresztelő János születése feletti örömében."
+cite = "Lk 1,67-79"
+text = '''
+Abban az időben Zakariás, János atyja eltelt Szentlélekkel, és ezekre a prófétai szavakra nyílt az ajka:
+
+„Áldott az Úr, atyáink Istene, mert meglátogatta és megváltotta az ő népét; erős szabadítót támasztott minékünk szolgájának, Dávidnak családjából. Amint szólott a szentek szájával, ősidők óta a próféták ajka által, megszabadít az ellenség kezéből, mindazoktól, akik gyűlölettel néznek minket; atyáinkkal irgalmat gyakorol, hogy szent szövetségére emlékezzék, az esküre, amelyet Ábrahám atyánknak esküdött, hogy nekünk váltja be, amit ígért; hogy félelem nélkül és megszabadulva az ellenség kezéből, neki szolgálatot teljesítsünk; szentségben és igazságban járjunk előtte napról napra, amíg élünk.
+
+Téged pedig, gyermek, a fölséges Isten prófétájának fognak mondani, mert az Úr előtt jársz, egyengetni az ő útját; az üdvösség ismeretére tanítod nemzetét, hogy bocsánatot nyerjen minden bűnük Istenünk irgalmas szívétől, amellyel meglátogat minket felkelő Napunk a magasságból, hogy fényt hozzon azoknak, akik sötétségben és halálos homályban ülnek, lépteinket pedig a béke útjára vezérelje.”
+'''
+la = '''
+In illo tempore: Zacharias pater Ioannis impletus est Spiritu Sancto et prophetavit dicens:
+
+«Benedictus Dominus Deus Israel, quia visitavit et fecit redemptionem plebi suae, et erexit cornu salutis nobis in domo David pueri sui, sicut locutus est per os sanctorum qui a saeculo sunt Prophetarum eius, salutem ex inimicis nostris et de manu omnium qui oderunt nos: ad faciendam misericordiam cum patribus nostris et memorari testamenti sui sancti, iusiurandum, quod iuravit ad Abraham patrem nostrum, daturum se nobis, ut sine timore, de manu inimicorum liberati, serviamus illi in sanctitate et iustitia coram ipso omnibus diebus nostris.
+
+Et tu, puer, propheta Altissimi vocaberis, praeibis enim ante faciem Domini parare vias eius, ad dandam scientiam salutis plebi eius in remissionem peccatorum eorum, per viscera misericordiae Dei nostri, in quibus visitabit nos oriens ex alto, illuminare his qui in tenebris et in umbra mortis sedent, ad dirigendos pedes nostros in viam pacis».
+'''
+
+# Prayer of the faithful: the day's weekday set "Advent köznapjaira IV." first (the planner), then I-III and the set of
+# Saint John the Baptist (the Gospel is the Benedictus at his birth).
+[[faithful]]
+label = "Advent IV."
+ref = "@faithful/advent-koznap-4"
+
+[[faithful]]
+label = "Advent I."
+ref = "@faithful/advent-koznap-1"
+petitions = [
+  "Ébreszd fel, Urunk, lelkünkben a vágyat, hogy sóvárogva várjuk eljövendő dicsőségedet!",
+  "Áraszd kegyelmedet Leó pápánkra, főpásztorainkra és papjainkra!",
+  "Segítsd a népek vezetőit a világ békéjének eredményes munkálásában!",
+  "Vigasztald a betegeket, a szenvedőket és a bajbajutottakat!",
+  "Adventi imádságunk és bűnbánatunk hozza meg mindnyájunk számára Karácsony örömét és békéjét!",
+]
+
+[[faithful]]
+label = "Advent II."
+ref = "@faithful/advent-koznap-2"
+
+[[faithful]]
+label = "Advent III."
+ref = "@faithful/advent-koznap-3"
+
+[[faithful]]
+label = "Keresztelő Szent János"
+ref = "@faithful/keresztelo-janos"
