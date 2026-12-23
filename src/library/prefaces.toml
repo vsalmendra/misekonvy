@@ -777,3 +777,58 @@ Te megőrizted a Boldogságos Szűz Máriát az áteredő bűn minden szennyét�
 Ezért mi is az angyalok kórusához társulunk, dicsőítünk téged és ujjongva mondjuk:
 '''
 
+[szuletes-1]
+label = "I. prefáció Urunk születéséről"
+source = "Római Misekönyv, 3. kiadás (2021), 35. prefáció, 430. o. (Krisztus, a fény); latin: Missale Romanum 2002, Praefatio I de Nativitate Domini"
+sub = "Krisztus, a fény"
+la_label = "Praefatio I de Nativitate Domini"
+la = '''
+Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: Quia per incarnáti Verbi mystérium nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut, dum visibíliter Deum cognóscimus, per hunc in invisibílium amórem rapiámur.
+
+Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus, cumque omni milítia cæléstis exércitus, hymnum glóriæ tuæ cánimus, sine fine dicéntes:
+'''
+text = '''
+Valóban méltó és igazságos, illő és üdvös, hogy mindig és mindenütt hálát adjunk néked, mi Urunk, szentséges Atyánk, mindenható, örök Isten: Az Ige megtestesülésének titka által dicsőséged új fénye ragyogott föl nekünk, hogy amikor látható alakban ismerjük meg az Istent, a láthatatlan világ szeretetére gyulladjunk általa.
+
+Ezért mi is, miként az angyalok és főangyalok, a trónod körül álló hatalmas égi szellemek, és minden seregek a mennyben, dicsőséged himnuszát zengjük, és velük együtt vég nélkül mondjuk:
+'''
+
+[szuletes-2]
+label = "II. prefáció Urunk születéséről"
+source = "Római Misekönyv, 3. kiadás (2021), 36. prefáció, 431. o. (A világ helyreállítása a megtestesülésben); latin: Missale Romanum 2002, Praefatio II de Nativitate Domini"
+sub = "A világ helyreállítása a megtestesülésben"
+la_label = "Praefatio II de Nativitate Domini"
+la = '''
+Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: per Christum Dóminum nostrum.
+
+Qui, in huius venerándi festivitáte mystérii, invisíbilis in suis, visíbilis in nostris appáruit, et ante témpora génitus esse cœpit in témpore; ut, in se érigens cuncta deiécta, in íntegrum restitúeret univérsa, et hóminem pérditum ad cæléstia regna revocáret.
+
+Unde et nos, cum ómnibus Angelis te laudámus, iucúnda celebratióne clamántes:
+'''
+text = '''
+Valóban méltó és igazságos, illő és üdvös, hogy mindig és mindenütt hálát adjunk néked, mi Urunk, szentséges Atyánk, mindenható, örök Isten: Krisztus, a mi Urunk által.
+
+Világrajöttének most ünnepelt szent titka révén láthatóan megjelent köztünk a láthatatlan, élő Isten. Az idő kezdete előtt született, mégis időbeli létezést vállalt, hogy önmagában felemeljen mindent, ami veszni indult, így helyreállítsa a világ rendjét, és az elbukott embert ismét a mennyek országába hívja.
+
+Ezért mi is dicsőítünk minden angyallal együtt, vidám lélekkel éneklünk, és hálás szívvel mondjuk:
+'''
+
+[szuletes-3]
+label = "III. prefáció Urunk születéséről"
+source = "Római Misekönyv, 3. kiadás (2021), 37. prefáció, 432. o. (Titokzatos csere az Ige megtestesülésében); latin: Missale Romanum 2002, Praefatio III de Nativitate Domini"
+sub = "Titokzatos csere az Ige megtestesülésében"
+la_label = "Praefatio III de Nativitate Domini"
+la = '''
+Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: per Christum Dóminum nostrum.
+
+Per quem hódie commércium nostræ reparatiónis effúlsit, quia, dum nostra fragílitas a tuo Verbo suscípitur, humána mortálitas non solum in perpétuum transit honórem, sed nos quoque, mirándo consórtio, reddit ætérnos.
+
+Et ídeo, choris angélicis sociáti, te laudámus in gáudio confiténtes:
+'''
+text = '''
+Valóban méltó és igazságos, illő és üdvös, hogy mindig és mindenütt hálát adjunk néked, mi Urunk, szentséges Atyánk, mindenható, örök Isten: Krisztus, a mi Urunk által.
+
+A mai napon felragyogott benne megváltásunk fénye: az örök Ige gyarló emberségünket magára vette, és ezzel a halandó emberre fogyhatatlan dicsőség származott, sőt csodálatos cserével miénk lett isteni, örök és boldog élete.
+
+Ezért mi is az angyalok kórusához társulunk, dicsőítünk téged, és ujjongva mondjuk:
+'''

@@ -510,6 +510,21 @@ petitions = [
 ]
 conclusion = "Urunk, Jézus Krisztus! Te részese lettél emberi természetünknek; engedd, hogy mi pedig megtestesülésed titka által isteni dicsőségedben részesüljünk. Aki élsz és uralkodol mindörökkön örökké."
 
+[karacsony-ejfel]
+# (no number) igenaptár, Christmas readings booklet, "Éjféli mise".
+title = "Karácsonyra (Éjféli mise)"
+seen = "2026-12-25"
+intro = "Testvéreim! Ezen a szent éjszakán földre szállt az Isten. Örvendező szívvel térdeljünk jászola elé és kérjük."
+response = "Kérünk téged, hallgass meg minket!"
+petitions = [
+  "Add, Urunk, hogy betlehemi csillagod fénysugara világítson be minden ember szívébe!",
+  "Végy magadnak szállást otthonainkban, és őrizd meg egységben családjainkat!",
+  "Add, hogy a betlehemi barlang egyszerűségéből vigasztalást merítsenek a szegények és elhagyottak!",
+  "Költözzél szívünkbe kegyelmeddel, és ne engedd, hogy a bűn elszakítson tőled!",
+  "Töltsd el békéddel minden ember szívét, hogy megértés uralkodjék a világon!",
+]
+conclusion = "Urunk, Jézus Krisztus! Te az Atya akaratából emberré lettél, és közöttünk lakoztál, hogy megoszd velünk az emberi élet örömeit, gondjait és bánatát. Megtestesülésed szent titkára kérünk, segíts most veled együtt úgy élnünk, hogy egykor veled legyünk az örök dicsőségben is. Aki élsz és uralkodol mindörökkön örökké."
+
 [istenanyasag]
 # (no number)
 title = "Szűz Mária Istenanyaságának ünnepére"

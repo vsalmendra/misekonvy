@@ -77,6 +77,14 @@ html = '''
 <p class="resp">Ámen.</p>
 '''
 
+# Proper "A szentek közösségében" (new missal p. 482; MR 2002 "Communicantes propria"). A Mass asks for one with
+# `communicantes = "<key>"`; it replaces the opening of that paragraph up to `until` / `la_until`.
+[1.communicantes.karacsony-ejjel]
+until = "édesanyjáról,"
+text = "Amikor most megünnepeljük azt a legszentebb éjszakát, amelyen a Boldogságos Szűz Mária erre a világra szülte az Üdvözítőt: a szentek közösségében tisztelettel megemlékezünk mindenekelőtt a dicsőséges, mindenkor Szűz Máriáról, Istenünk és Urunk, Jézus Krisztus édesanyjáról,"
+la_until = "Dómini nostri Iesu Christi:"
+la = "Communicántes, et noctem sacratíssimam celebrántes, qua beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis eiúsdem Dei et Dómini nostri Iesu Christi:"
+
 [2]
 silent = [
   [0, "b", "ep_open"],

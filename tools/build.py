@@ -593,9 +593,24 @@ def with_dead(ep, blocks, dead, chooser_html):
     return blocks
 
 
-def ep_html(k):
-    """The Hungarian text of Eucharistic prayer k (jump marks; the dead variant where it has one)."""
+def ep_data(k, com=None):
+    """Eucharistic prayer k; with `com`, its proper "Communicantes" (`[k.communicantes.<com>]`) put in."""
     ep = EPS[k]
+    if not com or com not in ep.get('communicantes', {}):
+        return ep
+    c = ep['communicantes'][com]
+    start = '<p>A szentek közösségében'
+    i = ep['html'].index(start)
+    j = ep['html'].index(c['until'], i) + len(c['until'])
+    n = next(n for n, t in enumerate(ep['la']) if t.startswith('Communicántes'))
+    la = list(ep['la'])
+    la[n] = c['la'] + la[n][la[n].index(c['la_until']) + len(c['la_until']):]
+    return {**ep, 'html': ep['html'][:i] + '<p>' + c['text'] + ep['html'][j:], 'la': la}
+
+
+def ep_html(k, com=None):
+    """The Hungarian text of Eucharistic prayer k (jump marks; the dead variant where it has one)."""
+    ep = ep_data(k, com)
     h = mark_ep_html(ep['html'])
     if 'dead_at' not in ep and 'silent' not in ep:
         return h
@@ -705,8 +720,8 @@ def bi_preface(k, names):
             noted(bi_paras(la, subst(pr['text'], names[0], k, 'names')), NO_LATIN))
 
 
-def bi_ep(k):
-    ep = EPS[k]
+def bi_ep(k, com=None):
+    ep = ep_data(k, com)
     hu = re.findall(r'<p(?: class="([^"]*)")?>(.*?)</p>', ep['html'], re.S)
     la = iter(ep.get('la', []))
     marks = ep_marks(hu)
@@ -803,6 +818,9 @@ def render(m):
     prefs = m.get('prefaces', [])
     if not prefs:
         raise BuildError('no prefaces')
+    com = m.get('communicantes')
+    if com and not any(com in v.get('communicantes', {}) for v in EPS.values()):
+        raise BuildError(f'unknown communicantes {com!r}')
     pref_keys = prefs + [k for k in ALWAYS_PREFACES if k not in prefs]
     for k in pref_keys:
         if k not in PREFACES:
@@ -843,7 +861,7 @@ def render(m):
     h.append(chooser('pref', 'Prefáció', [(k, PREFACES[k]['label'], preface_body(k, names)) for k in pref_keys], pref_keys[0]))
     h.append(ORDO['sanctus'])
     h.append('<h3>Eucharisztikus ima</h3>')
-    h.append(chooser('ep', 'Eucharisztikus ima', [(k, v['label'], ep_html(k)) for k, v in EPS.items()], ep))
+    h.append(chooser('ep', 'Eucharisztikus ima', [(k, v['label'], ep_html(k, com)) for k, v in EPS.items()], ep))
     h.append('</section>')
 
     h.append('<section id="r4"><h2 class="part">A szentáldozás szertartása</h2>')
@@ -884,7 +902,7 @@ def render(m):
     g.append(variants('pref', [(k, bi_preface(k, names)) for k in pref_keys], pref_keys[0]))
     g.append(ORDO_LA['sanctus'])
     g.append(la_chooser('ep', 'Prex eucharistica · Eucharisztikus ima', [(k, v.get('la_label') or v['label']) for k, v in EPS.items()], ep))
-    g.append(variants('ep', [(k, bi_ep(k)) for k in EPS], ep))
+    g.append(variants('ep', [(k, bi_ep(k, com)) for k in EPS], ep))
     g.append(bi_h2('Ritus communionis · A szentáldozás szertartása'))
     g.append(ORDO_LA['communion_rite'])
     g.append(bi_antiphon('Antiphona ad communionem', 'Áldozási ének', o['communion'], 'alt-communion'))

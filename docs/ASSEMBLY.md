@@ -241,3 +241,7 @@ page for that placeholder.
 
 **Gloria and Creed** — with `gloria = false` (`creed = false`) the build still puts the Gloria (Creed) in the page (Hungarian and Latin section): the heading stays,
 the text is hidden behind the same discreet button as the silent parts (user, 2026-12-12; `hidden_gloria` in `tools/build.py`).
+
+- **Proper "A szentek közösségében"** (EP I): `communicantes = "<key>"` in the Mass, the text in
+  `eucharistic-prayers.toml` (`[1.communicantes.<key>]`); so far only `karacsony-ejjel`. On the octave days use the
+  "napot" form (add its key when needed).

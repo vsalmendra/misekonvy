@@ -1,0 +1,235 @@
+# Recipe: src/masses/2026-12-25.md
+date = "2026-12-25"
+title = "Urunk születése (Karácsony) – Éjféli mise"
+day = "Karácsony · éjféli mise"
+rank = "főünnep · fehér színben"
+gloria = true
+creed = true
+eucharistic_prayer = 1
+communicantes = "karacsony-ejjel"
+prefaces = ["szuletes-1", "szuletes-2", "szuletes-3"]
+mass_type = "Urunk születése főünnepe, éjféli mise (Római Misekönyv)"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), December 25., Éjféli mise, pp. 136-137. Latin: Missale Romanum,
+# editio typica tertia (2002), In Nativitate Domini, Ad Missam in nocte.
+[entrance]
+cite = "Zsolt 2,7"
+text = '''
+Így szólt hozzám az Úr:
+Fiam vagy te, ma szültelek téged.
+'''
+la = '''
+Dóminus dixit ad me: Fílius meus es tu,
+ego hódie génui te.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), Karácsony, éjféli mise, 136. o.; latin: Missale Romanum, editio typica tertia (2002)"
+text = '''
+Istenünk, te az igaz világosság felragyogásával
+tetted fényessé ezt a legszentebb éjszakát.
+Kérünk, hogy akik Fiad megtestesülésének tündöklő titkát
+megismertük a földön,
+az ő örömeit is elnyerjük a mennyben.
+Aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Deus, qui hanc sacratíssimam noctem
+veri lúminis fecísti illustratióne claréscere,
+da, quǽsumus, ut, cuius in terra mystéria lucis agnóvimus,
+eius quoque gáudiis perfruámur in cælo.
+Qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Kérünk, Urunk, fogadd kegyesen mai ünnepi áldozatunkat,
+hogy az itt megvalósuló titokzatos csere által
+eljussunk Üdvözítőnk dicsőségére,
+akiben emberségünk már egyesült az istenséggel.
+Aki él és uralkodik mindörökkön örökké.
+'''
+la = '''
+Grata tibi sit, Dómine, quǽsumus, hodiérnæ festivitátis oblátio,
+ut, per hæc sacrosáncta commércia,
+in illíus inveniámur forma,
+in quo tecum est nostra substántia.
+Qui vivit et regnat in sǽcula sæculórum.
+'''
+
+[communion]
+cite = "Jn 1,14"
+text = '''
+Az Ige testté lett,
+és mi láttuk az Ő dicsőségét.
+'''
+la = '''
+Verbum caro factum est,
+et vídimus glóriam eius.
+'''
+
+[postcommunion]
+text = '''
+Urunk, Istenünk, kérünk, add,
+hogy akik Megváltónk születését örvendezve ünnepeljük,
+méltó életet élve eljuthassunk hozzá.
+Aki él és uralkodik mindörökkön örökké.
+'''
+la = '''
+Da nobis, quǽsumus, Dómine Deus noster,
+ut, qui nativitátem Redemptóris nostri frequentáre gaudémus,
+dignis conversatiónibus ad eius mereámur perveníre consórtium.
+Qui vivit et regnat in sǽcula sæculórum.
+'''
+
+# Readings: igenaptár, Christmas readings booklet, "Éjféli mise". Latin: 1977 vol. I, Ad Missam in nocte,
+# pp. 291-293 (OCR corrected by hand; Vulgate numbering).
+[reading1]
+label = "Olvasmány"
+sub = "Izajás próféta könyvéből"
+summary = "Fiú adatik nekünk."
+cite = "Iz 9,1-3.5-6"
+la_sub = "Lectio libri Isaiae prophetae"
+text = '''
+A nép, amely sötétségben jár, nagy fényességet lát. Akik a halál árnyékának országában laknak, azoknak nagy világosság támad. Nagy ujjongással töltöd el őket, kitörő örömet adsz nekik. Úgy örülnek majd színed előtt, ahogy aratáskor szoktak örülni, s ahogy akkor örülnek, amikor a zsákmányt osztják.
+
+Mert terhes igáját, a vállára nehezedő rudat, sanyargatója botját összetörted, mint Midián idejében.
+
+Mert gyermek születik nekünk, fiú adatik nekünk, s az ő vállára kerül az uralom. Így fogják hívni: Csodálatos Tanácsadó, Erős Isten, Örök Atya, Béke Fejedelme.
+
+Messzire kiterjed majd uralma, és a békének nem lesz vége Dávid trónján és királyságában, amelyet a jog és az igazság által megerősít és megszilárdít mostantól fogva mindörökké. Ezt teszi a Seregek Urának féltő szeretete.
+'''
+la = '''
+Populus, qui ambulabat in tenebris, vidit lucem magnam, habitantibus in regione umbrae mortis lux orta est eis. Multiplicasti gentem et non magnificasti laetitiam. Laetabuntur coram te, sicut qui laetantur in messe, sicut exsultant victores, capta praeda, quando dividunt spolia.
+
+Iugum enim oneris eius et virgam humeri eius et sceptrum exactoris eius superasti, sicut in die Madian.
+
+Parvulus enim natus est nobis, et filius datus est nobis, et factus est principatus super humerum eius, et vocabitur nomen eius «Admirabilis, Consiliarius, Deus fortis, Pater futuri saeculi, Princeps pacis».
+
+Multiplicabitur eius imperium, et pacis non erit finis; super solium David et super regnum eius sedebit, ut confirmet illud et corroboret in iudicio et iustitia amodo et usque in sempiternum. Zelus Domini exercituum faciet hoc.
+'''
+
+[psalm]
+cite = "Zsolt 95,1-2a.2b-3.11-12.13"
+response = "Ma született a Megváltónk, az Úr Jézus Krisztus."
+la_response = "Hodie natus est nobis Salvator, qui est Christus Dominus."
+verses = [
+'''
+Énekeljetek az Úrnak új éneket,
+minden föld az Úrnak énekeljen.
+Énekeljetek az Úrnak, áldjátok nevét,
+napról napra hirdessétek üdvösségét.
+''',
+'''
+Hirdessétek dicsőségét a nemzetek között,
+és csodatetteit minden népnek.
+Örvendjen az ég, a föld ujjongjon,
+zúgjon a tenger, és ami betölti.
+''',
+'''
+Örvendjen a mező,
+és minden, ami rajta van.
+Ujjongjon az erdő minden fája
+az Úr színe előtt, mert eljön.
+''',
+'''
+Jön, hogy ítélje a földet.
+Igazságosan ítéli meg a földkerekséget,
+és a népeket hűsége szerint.
+''']
+la_verses = [
+'''
+Cantate Domino canticum novum,
+cantate Domino, omnis terra.
+Cantate Domino, benedicite nomini eius,
+annuntiate de die in diem salutare eius.
+''',
+'''
+Annuntiate inter gentes gloriam eius,
+in omnibus populis mirabilia eius.
+Laetentur caeli et exsultet terra,
+sonet mare et plenitudo eius.
+''',
+'''
+Gaudebunt campi et omnia quae in eis sunt.
+Tunc exsultabunt omnia ligna silvarum
+a facie Domini, quia venit.
+''',
+'''
+Quoniam venit iudicare terram.
+Iudicabit orbem terrae in iustitia
+et populos in veritate sua.
+''']
+
+[reading2]
+label = "Szentlecke"
+sub = "Szent Pál apostolnak Tituszhoz írt leveléből"
+summary = "Megnyilvánult minden ember számára Isten üdvözítő kegyelme."
+cite = "Tit 2,11-14"
+la_sub = "Lectio Epistolae beati Pauli apostoli ad Titum"
+text = '''
+Testvéreim!
+
+Isten üdvözítő kegyelme megnyilvánult minden ember számára, és arra tanít minket, hogy szakítsunk az istentelenséggel és az evilági vágyakkal. Éljünk becsületesen, buzgón és szentül ezen a világon.
+
+Várjuk reményünk boldog beteljesedését: nagy Istenünknek és Üdvözítőnknek, Jézus Krisztusnak dicsőséges eljövetelét. Hiszen ő önmagát adta értünk, hogy minket minden gonoszságtól megváltson, megtisztítson, és jótettekben buzgólkodó, választott népévé tegyen.
+'''
+la = '''
+Carissime:
+
+Apparuit gratia Dei salutaris omnibus hominibus, erudiens nos ut, abnegantes impietatem et saecularia desideria, sobrie et iuste et pie vivamus in hoc saeculo,
+
+exspectantes beatam spem et adventum gloriae magni Dei et Salvatoris nostri Iesu Christi, qui dedit semetipsum pro nobis ut nos redimeret ab omni iniquitate et mundaret sibi populum peculiarem sectatorem bonorum operum.
+'''
+
+[alleluia]
+cite = "Vö. Lk 2,10-11"
+text = "Nagy örömet hirdetek nektek: Üdvözítő született ma nékünk, a Messiás, a mi Urunk."
+la = "Evangelizo vobis gaudium magnum: natus est nobis hodie Salvator, Christus Dominus."
+
+[gospel]
+book = "Szent Lukács"
+la_book = "Lucam"
+summary = "Megszületett a ti Megváltótok!"
+cite = "Lk 2,1-14"
+text = '''
+Azokban a napokban Augusztusz császár elrendelte, hogy írják össze a földkerekség lakosságát. Ez az első összeírás akkor történt, amikor Szíria kormányzója Kirinusz volt. Mindenki elment a maga városába, hogy összeírják.
+
+Galilea Názáret nevű városából József is fölment Dávid városába, a judeai Betlehembe, hogy összeírják eljegyzett feleségével, Máriával, aki gyermeket várt.
+
+Amíg ott tartózkodtak, beteltek Mária napjai, hogy megszülje gyermekét. Világra hozta, elsőszülött fiát, pólyába takarta, és jászolba fektette, mert nem kaptak helyet a szálláson.
+
+A környéken pásztorok tanyáztak a szabad ég alatt, nyájukat őrizték az éjszakában. Egyszerre csak megállt előttük az Úr angyala, és az Úr dicsősége beragyogta őket. Nagyon megrémültek.
+
+Az angyal így szólt hozzájuk: „Ne féljetek! Íme, jó hírt hozok nektek, amely nagy öröm lesz az egész népnek. Ma megszületett a Megváltótok, az Úr Krisztus, Dávid városában. Ez lesz nektek a jel: Kisdedet találtok pólyába takarva és jászolba fektetve.”
+
+Az angyalt hirtelen nagy mennyei sereg vette körül. Istent dicsőítve ezt zengték: „Dicsőség a magasságban Istennek, és békesség a földön a jóakaratú embereknek!”
+'''
+la = '''
+Factum est in diebus illis, exiit edictum a Caesare Augusto ut describeretur universus orbis. Haec descriptio prima facta est praeside Syriae Quirino. Et ibant omnes ut profiterentur, singuli in suam civitatem.
+
+Ascendit autem et Ioseph a Galilaea de civitate Nazareth in Iudaeam in civitatem David quae vocatur Bethleem, eo quod esset de domo et familia David, ut profiteretur cum Maria desponsata sibi, uxore praegnante.
+
+Factum est autem, cum essent ibi, impleti sunt dies ut pareret, et peperit filium suum primogenitum: et pannis eum involvit et reclinavit eum in praesepio, quia non erat eis locus in diversorio.
+
+Et pastores erant in regione eadem vigilantes et custodientes vigilias noctis supra gregem suum. Et angelus Domini stetit iuxta illos, et gloria Domini circumfulsit illos, et timuerunt timore magno.
+
+Et dixit illis angelus: «Nolite timere; ecce enim evangelizo vobis gaudium magnum quod erit omni populo, quia natus est vobis hodie Salvator qui est Christus Dominus in civitate David. Et hoc vobis signum: invenietis infantem pannis involutum et positum in praesepio».
+
+Et subito facta est cum angelo multitudo militiae caelestis laudantium Deum et dicentium: «Gloria in altissimis Deo, et super terram pax in hominibus bonae voluntatis».
+'''
+
+# Prayer of the faithful: the set of the Mass at night first, then that of the Mass of the day and of Our Lady.
+[[faithful]]
+label = "Éjféli mise"
+ref = "@faithful/karacsony-ejfel"
+
+[[faithful]]
+label = "Ünnepi mise"
+ref = "@faithful/karacsony"
+
+[[faithful]]
+label = "Szűz Mária"
+ref = "@faithful/szuz-maria"

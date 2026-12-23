@@ -62,13 +62,18 @@ async function open(day, path = '', { blockCalendar = false, blockOrdinary = fal
   return { ctx, page, loads, errors, state, setDay, resume, serve };
 }
 
-// 1. A day with a Mass opens it, without any reload.
+// 1. A day with a Mass opens it, without any reload. (A day without Gloria: its hidden text is checked too.)
 {
-  const t = await open(last);
+  let plain;
+  for (const d of [...dates].reverse()) {
+    const { html } = JSON.parse(await readFile(join(APP, `data/masses/${d}.json`), 'utf8'));
+    if (html.includes('gloria-sil')) { plain = d; break; }
+  }
+  const t = await open(plain);
   const s = await t.state();
-  check(!s.empty && s.title === cal.find(m => m.date === last).title, `${last}: opens "${s.title}"`);
-  check(t.loads.length === 1, `${last}: no reload (${t.loads.length} page load)`);
-  check(t.errors.length === 0, `${last}: no script errors ${t.errors.join(' ')}`);
+  check(!s.empty && s.title === cal.find(m => m.date === plain).title, `${plain}: opens "${s.title}"`);
+  check(t.loads.length === 1, `${plain}: no reload (${t.loads.length} page load)`);
+  check(t.errors.length === 0, `${plain}: no script errors ${t.errors.join(' ')}`);
   // The Eucharistic prayer can be chosen in the Latin section too; both dropdowns stay in step.
   await t.page.selectOption('#sel-ep-la', '2');
   const shown = await t.page.$$eval('#latin .variants[data-group="ep"] > .variant:not([hidden])', v => v.map(x => x.dataset.opt));
