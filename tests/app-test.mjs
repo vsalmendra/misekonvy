@@ -67,7 +67,7 @@ async function open(day, path = '', { blockCalendar = false, blockOrdinary = fal
   let plain;
   for (const d of [...dates].reverse()) {
     const { html } = JSON.parse(await readFile(join(APP, `data/masses/${d}.json`), 'utf8'));
-    if (html.includes('gloria-sil')) { plain = d; break; }
+    if (html.split('id="r2"')[0].includes('gloria-sil')) { plain = d; break; }  // in r1: the Creed uses the class too
   }
   const t = await open(plain);
   const s = await t.state();

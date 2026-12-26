@@ -1,0 +1,186 @@
+# Recipe: src/masses/2026-12-26.md
+date = "2026-12-26"
+title = "Szent István, első vértanú"
+day = "Karácsony nyolcada · december 26."
+rank = "ünnep · piros színben"
+gloria = true
+creed = false
+eucharistic_prayer = 3
+prefaces = ["szuletes-1", "szuletes-2", "szuletes-3"]
+mass_type = "Szent István első vértanú ünnepe, saját mise (Római Misekönyv)"
+
+# New missal (Római Misekönyv, 3rd ed. 2021), December 26., p. 764. Latin: Missale Romanum, editio typica tertia
+# (2002), Die 26 decembris.
+[entrance]
+text = '''
+Megnyílott az ég kapuja Szent István előtt:
+ő az első a vértanúk sorában,
+aki elnyerte a mennyben a győzelmi koronát.
+'''
+la = '''
+Apértæ sunt iánuæ cæli beáto Stéphano,
+qui in número Mártyrum invéntus est primus,
+et ídeo triúmphat in cælis coronátus.
+'''
+
+[collect]
+source = "Római Misekönyv, 3. kiadás (2021), december 26., 764. o.; latin: Missale Romanum, editio typica tertia (2002)"
+text = '''
+Urunk, Istenünk,
+add, hogy kövessük annak példáját, akit ma tisztelünk;
+tanuljuk meg szeretni ellenségeinket,
+hiszen ma Szent István vértanú mennyei születése napját ünnepeljük,
+aki üldözőiért is tudott imádkozni.
+A mi Urunk, Jézus Krisztus, a te Fiad által,
+aki veled él és uralkodik a Szentlélekkel egységben,
+Isten mindörökkön örökké.
+'''
+la = '''
+Da nobis, quǽsumus, Dómine, imitári quod cólimus,
+ut discámus et inimícos dilígere,
+quia eius natalícia celebrámus,
+qui novit étiam pro persecutóribus exoráre.
+Per Dóminum nostrum Iesum Christum, Fílium tuum,
+qui tecum vivit et regnat in unitáte Spíritus Sancti,
+Deus, per ómnia sǽcula sæculórum.
+'''
+
+[offertory]
+text = '''
+Urunk, Istenünk,
+fogadd szívesen áldozati adományainkat,
+amelyeket odaadó szeretettel szentelünk neked a mai napon
+és felajánlunk Szent István vértanú dicsőséges emlékünnepén.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Múnera, quǽsumus, Dómine,
+tibi sint hodiérnæ devotiónis accépta,
+quæ beáti Stéphani mártyris commemorátio gloriósa deprómit.
+Per Christum Dóminum nostrum.
+'''
+
+[communion]
+cite = "ApCsel 7,58"
+text = '''
+Míg kövezték Istvánt, felkiáltva ezt mondta:
+Úr Jézus, vedd magadhoz lelkemet!
+'''
+la = '''
+Lapidábant Stéphanum, invocántem et dicéntem:
+Dómine Iesu, súscipe spíritum meum.
+'''
+
+[postcommunion]
+text = '''
+Istenünk, köszönjük irántunk tanúsított sokszoros irgalmadat,
+amellyel elhoztad nekünk szent Fiad születésekor az üdvösséget,
+Szent István vértanúd ünnepével pedig megörvendeztetsz minket.
+Krisztus, a mi Urunk által.
+'''
+la = '''
+Grátias ágimus, Dómine, multiplicátis circa nos miseratiónibus tuis,
+qui et Fílii tui nativitáte nos salvas,
+et beáti mártyris Stéphani celebratióne lætíficas.
+Per Christum Dóminum nostrum.
+'''
+
+# Readings: proper (igenaptár 2026-12-26). Latin: 1977 vol. I, Die 26 decembris (OCR corrected by hand; Vulgate
+# numbering). "Abban az időben:" before the first reading (igenaptár) left out; quotation marks added in the Gospel.
+[reading1]
+label = "Olvasmány"
+sub = "Az Apostolok Cselekedeteiből"
+summary = "Látom a megnyílt eget és az Emberfiát!"
+cite = "ApCsel 6,8-10; 7,54-59"
+la_sub = "Lectio Actuum Apostolorum"
+text = '''
+István kegyelemmel és erővel eltelve csodákat és jeleket művelt a nép körében. Erre a libertinusok, cireneiek, alexandriaiak, kilikiaiak és ázsiaiak zsinagógáiból némelyek ellene támadtak, és vitatkozni kezdtek Istvánnal. De bölcsességével és a Lélekkel szemben, amellyel beszélt, nem tudtak helytállni.
+
+Miközben hallgatták, haragra gyulladtak, és a fogukat vicsorgatták ellene. Ő azonban a Szentlélekkel eltelve fölnézett az égre, látta az Isten dicsőségét, és Jézust az Isten jobbján. Felkiáltott: „Látom a megnyílt eget, és az Emberfiát, ahogy az Isten jobbján áll!” Erre ordítozni kezdtek, és befogták fülüket. Egy akarattal rárontottak, kivonszolták a városból, és megkövezték. A tanúk egy Saul nevű ifjú lábához rakták le a ruháikat.
+
+Miközben megkövezték, István így imádkozott: „Uram, Jézus, vedd magadhoz lelkemet!” Majd térdre esett, és hangosan felkiáltott: „Uram, ne ródd fel nekik bűnül!” Amint ezt kimondta, halálba szenderült.
+'''
+la = '''
+In diebus illis: Stephanus, plenus gratia et virtute, faciebat prodigia et signa magna in populo. Surrexerunt autem quidam de synagoga, quae appellatur Libertinorum et Cyrenensium et Alexandrinorum et eorum qui erant a Cilicia et Asia, disputantes cum Stephano; et non poterant resistere sapientiae et Spiritui quo loquebatur.
+
+Audientes autem haec, dissecabantur cordibus suis, et stridebant dentibus in eum. Cum autem esset plenus Spiritu Sancto, intendens in caelum vidit gloriam Dei et Iesum stantem a dextris Dei et ait: «Ecce video caelos apertos, et Filium hominis a dextris stantem Dei». Exclamantes autem voce magna, continuerunt aures suas et impetum fecerunt unanimiter in eum. Et eicientes eum extra civitatem lapidabant. Et testes deposuerunt vestimenta sua secus pedes adulescentis, qui vocabatur Saulus.
+
+Et lapidabant Stephanum invocantem et dicentem: «Domine Iesu, suscipe spiritum meum». Positis autem genibus, clamavit voce magna: «Domine, ne statuas illis hoc peccatum». Et cum hoc dixisset, obdormivit.
+'''
+
+[psalm]
+cite = "Zsolt 30,3cd-4.6 és 8ab.16bc és 17"
+response = "Én Uram, én Istenem, kezedbe ajánlom lelkemet."
+la_response = "In manus tuas, Domine, commendo spiritum meum."
+verses = [
+'''
+Légy oltalmazó sziklaváram és megerősített házam,
+hogy megszabadíts engem!
+Erősségem és menedékem te vagy nékem,
+nevedért vezess és irányíts engem!
+''',
+'''
+Kezedbe ajánlom lelkemet,
+megváltottál engem, Uram, igazság Istene.
+Ujjongok és örvendezem irgalmasságod miatt,
+mert kicsiny voltomat tekintetre méltattad.
+''',
+'''
+Ragadj ki az ellenség kezéből,
+és azoktól, akik üldöznek engem.
+Ragyogjon föl arcod szolgád fölött,
+irgalmasságodban szabadíts meg engem.
+''']
+la_verses = [
+'''
+Esto mihi in rupem praesidii et in domum munitam,
+ut salvum me facias.
+Quoniam fortitudo mea et refugium meum es tu,
+et propter nomen tuum deduces me et pasces me.
+''',
+'''
+In manus tuas commendo spiritum meum;
+redemisti me, Domine, Deus veritatis.
+Exsultabo et laetabor in misericordia tua,
+quoniam respexisti humilitatem meam.
+''',
+'''
+Eripe me de manu inimicorum meorum
+et a persequentibus me;
+illustra faciem tuam super servum tuum.
+Salvum me fac in misericordia tua.
+''']
+
+[alleluia]
+cite = "Vö. Zsolt 117,26a.27a"
+text = "Áldott, aki az Úr nevében közeleg, Isten az Úr, és reánk árasztja fényét."
+la = "Benedictus qui venit in nomine Domini; Deus Dominus, et illuxit nobis."
+
+[gospel]
+book = "Szent Máté"
+la_book = "Matthaeum"
+summary = "Nem ti fogtok beszélni, hanem Atyátok Lelke fog szólni belőletek."
+cite = "Mt 10,17-22"
+text = '''
+Abban az időben Jézus így szólt tanítványaihoz: „Legyetek óvatosak az emberekkel szemben, mert bíróság elé állítanak, zsinagógáikban pedig megostoroznak benneteket. Miattam helytartók és királyok elé hurcolnak, hogy tanúságot tegyetek előttük és a pogányok előtt. Amikor átadnak benneteket a bíróságnak, ne töprengjetek, hogyan és mit mondjatok. Abban az órában megadatik majd nektek, hogy hogyan beszéljetek.
+
+Hiszen nem ti fogtok beszélni, hanem Atyátok Lelke szól majd belőletek. Halálra adja akkor a testvér a testvérét, az apa a gyermekét, a gyermekek pedig szüleik ellen támadnak, hogy vesztüket okozzák. Miattam mindenki gyűlölni fog titeket. De aki állhatatos marad mindvégig, az üdvözül.”
+'''
+la = '''
+In illo tempore: Dixit Iesus Apostolis suis: «Cavete ab hominibus; tradent enim vos in conciliis, et in synagogis suis flagellabunt vos; et ad praesides et ad reges ducemini propter me, in testimonium illis et gentibus. Cum autem tradent vos, nolite cogitare quomodo aut quid loquamini; dabitur enim vobis in illa hora quid loquamini.
+
+Non enim vos estis qui loquimini, sed Spiritus Patris vestri qui loquitur in vobis. Tradet autem frater fratrem in mortem, et pater filium; et insurgent filii in parentes et morte eos afficient. Et eritis odio omnibus propter nomen meum: qui autem perseveraverit in finem, hic salvus erit».
+'''
+
+# Prayer of the faithful: the day's set (Saint Stephen) first, then martyrs and Christmas (octave).
+[[faithful]]
+label = "Szent István"
+ref = "@faithful/szent-istvan-vertanu"
+
+[[faithful]]
+label = "Vértanúk"
+ref = "@faithful/vertanuk"
+
+[[faithful]]
+label = "Karácsony"
+ref = "@faithful/karacsony"
